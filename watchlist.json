@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T19:20:00Z",
- "source": "James live 2026-11-30: remove position-slot limit",
+ "updated_at": "2026-11-30T20:12:00Z",
+ "source": "hourly check 2026-11-30 15:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -631,43 +631,6 @@
     "minutes": 30
    },
    "plan": "SHOP short shares, 30-min ORB low break, 1% stop / 2R (twin of pm_break)"
-  },
-  {
-   "symbol": "GOOGL",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "call",
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261130-scalp-GOOGL-C:entry",
-   "play_id": "20261130-scalp-GOOGL-C",
-   "setup": "intraday_break",
-   "trigger": {
-    "type": "above",
-    "price": 293.03
-   },
-   "armed_after": "2026-11-30T19:10:00Z",
-   "stock_stop": 291.38,
-   "target_stock": 296.33,
-   "plan": "GOOGL long shares on break of HOD 293.03 (intraday_break, lane intraday); stock stop 291.38 / target 296.33 (2R); 15:05 close; risk ~$122 (0.5% of 24,474). GOOGL +6.5% RVOL 1.49x."
   },
   {
    "symbol": "CRWD",
