@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T14:05:00Z",
-  "source": "pre-market brief 2026-11-30",
+  "updated_at": "2026-11-30T15:11:00Z",
+  "source": "hourly check 2026-11-30 10:05 ET",
   "slippage_frac": 0.25,
   "exit_rules": {
     "scalp": {
@@ -182,35 +182,6 @@
       "plan": "IWM long 45 @ 264.45 still open in Alpaca since 11/23 (bracket legs canceled, no protective orders; held over the weekend). Alert only."
     },
     {
-      "id": "20261127-swing-LLY-C:entry",
-      "play_id": "20261127-swing-LLY-C",
-      "symbol": "LLY",
-      "kind": "entry",
-      "status": "active",
-      "expires": "2026-12-04",
-      "module": "swing",
-      "setup": "pullback",
-      "direction": "call",
-      "trigger": {
-        "type": "above",
-        "price": 1404.29
-      },
-      "confirmation": {
-        "rvol_min": 1,
-        "vwap": "above",
-        "max_extension_pct": 0.025,
-        "spy_block_pct": 0.0075,
-        "skip_first_minutes": 5,
-        "rs_exempt": {
-          "min_move_pct": 0.01,
-          "hard_block_pct": 0.015
-        }
-      },
-      "plan": "LLY long shares (pullback, XLV leader), trigger > 1404.29, stk stop 1341.00, target 1530.87",
-      "stock_stop": 1341.0,
-      "target_stock": 1530.87
-    },
-    {
       "id": "20261127-swing-WMB-P:entry",
       "play_id": "20261127-swing-WMB-P",
       "symbol": "WMB",
@@ -267,43 +238,6 @@
       "plan": "OKE short shares (failed_rally, XLE laggard), trigger < 86.99, stk stop 88.60, target 83.77",
       "stock_stop": 88.6,
       "target_stock": 83.77
-    },
-    {
-      "symbol": "QQQ",
-      "kind": "entry",
-      "status": "active",
-      "expires": "2026-11-30",
-      "module": "scalp",
-      "direction": "call",
-      "confirmation": {
-        "rvol_min": 1.0,
-        "vwap": "above",
-        "max_extension_pct": 0.01,
-        "spy_block_pct": 0.0,
-        "skip_first_minutes": 5
-      },
-      "contract_rule": {
-        "dte": [
-          0,
-          7
-        ],
-        "delta": [
-          0.4,
-          0.6
-        ],
-        "max_spread_pct": 0.05
-      },
-      "pair": "QQQ-20261130",
-      "id": "20261130-scalp-QQQ-C:entry",
-      "play_id": "20261130-scalp-QQQ-C",
-      "setup": "pm_break",
-      "trigger": {
-        "type": "above",
-        "price": 657.62
-      },
-      "stock_stop": 651.04,
-      "target_stock": 670.78,
-      "plan": "QQQ long shares, pm_break > 657.62, stk stop 651.04, target 670.78 (list lane)"
     },
     {
       "symbol": "QQQ",
@@ -524,43 +458,6 @@
         "max_spread_pct": 0.05
       },
       "pair": "MU-20261130",
-      "id": "20261130-scalp-MU-C:entry",
-      "play_id": "20261130-scalp-MU-C",
-      "setup": "pm_break",
-      "trigger": {
-        "type": "above",
-        "price": 683.51
-      },
-      "stock_stop": 676.67,
-      "target_stock": 697.19,
-      "plan": "MU long shares, pm_break > 683.51, stk stop 676.67, target 697.19 (list lane)"
-    },
-    {
-      "symbol": "MU",
-      "kind": "entry",
-      "status": "active",
-      "expires": "2026-11-30",
-      "module": "scalp",
-      "direction": "call",
-      "confirmation": {
-        "rvol_min": 1.0,
-        "vwap": "above",
-        "max_extension_pct": 0.01,
-        "spy_block_pct": 0.0,
-        "skip_first_minutes": 5
-      },
-      "contract_rule": {
-        "dte": [
-          0,
-          7
-        ],
-        "delta": [
-          0.4,
-          0.6
-        ],
-        "max_spread_pct": 0.05
-      },
-      "pair": "MU-20261130",
       "id": "20261130-scalp-MU-C-orb:entry",
       "play_id": "20261130-scalp-MU-C-orb",
       "setup": "orb",
@@ -639,43 +536,6 @@
         "max_spread_pct": 0.05
       },
       "pair": "MSTR-20261130",
-      "id": "20261130-scalp-MSTR-P:entry",
-      "play_id": "20261130-scalp-MSTR-P",
-      "setup": "pm_break",
-      "trigger": {
-        "type": "below",
-        "price": 78.98
-      },
-      "stock_stop": 79.77,
-      "target_stock": 77.4,
-      "plan": "MSTR short shares, pm_break < 78.98, stk stop 79.77, target 77.4 (list lane)"
-    },
-    {
-      "symbol": "MSTR",
-      "kind": "entry",
-      "status": "active",
-      "expires": "2026-11-30",
-      "module": "scalp",
-      "direction": "put",
-      "confirmation": {
-        "rvol_min": 1.0,
-        "vwap": "below",
-        "max_extension_pct": 0.01,
-        "spy_block_pct": 0.0,
-        "skip_first_minutes": 5
-      },
-      "contract_rule": {
-        "dte": [
-          0,
-          7
-        ],
-        "delta": [
-          0.4,
-          0.6
-        ],
-        "max_spread_pct": 0.05
-      },
-      "pair": "MSTR-20261130",
       "id": "20261130-scalp-MSTR-P-orb:entry",
       "play_id": "20261130-scalp-MSTR-P-orb",
       "setup": "orb",
@@ -684,49 +544,6 @@
         "minutes": 30
       },
       "plan": "MSTR short shares, 30-min ORB low break, 1% stop / 2R (twin of pm_break)"
-    },
-    {
-      "symbol": "MSTR",
-      "kind": "entry",
-      "status": "active",
-      "expires": "2026-11-30",
-      "module": "scalp",
-      "direction": "put",
-      "id": "20261130-scalp-MSTR-P-reclaim:entry",
-      "play_id": "20261130-scalp-MSTR-P-reclaim",
-      "setup": "level_reclaim",
-      "trigger": {
-        "type": "reclaim_below",
-        "zone": [
-          81.29,
-          81.95
-        ],
-        "window": [
-          "09:45",
-          "11:30"
-        ]
-      },
-      "stock_stop": 82.2,
-      "target_stock": 78.99,
-      "confirmation": {
-        "rvol_min": 1.0,
-        "vwap": "below",
-        "max_extension_pct": 0.01,
-        "spy_block_pct": 0.0075
-      },
-      "contract_rule": {
-        "dte": [
-          0,
-          7
-        ],
-        "delta": [
-          0.4,
-          0.6
-        ],
-        "max_spread_pct": 0.05
-      },
-      "track_only": true,
-      "plan": "MSTR level_reclaim prior_close 81.62 zone 81.29-81.95, stop 82.2, target 78.99 (tracked)"
     },
     {
       "symbol": "NVDA",
@@ -869,43 +686,6 @@
         "max_spread_pct": 0.05
       },
       "pair": "ARM-20261130",
-      "id": "20261130-scalp-ARM-C:entry",
-      "play_id": "20261130-scalp-ARM-C",
-      "setup": "pm_break",
-      "trigger": {
-        "type": "above",
-        "price": 177.63
-      },
-      "stock_stop": 175.85,
-      "target_stock": 181.19,
-      "plan": "ARM long shares, pm_break > 177.63, stk stop 175.85, target 181.19 (list lane)"
-    },
-    {
-      "symbol": "ARM",
-      "kind": "entry",
-      "status": "active",
-      "expires": "2026-11-30",
-      "module": "scalp",
-      "direction": "call",
-      "confirmation": {
-        "rvol_min": 1.0,
-        "vwap": "above",
-        "max_extension_pct": 0.01,
-        "spy_block_pct": 0.0,
-        "skip_first_minutes": 5
-      },
-      "contract_rule": {
-        "dte": [
-          0,
-          7
-        ],
-        "delta": [
-          0.4,
-          0.6
-        ],
-        "max_spread_pct": 0.05
-      },
-      "pair": "ARM-20261130",
       "id": "20261130-scalp-ARM-C-orb:entry",
       "play_id": "20261130-scalp-ARM-C-orb",
       "setup": "orb",
@@ -914,49 +694,6 @@
         "minutes": 30
       },
       "plan": "ARM long shares, 30-min ORB high break, 1% stop / 2R (twin of pm_break)"
-    },
-    {
-      "symbol": "ARM",
-      "kind": "entry",
-      "status": "active",
-      "expires": "2026-11-30",
-      "module": "scalp",
-      "direction": "call",
-      "id": "20261130-scalp-ARM-C-reclaim:entry",
-      "play_id": "20261130-scalp-ARM-C-reclaim",
-      "setup": "level_reclaim",
-      "trigger": {
-        "type": "reclaim_above",
-        "zone": [
-          174.0,
-          175.4
-        ],
-        "window": [
-          "09:45",
-          "11:30"
-        ]
-      },
-      "stock_stop": 173.48,
-      "target_stock": 179.24,
-      "confirmation": {
-        "rvol_min": 1.0,
-        "vwap": "above",
-        "max_extension_pct": 0.01,
-        "spy_block_pct": 0.0075
-      },
-      "contract_rule": {
-        "dte": [
-          0,
-          7
-        ],
-        "delta": [
-          0.4,
-          0.6
-        ],
-        "max_spread_pct": 0.05
-      },
-      "track_only": true,
-      "plan": "ARM level_reclaim shelf(n2) 174.7 zone 174.0-175.4, stop 173.48, target 179.24 (tracked)"
     },
     {
       "symbol": "AMD",
@@ -1187,43 +924,6 @@
       },
       "track_only": true,
       "plan": "SMCI level_reclaim shelf(n3) 23.79 zone 23.69-23.89, stop 23.62, target 24.47 (tracked)"
-    },
-    {
-      "symbol": "SHOP",
-      "kind": "entry",
-      "status": "active",
-      "expires": "2026-11-30",
-      "module": "scalp",
-      "direction": "put",
-      "confirmation": {
-        "rvol_min": 1.0,
-        "vwap": "below",
-        "max_extension_pct": 0.01,
-        "spy_block_pct": 0.0,
-        "skip_first_minutes": 5
-      },
-      "contract_rule": {
-        "dte": [
-          0,
-          7
-        ],
-        "delta": [
-          0.4,
-          0.6
-        ],
-        "max_spread_pct": 0.05
-      },
-      "pair": "SHOP-20261130",
-      "id": "20261130-scalp-SHOP-P:entry",
-      "play_id": "20261130-scalp-SHOP-P",
-      "setup": "pm_break",
-      "trigger": {
-        "type": "below",
-        "price": 136.26
-      },
-      "stock_stop": 137.62,
-      "target_stock": 133.54,
-      "plan": "SHOP short shares, pm_break < 136.26, stk stop 137.62, target 133.54 (list lane)"
     },
     {
       "symbol": "SHOP",
