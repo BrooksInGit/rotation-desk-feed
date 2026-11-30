@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T20:12:00Z",
- "source": "hourly check 2026-11-30 15:05 ET",
+ "updated_at": "2026-11-30T21:50:00Z",
+ "source": "evening run 2026-11-30",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -36,7 +36,11 @@
     "vwap": "below",
     "max_extension_pct": 0.025,
     "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
    },
    "plan": "FANG short shares (breakdown, XOP laggard), trigger < 172.07, stk stop 180.2, target 155.81",
    "stock_stop": 180.2,
@@ -240,434 +244,91 @@
    "target_stock": 83.77
   },
   {
-   "symbol": "TSLA",
+   "id": "20261130-swing-MAR-C:entry",
+   "play_id": "20261130-swing-MAR-C",
+   "symbol": "MAR",
    "kind": "entry",
    "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
+   "expires": "2026-12-07",
+   "module": "swing",
+   "setup": "breakout",
    "direction": "call",
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "TSLA-20261130",
-   "id": "20261130-scalp-TSLA-C:entry",
-   "play_id": "20261130-scalp-TSLA-C",
-   "setup": "pm_break",
    "trigger": {
     "type": "above",
-    "price": 418.38
+    "price": 422.96
    },
-   "stock_stop": 414.2,
-   "target_stock": 426.74,
-   "plan": "TSLA long shares, pm_break > 418.38, stk stop 414.2, target 426.74 (list lane)"
-  },
-  {
-   "symbol": "TSLA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "call",
    "confirmation": {
     "rvol_min": 1.0,
     "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
    },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "TSLA-20261130",
-   "id": "20261130-scalp-TSLA-C-orb:entry",
-   "play_id": "20261130-scalp-TSLA-C-orb",
-   "setup": "orb",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "plan": "TSLA long shares, 30-min ORB high break, 1% stop / 2R (twin of pm_break)"
+   "plan": "MAR long shares (breakout, XLY leader), trigger > 422.96, stk stop 407.9, target 453.08, ~16 sh",
+   "stock_stop": 407.9,
+   "target_stock": 453.08
   },
   {
-   "symbol": "MSTR",
+   "id": "20261130-swing-LYV-C:entry",
+   "play_id": "20261130-swing-LYV-C",
+   "symbol": "LYV",
    "kind": "entry",
    "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "put",
+   "expires": "2026-12-07",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 185.16
+   },
    "confirmation": {
     "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
    },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "MSTR-20261130",
-   "id": "20261130-scalp-MSTR-P-orb:entry",
-   "play_id": "20261130-scalp-MSTR-P-orb",
-   "setup": "orb",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "plan": "MSTR short shares, 30-min ORB low break, 1% stop / 2R (twin of pm_break)"
+   "plan": "LYV long shares (breakout, XLC leader), trigger > 185.16, stk stop 175.6, target 204.28, ~25 sh",
+   "stock_stop": 175.6,
+   "target_stock": 204.28
   },
   {
-   "symbol": "NVDA",
+   "id": "20261130-swing-CVX-P:entry",
+   "play_id": "20261130-swing-CVX-P",
+   "symbol": "CVX",
    "kind": "entry",
    "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
+   "expires": "2026-12-07",
+   "module": "swing",
+   "setup": "failed_rally",
    "direction": "put",
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "NVDA-20261130",
-   "id": "20261130-scalp-NVDA-P:entry",
-   "play_id": "20261130-scalp-NVDA-P",
-   "setup": "pm_break",
    "trigger": {
     "type": "below",
-    "price": 146.24
+    "price": 211.95
    },
-   "stock_stop": 147.7,
-   "target_stock": 143.32,
-   "plan": "NVDA short shares, pm_break < 146.24, stk stop 147.7, target 143.32 (list lane)"
-  },
-  {
-   "symbol": "NVDA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "put",
    "confirmation": {
     "rvol_min": 1.0,
     "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
    },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "NVDA-20261130",
-   "id": "20261130-scalp-NVDA-P-orb:entry",
-   "play_id": "20261130-scalp-NVDA-P-orb",
-   "setup": "orb",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "plan": "NVDA short shares, 30-min ORB low break, 1% stop / 2R (twin of pm_break)"
-  },
-  {
-   "symbol": "ARM",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "call",
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "ARM-20261130",
-   "id": "20261130-scalp-ARM-C-orb:entry",
-   "play_id": "20261130-scalp-ARM-C-orb",
-   "setup": "orb",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "plan": "ARM long shares, 30-min ORB high break, 1% stop / 2R (twin of pm_break)"
-  },
-  {
-   "symbol": "AMD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "call",
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "AMD-20261130",
-   "id": "20261130-scalp-AMD-C:entry",
-   "play_id": "20261130-scalp-AMD-C",
-   "setup": "pm_break",
-   "trigger": {
-    "type": "above",
-    "price": 439.41
-   },
-   "stock_stop": 435.02,
-   "target_stock": 448.19,
-   "plan": "AMD long shares, pm_break > 439.41, stk stop 435.02, target 448.19 (list lane)"
-  },
-  {
-   "symbol": "AMD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "call",
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "AMD-20261130",
-   "id": "20261130-scalp-AMD-C-orb:entry",
-   "play_id": "20261130-scalp-AMD-C-orb",
-   "setup": "orb",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "plan": "AMD long shares, 30-min ORB high break, 1% stop / 2R (twin of pm_break)"
-  },
-  {
-   "symbol": "SMCI",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "call",
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "SMCI-20261130",
-   "id": "20261130-scalp-SMCI-C:entry",
-   "play_id": "20261130-scalp-SMCI-C",
-   "setup": "pm_break",
-   "trigger": {
-    "type": "above",
-    "price": 24.48
-   },
-   "stock_stop": 24.24,
-   "target_stock": 24.96,
-   "plan": "SMCI long shares, pm_break > 24.48, stk stop 24.24, target 24.96 (list lane)"
-  },
-  {
-   "symbol": "SMCI",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "call",
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "SMCI-20261130",
-   "id": "20261130-scalp-SMCI-C-orb:entry",
-   "play_id": "20261130-scalp-SMCI-C-orb",
-   "setup": "orb",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "plan": "SMCI long shares, 30-min ORB high break, 1% stop / 2R (twin of pm_break)"
-  },
-  {
-   "symbol": "SHOP",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "put",
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "SHOP-20261130",
-   "id": "20261130-scalp-SHOP-P-orb:entry",
-   "play_id": "20261130-scalp-SHOP-P-orb",
-   "setup": "orb",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "plan": "SHOP short shares, 30-min ORB low break, 1% stop / 2R (twin of pm_break)"
-  },
-  {
-   "symbol": "CRWD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "call",
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261130-scalp-CRWD-C:entry",
-   "play_id": "20261130-scalp-CRWD-C",
-   "setup": "intraday_break",
-   "trigger": {
-    "type": "above",
-    "price": 235.28
-   },
-   "armed_after": "2026-11-30T19:10:00Z",
-   "stock_stop": 232.83,
-   "target_stock": 240.18,
-   "plan": "CRWD long shares on break of HOD 235.28 (intraday_break, lane intraday); stock stop 232.83 / target 240.18 (2R); 15:05 close; risk ~$122 (0.5% of 24,474). CRWD +7.3% RVOL 1.05x."
+   "plan": "CVX short shares (failed_rally, XLE laggard), trigger < 211.95, stk stop 215.53, target 204.79, ~57 sh",
+   "stock_stop": 215.53,
+   "target_stock": 204.79
   }
  ],
  "scan": {
