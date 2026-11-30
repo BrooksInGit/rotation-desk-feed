@@ -1,13 +1,13 @@
 {
- "as_of": "2026-11-30T15:01:41.206050-05:00",
+ "as_of": "2026-11-30T15:11:43.307835-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 24461.33,
+ "equity": 24469.61,
  "last_equity": 24468.34,
- "cash": -1589.78,
- "buying_power": 19316.68,
- "long_market_value": 27828.54,
- "short_market_value": -1777.44,
+ "cash": 10394.44,
+ "buying_power": 31328.39,
+ "long_market_value": 15843.0,
+ "short_market_value": -1767.83,
  "halted": false,
  "daytrade_count": 0,
  "pattern_day_trader": false,
@@ -28,52 +28,39 @@
    "qty": "-17",
    "side": "short",
    "avg_entry_price": "108.004706",
-   "current_price": "104.555",
-   "market_value": "-1777.435",
+   "current_price": "103.99",
+   "market_value": "-1767.83",
    "cost_basis": "-1836.080002",
-   "unrealized_pl": "58.645002",
-   "unrealized_plpc": "0.03194",
-   "unrealized_intraday_pl": "42.245",
-   "change_today": "-0.02322"
+   "unrealized_pl": "68.250002",
+   "unrealized_plpc": "0.03717",
+   "unrealized_intraday_pl": "51.85",
+   "change_today": "-0.02849"
   },
   {
    "symbol": "GILD",
    "qty": "20",
    "side": "long",
    "avg_entry_price": "175.641",
-   "current_price": "175.645",
-   "market_value": "3512.9",
+   "current_price": "176.1",
+   "market_value": "3522",
    "cost_basis": "3512.82",
-   "unrealized_pl": "0.08",
-   "unrealized_plpc": "0.00002",
-   "unrealized_intraday_pl": "-27.1",
-   "change_today": "-0.00766"
-  },
-  {
-   "symbol": "GOOGL",
-   "qty": "41",
-   "side": "long",
-   "avg_entry_price": "293.103659",
-   "current_price": "292.415",
-   "market_value": "11989.015",
-   "cost_basis": "12017.250019",
-   "unrealized_pl": "-28.235019",
-   "unrealized_plpc": "-0.00235",
-   "unrealized_intraday_pl": "-28.235019",
-   "change_today": "0.06348"
+   "unrealized_pl": "9.18",
+   "unrealized_plpc": "0.00261",
+   "unrealized_intraday_pl": "-18",
+   "change_today": "-0.00508"
   },
   {
    "symbol": "IWM",
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "273.925",
-   "market_value": "12326.625",
+   "current_price": "273.8",
+   "market_value": "12321",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "426.17502",
-   "unrealized_plpc": "0.03581",
-   "unrealized_intraday_pl": "6.075",
-   "change_today": "0.00049"
+   "unrealized_pl": "420.55002",
+   "unrealized_plpc": "0.03534",
+   "unrealized_intraday_pl": "0.45",
+   "change_today": "0.00004"
   }
  ],
  "orders": [
@@ -102,12 +89,12 @@
      "limit_price": "296.33",
      "stop_price": null,
      "type": "limit",
-     "status": "new",
+     "status": "canceled",
      "order_class": "bracket",
      "client_order_id": "151ed69b-4f63-4248-be5c-14dd00961a01",
      "submitted_at": "2026-11-30T19:11:57.347127Z",
      "filled_at": null,
-     "canceled_at": null
+     "canceled_at": "2026-11-30T20:05:24.3517Z"
     },
     {
      "symbol": "GOOGL",
@@ -118,12 +105,12 @@
      "limit_price": null,
      "stop_price": "291.38",
      "type": "stop",
-     "status": "held",
+     "status": "canceled",
      "order_class": "bracket",
      "client_order_id": "34c18fc9-7ef8-4e3d-bbf8-4e6bc7cc4b99",
      "submitted_at": "2026-11-30T19:11:54.227426Z",
      "filled_at": null,
-     "canceled_at": null
+     "canceled_at": "2026-11-30T20:05:24.340926Z"
     }
    ]
   },
