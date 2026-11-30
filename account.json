@@ -1,13 +1,13 @@
 {
- "as_of": "2026-11-30T01:53:09.744981-05:00",
+ "as_of": "2026-11-30T02:53:12.096024-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 24525.62,
+ "equity": 24548.73,
  "last_equity": 24468.34,
  "cash": 10427.47,
- "buying_power": 31281.09,
- "long_market_value": 15934.15,
- "short_market_value": -1836.0,
+ "buying_power": 31332.42,
+ "long_market_value": 15943.15,
+ "short_market_value": -1821.89,
  "halted": false,
  "daytrade_count": 0,
  "pattern_day_trader": false,
@@ -28,13 +28,13 @@
    "qty": "-17",
    "side": "short",
    "avg_entry_price": "108.004706",
-   "current_price": "108",
-   "market_value": "-1836",
+   "current_price": "107.17",
+   "market_value": "-1821.89",
    "cost_basis": "-1836.080002",
-   "unrealized_pl": "0.080002",
-   "unrealized_plpc": "0.00004",
-   "unrealized_intraday_pl": "-16.32",
-   "change_today": "0.00897"
+   "unrealized_pl": "14.190002",
+   "unrealized_plpc": "0.00773",
+   "unrealized_intraday_pl": "-2.21",
+   "change_today": "0.00121"
   },
   {
    "symbol": "GILD",
@@ -54,13 +54,13 @@
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "275.07",
-   "market_value": "12378.15",
+   "current_price": "275.27",
+   "market_value": "12387.15",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "477.70002",
-   "unrealized_plpc": "0.04014",
-   "unrealized_intraday_pl": "57.6",
-   "change_today": "0.00468"
+   "unrealized_pl": "486.70002",
+   "unrealized_plpc": "0.0409",
+   "unrealized_intraday_pl": "66.6",
+   "change_today": "0.00541"
   }
  ],
  "orders": [
