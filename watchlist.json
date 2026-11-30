@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T19:10:00Z",
- "source": "hourly check 2026-11-30 14:05 ET",
+ "updated_at": "2026-11-30T19:20:00Z",
+ "source": "James live 2026-11-30: remove position-slot limit",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -1954,5 +1954,8 @@
    "execute": false,
    "telegram": false
   }
+ },
+ "execution": {
+  "max_positions": 999
  }
 }
