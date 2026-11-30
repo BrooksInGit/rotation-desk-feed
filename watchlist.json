@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T16:12:00Z",
- "source": "hourly check 2026-11-30 11:05 ET",
+ "updated_at": "2026-11-30T17:12:00Z",
+ "source": "hourly check 2026-11-30 12:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -240,41 +240,6 @@
    "target_stock": 83.77
   },
   {
-   "symbol": "QQQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "call",
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "QQQ-20261130",
-   "id": "20261130-scalp-QQQ-C-orb:entry",
-   "play_id": "20261130-scalp-QQQ-C-orb",
-   "setup": "orb",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "plan": "QQQ long shares, 30-min ORB high break, 1% stop / 2R (twin of pm_break)"
-  },
-  {
    "symbol": "TSLA",
    "kind": "entry",
    "status": "active",
@@ -345,127 +310,6 @@
     "minutes": 30
    },
    "plan": "TSLA long shares, 30-min ORB high break, 1% stop / 2R (twin of pm_break)"
-  },
-  {
-   "symbol": "TSLA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "call",
-   "id": "20261130-scalp-TSLA-C-reclaim:entry",
-   "play_id": "20261130-scalp-TSLA-C-reclaim",
-   "setup": "level_reclaim",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     404.18,
-     407.42
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 402.97,
-   "target_stock": 418.37,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "TSLA level_reclaim shelf(n3) 405.8 zone 404.18-407.42, stop 402.97, target 418.37 (tracked)"
-  },
-  {
-   "symbol": "MU",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "call",
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "MU-20261130",
-   "id": "20261130-scalp-MU-C-orb:entry",
-   "play_id": "20261130-scalp-MU-C-orb",
-   "setup": "orb",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "plan": "MU long shares, 30-min ORB high break, 1% stop / 2R (twin of pm_break)"
-  },
-  {
-   "symbol": "MU",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "call",
-   "id": "20261130-scalp-MU-C-reclaim:entry",
-   "play_id": "20261130-scalp-MU-C-reclaim",
-   "setup": "level_reclaim",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     667.47,
-     672.83
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 665.47,
-   "target_stock": 687.55,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "MU level_reclaim shelf(n3) 670.15 zone 667.47-672.83, stop 665.47, target 687.55 (tracked)"
   },
   {
    "symbol": "MSTR",
@@ -575,49 +419,6 @@
    "plan": "NVDA short shares, 30-min ORB low break, 1% stop / 2R (twin of pm_break)"
   },
   {
-   "symbol": "NVDA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "put",
-   "id": "20261130-scalp-NVDA-P-reclaim:entry",
-   "play_id": "20261130-scalp-NVDA-P-reclaim",
-   "setup": "level_reclaim",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     149.89,
-     151.09
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 151.54,
-   "target_stock": 146.25,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "NVDA level_reclaim prior_close 150.49 zone 149.89-151.09, stop 151.54, target 146.25 (tracked)"
-  },
-  {
    "symbol": "ARM",
    "kind": "entry",
    "status": "active",
@@ -723,49 +524,6 @@
     "minutes": 30
    },
    "plan": "AMD long shares, 30-min ORB high break, 1% stop / 2R (twin of pm_break)"
-  },
-  {
-   "symbol": "AMD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-11-30",
-   "module": "scalp",
-   "direction": "call",
-   "id": "20261130-scalp-AMD-C-reclaim:entry",
-   "play_id": "20261130-scalp-AMD-C-reclaim",
-   "setup": "level_reclaim",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     430.93,
-     434.39
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 429.64,
-   "target_stock": 443.89,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "AMD level_reclaim shelf(n2) 432.66 zone 430.93-434.39, stop 429.64, target 443.89 (tracked)"
   },
   {
    "symbol": "SMCI",
@@ -875,7 +633,7 @@
    "plan": "SHOP short shares, 30-min ORB low break, 1% stop / 2R (twin of pm_break)"
   },
   {
-   "symbol": "ULTA",
+   "symbol": "PANW",
    "kind": "entry",
    "status": "active",
    "expires": "2026-11-30",
@@ -899,17 +657,54 @@
     ],
     "max_spread_pct": 0.05
    },
-   "id": "20261130-scalp-ULTA-C:entry",
-   "play_id": "20261130-scalp-ULTA-C",
+   "id": "20261130-scalp-PANW-C:entry",
+   "play_id": "20261130-scalp-PANW-C",
    "setup": "intraday_break",
    "trigger": {
     "type": "above",
-    "price": 655.18
+    "price": 409.53
    },
-   "armed_after": "2026-11-30T16:10:00Z",
-   "stock_stop": 649.28,
-   "target_stock": 666.97,
-   "plan": "ULTA long shares, intraday_break > 655.18 (HOD), stk stop 649.28, target 666.97 (intraday lane)"
+   "armed_after": "2026-11-30T17:10:00Z",
+   "stock_stop": 405.55,
+   "target_stock": 417.49,
+   "plan": "PANW long shares on break of HOD 409.53 (intraday_break, lane intraday); stock stop 405.55 / target 417.49 (2R); 15:05 close; risk ~$122 (0.5% of 24,436). PANW +10.86% RVOL 1.44x."
+  },
+  {
+   "symbol": "SNOW",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-11-30",
+   "module": "scalp",
+   "direction": "call",
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "id": "20261130-scalp-SNOW-C:entry",
+   "play_id": "20261130-scalp-SNOW-C",
+   "setup": "intraday_break",
+   "trigger": {
+    "type": "above",
+    "price": 292.51
+   },
+   "armed_after": "2026-11-30T17:10:00Z",
+   "stock_stop": 289.96,
+   "target_stock": 297.61,
+   "plan": "SNOW long shares on break of HOD 292.51 (intraday_break, lane intraday); stock stop 289.96 / target 297.61 (2R); 15:05 close; risk ~$122 (0.5% of 24,436). SNOW +5.61% RVOL 2.27x."
   }
  ],
  "scan": {
