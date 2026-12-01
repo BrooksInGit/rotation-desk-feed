@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T20:10:00Z",
- "source": "hourly check 2026-12-01 15:05 ET",
+ "updated_at": "2026-12-01T21:50:00Z",
+ "source": "evening run 2026-12-01",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -17,46 +17,6 @@
   }
  },
  "watch": [
-  {
-   "id": "20261123-swing-FANG-P:entry",
-   "play_id": "20261123-swing-FANG-P",
-   "symbol": "FANG",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "swing",
-   "setup": "breakdown",
-   "direction": "put",
-   "trigger": {
-    "type": "below",
-    "price": 172.07
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "FANG short shares (breakdown, XOP laggard), trigger < 172.07, stk stop 180.2, target 155.81",
-   "stock_stop": 180.2,
-   "target_stock": 155.81,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
   {
    "id": "20261124-swing-NFLX-P:entry",
    "play_id": "20261124-swing-NFLX-P",
@@ -248,11 +208,7 @@
     "vwap": "below",
     "max_extension_pct": 0.025,
     "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
+    "skip_first_minutes": 5
    },
    "plan": "WMB short shares (failed_rally, XLE laggard), trigger < 66.78, stk stop 67.95, target 64.44",
    "stock_stop": 67.95,
@@ -288,11 +244,7 @@
     "vwap": "below",
     "max_extension_pct": 0.025,
     "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
+    "skip_first_minutes": 5
    },
    "plan": "OKE short shares (failed_rally, XLE laggard), trigger < 86.99, stk stop 88.60, target 83.77",
    "stock_stop": 88.6,
@@ -328,11 +280,7 @@
     "vwap": "below",
     "max_extension_pct": 0.025,
     "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
+    "skip_first_minutes": 5
    },
    "plan": "CVX short shares (failed_rally, XLE laggard), trigger < 211.95, stk stop 215.53, target 204.79, ~57 sh",
    "stock_stop": 215.53,
@@ -350,190 +298,84 @@
    }
   },
   {
-   "id": "20261201-scalp-MSTR-C:entry",
-   "play_id": "20261201-scalp-MSTR-C",
-   "symbol": "MSTR",
+   "id": "20261201-swing-SBUX-C:entry",
+   "play_id": "20261201-swing-SBUX-C",
+   "symbol": "SBUX",
    "kind": "entry",
    "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "pm_break",
+   "expires": "2026-12-08",
+   "module": "swing",
+   "setup": "breakout",
    "direction": "call",
    "trigger": {
     "type": "above",
-    "price": 87.88
+    "price": 109.85
    },
    "confirmation": {
-    "max_extension_pct": 0.01,
     "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
     "vwap": "above",
-    "max_vwap_dist_pct": 0.005
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
    },
+   "plan": "SBUX call (breakout, XLY leader), trigger > 109.85, stk stop 104.30, target 120.95; contract 30-56 DTE (earnings 1/27), option stop -45% / x1.8",
+   "stock_stop": 104.3,
+   "target_stock": 120.95,
    "contract_rule": {
     "dte": [
-     0,
-     7
+     30,
+     56
     ],
     "delta": [
      0.4,
-     0.6
+     0.7
     ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "MSTR-20261201",
-   "stock_stop": 87.0,
-   "target_stock": 89.64,
-   "plan": "MSTR long shares on > 87.88 (PM high), stk stop 87.0, target 89.64 (2R); 15:05 close [tracked only: pm_break demoted, manual 22 C]",
-   "track_only": true
+    "max_spread_pct": 0.08
+   }
   },
   {
-   "id": "20261201-scalp-MSTR-C-orb:entry",
-   "play_id": "20261201-scalp-MSTR-C-orb",
-   "symbol": "MSTR",
+   "id": "20261201-swing-OVV-P:entry",
+   "play_id": "20261201-swing-OVV-P",
+   "symbol": "OVV",
    "kind": "entry",
    "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
+   "expires": "2026-12-08",
+   "module": "swing",
+   "setup": "failed_rally",
+   "direction": "put",
    "trigger": {
-    "type": "orb_high",
-    "minutes": 30
+    "type": "below",
+    "price": 63.13
    },
    "confirmation": {
-    "max_extension_pct": 0.01,
     "rvol_min": 1.0,
+    "vwap": "below",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
     "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "above",
-    "max_vwap_dist_pct": 0.005
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
    },
+   "plan": "OVV put (failed_rally, XOP laggard), trigger < 63.13, stk stop 64.95, target 59.49; option stop -45% / x1.8",
+   "stock_stop": 64.95,
+   "target_stock": 59.49,
    "contract_rule": {
     "dte": [
-     0,
-     7
+     30,
+     60
     ],
     "delta": [
      0.4,
-     0.6
+     0.7
     ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "MSTR-20261201",
-   "plan": "MSTR long shares on 30-min opening-range high break (twin of PM-high break 87.88); stop 1% / 2R; 15:05 close"
-  },
-  {
-   "id": "20261201-scalp-COIN-C-orb:entry",
-   "play_id": "20261201-scalp-COIN-C-orb",
-   "symbol": "COIN",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "above",
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "COIN-20261201",
-   "plan": "COIN long shares on 30-min opening-range high break (twin of PM-high break 112.35); stop 1% / 2R; 15:05 close"
-  },
-  {
-   "id": "20261201-scalp-NVDA-C:entry",
-   "play_id": "20261201-scalp-NVDA-C",
-   "symbol": "NVDA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 160.73
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "above",
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "NVDA-20261201",
-   "stock_stop": 159.12,
-   "target_stock": 163.95,
-   "plan": "NVDA long shares on > 160.73 (PM high), stk stop 159.12, target 163.95 (2R); 15:05 close [tracked only: pm_break demoted, manual 22 C]",
-   "track_only": true
-  },
-  {
-   "id": "20261201-scalp-NVDA-C-orb:entry",
-   "play_id": "20261201-scalp-NVDA-C-orb",
-   "symbol": "NVDA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "above",
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "NVDA-20261201",
-   "plan": "NVDA long shares on 30-min opening-range high break (twin of PM-high break 160.73); stop 1% / 2R; 15:05 close"
+    "max_spread_pct": 0.08
+   }
   }
  ],
  "scan": {
