@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-01T09:27:45.691954-05:00",
+ "as_of": "2026-12-01T09:37:47.755391-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 24325.61,
+ "equity": 24316.98,
  "last_equity": 24440.91,
  "cash": 10394.18,
- "buying_power": 30925.05,
- "long_market_value": 15828.8,
- "short_market_value": -1897.37,
+ "buying_power": 30926.96,
+ "long_market_value": 15814.9,
+ "short_market_value": -1892.1,
  "halted": false,
  "daytrade_count": 0,
  "pattern_day_trader": false,
@@ -28,39 +28,39 @@
    "qty": "-17",
    "side": "short",
    "avg_entry_price": "108.004706",
-   "current_price": "111.61",
-   "market_value": "-1897.37",
+   "current_price": "111.3",
+   "market_value": "-1892.1",
    "cost_basis": "-1836.080002",
-   "unrealized_pl": "-61.289998",
-   "unrealized_plpc": "-0.03338",
-   "unrealized_intraday_pl": "-130.9",
-   "change_today": "0.0741"
+   "unrealized_pl": "-56.019998",
+   "unrealized_plpc": "-0.03051",
+   "unrealized_intraday_pl": "-125.63",
+   "change_today": "0.07112"
   },
   {
    "symbol": "GILD",
    "qty": "20",
    "side": "long",
    "avg_entry_price": "175.641",
-   "current_price": "174.22",
-   "market_value": "3484.4",
+   "current_price": "174.83",
+   "market_value": "3496.6",
    "cost_basis": "3512.82",
-   "unrealized_pl": "-28.42",
-   "unrealized_plpc": "-0.00809",
-   "unrealized_intraday_pl": "-16.8",
-   "change_today": "-0.0048"
+   "unrealized_pl": "-16.22",
+   "unrealized_plpc": "-0.00462",
+   "unrealized_intraday_pl": "-4.6",
+   "change_today": "-0.00131"
   },
   {
    "symbol": "IWM",
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "274.32",
-   "market_value": "12344.4",
+   "current_price": "273.74",
+   "market_value": "12318.3",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "443.95002",
-   "unrealized_plpc": "0.03731",
-   "unrealized_intraday_pl": "32.4",
-   "change_today": "0.00263"
+   "unrealized_pl": "417.85002",
+   "unrealized_plpc": "0.03511",
+   "unrealized_intraday_pl": "6.3",
+   "change_today": "0.00051"
   }
  ],
  "orders": [
@@ -666,10 +666,6 @@
   }
  ],
  "equity_curve": [
-  {
-   "t": "2026-08-31",
-   "equity": 0.0
-  },
   {
    "t": "2026-09-01",
    "equity": 0.0
