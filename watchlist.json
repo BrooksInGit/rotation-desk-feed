@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T15:40:00Z",
- "source": "live: James switched execution to options 2026-12-01",
+ "updated_at": "2026-12-01T16:12:00Z",
+ "source": "hourly check 2026-12-01 11:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -350,84 +350,6 @@
    }
   },
   {
-   "id": "20261201-scalp-QQQ-C-orb:entry",
-   "play_id": "20261201-scalp-QQQ-C-orb",
-   "symbol": "QQQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "QQQ-20261201",
-   "plan": "QQQ long shares on 30-min opening-range high break (twin of PM-high break 666.25); stop 1% / 2R; 15:05 close"
-  },
-  {
-   "id": "20261201-scalp-QQQ-C-reclaim:entry",
-   "play_id": "20261201-scalp-QQQ-C-reclaim",
-   "symbol": "QQQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     655.56,
-     660.82
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "spy_block_pct": 0.0075,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 653.59,
-   "target_stock": 675.28,
-   "track_only": true,
-   "plan": "TRACKED QQQ reclaim of shelf 658.19 zone 655.56-660.82; stop 653.59, target 675.28"
-  },
-  {
    "id": "20261201-scalp-MSTR-C:entry",
    "play_id": "20261201-scalp-MSTR-C",
    "symbol": "MSTR",
@@ -498,78 +420,6 @@
    },
    "pair": "MSTR-20261201",
    "plan": "MSTR long shares on 30-min opening-range high break (twin of PM-high break 87.88); stop 1% / 2R; 15:05 close"
-  },
-  {
-   "id": "20261201-scalp-HOOD-C:entry",
-   "play_id": "20261201-scalp-HOOD-C",
-   "symbol": "HOOD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 75.16
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "HOOD-20261201",
-   "stock_stop": 74.41,
-   "target_stock": 76.66,
-   "plan": "HOOD long shares on > 75.16 (PM high), stk stop 74.41, target 76.66 (2R); 15:05 close"
-  },
-  {
-   "id": "20261201-scalp-HOOD-C-orb:entry",
-   "play_id": "20261201-scalp-HOOD-C-orb",
-   "symbol": "HOOD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "HOOD-20261201",
-   "plan": "HOOD long shares on 30-min opening-range high break (twin of PM-high break 75.16); stop 1% / 2R; 15:05 close"
   },
   {
    "id": "20261201-scalp-HOOD-C-reclaim:entry",
@@ -837,84 +687,6 @@
    "plan": "MU long shares on 30-min opening-range high break (twin of PM-high break 716.99); stop 1% / 2R; 15:05 close"
   },
   {
-   "id": "20261201-scalp-MU-C-reclaim:entry",
-   "play_id": "20261201-scalp-MU-C-reclaim",
-   "symbol": "MU",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     687.7,
-     693.22
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "spy_block_pct": 0.0075,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 685.64,
-   "target_stock": 716.98,
-   "track_only": true,
-   "plan": "TRACKED MU reclaim of prior_close 690.46 zone 687.7-693.22; stop 685.64, target 716.98"
-  },
-  {
-   "id": "20261201-scalp-SMCI-C-orb:entry",
-   "play_id": "20261201-scalp-SMCI-C-orb",
-   "symbol": "SMCI",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "SMCI-20261201",
-   "plan": "SMCI long shares on 30-min opening-range high break (twin of PM-high break 24.85); stop 1% / 2R; 15:05 close"
-  },
-  {
    "id": "20261201-scalp-SMCI-C-reclaim:entry",
    "play_id": "20261201-scalp-SMCI-C-reclaim",
    "symbol": "SMCI",
@@ -956,41 +728,6 @@
    "target_stock": 25.01,
    "track_only": true,
    "plan": "TRACKED SMCI reclaim of prior_high 24.37 zone 24.27-24.47; stop 24.2, target 25.01"
-  },
-  {
-   "id": "20261201-scalp-IONQ-C-orb:entry",
-   "play_id": "20261201-scalp-IONQ-C-orb",
-   "symbol": "IONQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "IONQ-20261201",
-   "plan": "IONQ long shares on 30-min opening-range high break (twin of PM-high break 27.26); stop 1% / 2R; 15:05 close"
   },
   {
    "id": "20261201-scalp-IONQ-C-reclaim:entry",
@@ -1036,25 +773,26 @@
    "plan": "TRACKED IONQ reclaim of prior_close 26.26 zone 26.15-26.37; stop 26.07, target 27.25"
   },
   {
-   "id": "20261201-scalp-SOFI-C-orb:entry",
-   "play_id": "20261201-scalp-SOFI-C-orb",
-   "symbol": "SOFI",
+   "id": "20261201-scalp-APP-C:entry",
+   "play_id": "20261201-scalp-APP-C",
+   "symbol": "APP",
    "kind": "entry",
    "status": "active",
    "expires": "2026-12-01",
+   "armed_after": "2026-12-01T16:10:00Z",
    "module": "scalp",
-   "setup": "orb",
+   "setup": "intraday_break",
    "direction": "call",
    "trigger": {
-    "type": "orb_high",
-    "minutes": 30
+    "type": "above",
+    "price": 433.96
    },
    "confirmation": {
-    "max_extension_pct": 0.01,
     "rvol_min": 1.0,
-    "skip_first_minutes": 5,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
     "spy_block_pct": 0.0,
-    "vwap": "above"
+    "skip_first_minutes": 5
    },
    "contract_rule": {
     "dte": [
@@ -1067,49 +805,9 @@
     ],
     "max_spread_pct": 0.05
    },
-   "pair": "SOFI-20261201",
-   "plan": "SOFI long shares on 30-min opening-range high break (twin of PM-high break 13.94); stop 1% / 2R; 15:05 close"
-  },
-  {
-   "id": "20261201-swing-RCL-C:entry",
-   "play_id": "20261201-swing-RCL-C",
-   "symbol": "RCL",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-08",
-   "armed_after": "2026-12-01T15:12:00Z",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 322.64
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "RCL long shares (breakout, XLY leader, found intraday 10:05), trigger > 322.64, stk stop 303.90, target 360.12, ~12 sh",
-   "stock_stop": 303.9,
-   "target_stock": 360.12,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
+   "stock_stop": 427.64,
+   "target_stock": 446.59,
+   "plan": "APP call (intraday_break, found 11:05), trigger > 433.96 (HOD), stk stop 427.64 (base low), target 446.59 (2R); contract by rule (~12/04 $435C); 15:05 close"
   }
  ],
  "scan": {
