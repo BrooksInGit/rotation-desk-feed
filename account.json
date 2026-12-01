@@ -1,13 +1,13 @@
 {
- "as_of": "2026-11-30T21:52:04.653540-05:00",
+ "as_of": "2026-11-30T22:52:06.726204-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 24401.28,
+ "equity": 24402.85,
  "last_equity": 24468.34,
  "cash": 10394.44,
- "buying_power": 31107.4,
- "long_market_value": 15851.0,
- "short_market_value": -1844.16,
+ "buying_power": 31107.61,
+ "long_market_value": 15853.25,
+ "short_market_value": -1844.84,
  "halted": false,
  "daytrade_count": 0,
  "pattern_day_trader": false,
@@ -28,13 +28,13 @@
    "qty": "-17",
    "side": "short",
    "avg_entry_price": "108.004706",
-   "current_price": "108.48",
-   "market_value": "-1844.16",
+   "current_price": "108.52",
+   "market_value": "-1844.84",
    "cost_basis": "-1836.080002",
-   "unrealized_pl": "-8.079998",
-   "unrealized_plpc": "-0.0044",
-   "unrealized_intraday_pl": "-24.48",
-   "change_today": "0.01345"
+   "unrealized_pl": "-8.759998",
+   "unrealized_plpc": "-0.00477",
+   "unrealized_intraday_pl": "-78.37",
+   "change_today": "0.04437"
   },
   {
    "symbol": "GILD",
@@ -46,21 +46,21 @@
    "cost_basis": "3512.82",
    "unrealized_pl": "-11.62",
    "unrealized_plpc": "-0.00331",
-   "unrealized_intraday_pl": "-38.8",
-   "change_today": "-0.01096"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "IWM",
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "274.44",
-   "market_value": "12349.8",
+   "current_price": "274.49",
+   "market_value": "12352.05",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "449.35002",
-   "unrealized_plpc": "0.03776",
-   "unrealized_intraday_pl": "29.25",
-   "change_today": "0.00237"
+   "unrealized_pl": "451.60002",
+   "unrealized_plpc": "0.03795",
+   "unrealized_intraday_pl": "40.05",
+   "change_today": "0.00325"
   }
  ],
  "orders": [
