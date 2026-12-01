@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T16:12:00Z",
- "source": "hourly check 2026-12-01 11:05",
+ "updated_at": "2026-12-01T17:10:00Z",
+ "source": "hourly check 2026-12-01 12:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -422,49 +422,6 @@
    "plan": "MSTR long shares on 30-min opening-range high break (twin of PM-high break 87.88); stop 1% / 2R; 15:05 close"
   },
   {
-   "id": "20261201-scalp-HOOD-C-reclaim:entry",
-   "play_id": "20261201-scalp-HOOD-C-reclaim",
-   "symbol": "HOOD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     71.51,
-     72.09
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "spy_block_pct": 0.0075,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 71.3,
-   "target_stock": 75.15,
-   "track_only": true,
-   "plan": "TRACKED HOOD reclaim of shelf 71.8 zone 71.51-72.09; stop 71.3, target 75.15"
-  },
-  {
    "id": "20261201-scalp-COIN-C-orb:entry",
    "play_id": "20261201-scalp-COIN-C-orb",
    "symbol": "COIN",
@@ -498,49 +455,6 @@
    },
    "pair": "COIN-20261201",
    "plan": "COIN long shares on 30-min opening-range high break (twin of PM-high break 112.35); stop 1% / 2R; 15:05 close"
-  },
-  {
-   "id": "20261201-scalp-COIN-C-reclaim:entry",
-   "play_id": "20261201-scalp-COIN-C-reclaim",
-   "symbol": "COIN",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     109.31,
-     110.19
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "spy_block_pct": 0.0075,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 108.98,
-   "target_stock": 112.34,
-   "track_only": true,
-   "plan": "TRACKED COIN reclaim of shelf 109.75 zone 109.31-110.19; stop 108.98, target 112.34"
   },
   {
    "id": "20261201-scalp-NVDA-C:entry",
@@ -615,177 +529,19 @@
    "plan": "NVDA long shares on 30-min opening-range high break (twin of PM-high break 160.73); stop 1% / 2R; 15:05 close"
   },
   {
-   "id": "20261201-scalp-MU-C:entry",
-   "play_id": "20261201-scalp-MU-C",
-   "symbol": "MU",
+   "id": "20261201-scalp-PLTR-C:entry",
+   "play_id": "20261201-scalp-PLTR-C",
+   "symbol": "PLTR",
    "kind": "entry",
    "status": "active",
    "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 716.99
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "MU-20261201",
-   "stock_stop": 709.82,
-   "target_stock": 731.33,
-   "plan": "MU long shares on > 716.99 (PM high), stk stop 709.82, target 731.33 (2R); 15:05 close"
-  },
-  {
-   "id": "20261201-scalp-MU-C-orb:entry",
-   "play_id": "20261201-scalp-MU-C-orb",
-   "symbol": "MU",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "MU-20261201",
-   "plan": "MU long shares on 30-min opening-range high break (twin of PM-high break 716.99); stop 1% / 2R; 15:05 close"
-  },
-  {
-   "id": "20261201-scalp-SMCI-C-reclaim:entry",
-   "play_id": "20261201-scalp-SMCI-C-reclaim",
-   "symbol": "SMCI",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     24.27,
-     24.47
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "spy_block_pct": 0.0075,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 24.2,
-   "target_stock": 25.01,
-   "track_only": true,
-   "plan": "TRACKED SMCI reclaim of prior_high 24.37 zone 24.27-24.47; stop 24.2, target 25.01"
-  },
-  {
-   "id": "20261201-scalp-IONQ-C-reclaim:entry",
-   "play_id": "20261201-scalp-IONQ-C-reclaim",
-   "symbol": "IONQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     26.15,
-     26.37
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "rvol_min": 1.0,
-    "spy_block_pct": 0.0075,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 26.07,
-   "target_stock": 27.25,
-   "track_only": true,
-   "plan": "TRACKED IONQ reclaim of prior_close 26.26 zone 26.15-26.37; stop 26.07, target 27.25"
-  },
-  {
-   "id": "20261201-scalp-APP-C:entry",
-   "play_id": "20261201-scalp-APP-C",
-   "symbol": "APP",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "armed_after": "2026-12-01T16:10:00Z",
+   "armed_after": "2026-12-01T17:10:00Z",
    "module": "scalp",
    "setup": "intraday_break",
    "direction": "call",
    "trigger": {
     "type": "above",
-    "price": 433.96
+    "price": 180.79
    },
    "confirmation": {
     "rvol_min": 1.0,
@@ -805,9 +561,9 @@
     ],
     "max_spread_pct": 0.05
    },
-   "stock_stop": 427.64,
-   "target_stock": 446.59,
-   "plan": "APP call (intraday_break, found 11:05), trigger > 433.96 (HOD), stk stop 427.64 (base low), target 446.59 (2R); contract by rule (~12/04 $435C); 15:05 close"
+   "stock_stop": 178.5,
+   "target_stock": 185.37,
+   "plan": "PLTR call (intraday_break, found 12:05), trigger > 180.79 (HOD), stk stop 178.50 (base low), target 185.37 (2R); contract by rule (~12/04 $180C); 15:05 close"
   }
  ],
  "scan": {
