@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T15:14:00Z",
- "source": "hourly check 2026-12-01 10:05 ET",
+ "updated_at": "2026-12-01T15:40:00Z",
+ "source": "live: James switched execution to options 2026-12-01",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -44,7 +44,18 @@
    },
    "plan": "FANG short shares (breakdown, XOP laggard), trigger < 172.07, stk stop 180.2, target 155.81",
    "stock_stop": 180.2,
-   "target_stock": 155.81
+   "target_stock": 155.81,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
   },
   {
    "id": "20261124-swing-NFLX-P:entry",
@@ -69,7 +80,18 @@
    },
    "plan": "NFLX short shares (breakdown, individual laggard), trigger < 56.55, stk stop 59.75, target 50.15",
    "stock_stop": 59.75,
-   "target_stock": 50.15
+   "target_stock": 50.15,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
   },
   {
    "id": "20261125-swing-AAPL-C:entry",
@@ -94,7 +116,18 @@
    },
    "plan": "AAPL long shares (breakout, individual leader), trigger > 360.84, stk stop 340.30, target 401.92",
    "stock_stop": 340.3,
-   "target_stock": 401.92
+   "target_stock": 401.92,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
   },
   {
    "id": "20261125-swing-PGR-C:entry",
@@ -119,7 +152,18 @@
    },
    "plan": "PGR long shares (breakout, XLF), trigger > 241.03, stk stop 224.00, target 275.09",
    "stock_stop": 224.0,
-   "target_stock": 275.09
+   "target_stock": 275.09,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
   },
   {
    "play_id": "20261118-swing-COIN-P-no_rvol",
@@ -212,7 +256,18 @@
    },
    "plan": "WMB short shares (failed_rally, XLE laggard), trigger < 66.78, stk stop 67.95, target 64.44",
    "stock_stop": 67.95,
-   "target_stock": 64.44
+   "target_stock": 64.44,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
   },
   {
    "id": "20261127-swing-OKE-P:entry",
@@ -241,7 +296,18 @@
    },
    "plan": "OKE short shares (failed_rally, XLE laggard), trigger < 86.99, stk stop 88.60, target 83.77",
    "stock_stop": 88.6,
-   "target_stock": 83.77
+   "target_stock": 83.77,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
   },
   {
    "id": "20261130-swing-CVX-P:entry",
@@ -270,7 +336,18 @@
    },
    "plan": "CVX short shares (failed_rally, XLE laggard), trigger < 211.95, stk stop 215.53, target 204.79, ~57 sh",
    "stock_stop": 215.53,
-   "target_stock": 204.79
+   "target_stock": 204.79,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
   },
   {
    "id": "20261201-scalp-QQQ-C-orb:entry",
@@ -1021,7 +1098,18 @@
    },
    "plan": "RCL long shares (breakout, XLY leader, found intraday 10:05), trigger > 322.64, stk stop 303.90, target 360.12, ~12 sh",
    "stock_stop": 303.9,
-   "target_stock": 360.12
+   "target_stock": 360.12,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
   }
  ],
  "scan": {
@@ -2276,6 +2364,7 @@
   }
  },
  "execution": {
-  "max_positions": 999
+  "max_positions": 999,
+  "instrument": "options"
  }
 }

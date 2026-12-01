@@ -1,8 +1,17 @@
 """Rotation Desk order execution (Alpaca PAPER account only).
 
-When the monitor confirms a desk entry, this places a share bracket order in the desk's own Alpaca paper account:
-a marketable limit entry plus a stop and a target that Alpaca holds server-side (one cancels the other), so exits
-work even if the monitor is down. Scalps are flattened at 15:05 ET. Never trades tracked-only or volume-twin plays.
+When the monitor confirms a desk entry, this places an order in the desk's own Alpaca paper account.
+
+instrument "options" (set in watchlist.json "execution", James 2026-12-01): buy the contract the monitor picked at the
+trigger (long calls for calls, long puts for puts; never sells to open). Sized so a hit of the armed option stop loses
+about equity x risk_pct, capped at premium_cap_pct of equity. Options cannot carry Alpaca brackets, so the monitor's
+exit events (option_stop / option_target / stock stop / target / 15:05 time_exit) close the position (on_exit).
+When no contract met the rule, or the account cannot trade options, the play falls back to the share bracket below.
+
+instrument "shares" (default): a share bracket order: a marketable limit entry plus a stop and a target that Alpaca
+holds server-side (one cancels the other), so exits work even if the monitor is down.
+
+Scalps are flattened at 15:05 ET. Never trades tracked-only or volume-twin plays.
 
 Safety:
 - paper endpoint only (EXEC_MODE must be "paper"; anything else disables execution)
@@ -30,8 +39,9 @@ log = logging.getLogger("desk-exec")
 PAPER = "https://paper-api.alpaca.markets"
 
 DEFAULTS = {
-    "scalp": {"risk_pct": 0.005, "tif": "day"},
-    "swing": {"risk_pct": 0.01, "tif": "gtc"},
+    "instrument": "shares",       # "options" = buy the monitor's contract (share bracket only as a fallback)
+    "scalp": {"risk_pct": 0.005, "tif": "day", "premium_cap_pct": 0.10},
+    "swing": {"risk_pct": 0.01, "tif": "gtc", "premium_cap_pct": 0.15},
     "max_notional_frac": 0.5,     # one position at most half the account
     "max_positions": 3,
     "daily_loss_pct": 0.02,
@@ -64,6 +74,37 @@ def size_order(equity: float, buying_power: float, price: float, stop: float, ri
     qty = math.floor(equity * risk_pct / per_share)
     cap = math.floor(min(equity * max_notional_frac, buying_power * 0.95) / price)
     return max(0, min(qty, cap))
+
+
+def is_option_symbol(s: str) -> bool:
+    """OCC symbol: root + YYMMDD + C/P + 8-digit strike."""
+    s = str(s or "")
+    return len(s) > 15 and s[-9] in "CP" and s[-8:].isdigit() and s[-15:-9].isdigit()
+
+
+def option_root(s: str) -> str:
+    return s[:-15]
+
+
+def size_option(equity: float, buying_power: float, fill: float, option_stop: float, risk_pct: float,
+                premium_cap_pct: float) -> int:
+    """Contracts so a hit of the option stop loses about equity x risk_pct, premium capped at premium_cap_pct."""
+    per = (fill - option_stop) * 100
+    if fill <= 0 or per <= 0:
+        return 0
+    qty = math.floor(equity * risk_pct / per)
+    cap = math.floor(min(equity * premium_cap_pct, buying_power * 0.95) / (fill * 100))
+    return max(0, min(qty, cap))
+
+
+def option_body(osym: str, qty: int, limit: float, client_id: str) -> dict:
+    return {"symbol": osym, "qty": str(qty), "side": "buy", "type": "limit", "time_in_force": "day",
+            "limit_price": f"{limit:.2f}", "client_order_id": client_id}
+
+
+def holds_underlying(positions: list[dict], sym: str) -> bool:
+    return any(p["symbol"] == sym or (is_option_symbol(p["symbol"]) and option_root(p["symbol"]) == sym)
+               for p in positions)
 
 
 def bracket_body(symbol: str, side: str, qty: int, price: float, stop: float, target: float, tif: str,
@@ -101,6 +142,7 @@ class Executor:
         self.tg_send, self.tg_token, self.tg_chat, self.record = tg_send, tg_token, str(tg_chat), record
         self.p = json.loads(json.dumps(DEFAULTS))
         self.flattened_on = None
+        self.closing: set[str] = set()
         self.tg_offset = None
         self.S = requests.Session()
         if self.enabled:
@@ -157,13 +199,39 @@ class Executor:
         exits = ev.get("exits") or {}
         stop, target = exits.get("stop"), exits.get("target")
         pid = raw.get("play_id") or raw.get("id")
-        skip = self._skip_reason(module, long, sym)
-        if not skip and (not stop or not target):
+        o = ev.get("option") or {}
+        fallback = None
+        use_opt = self.p.get("instrument") == "options"
+        if use_opt:
+            if not (o.get("symbol") and o.get("ask") and exits.get("option_stop")):
+                use_opt, fallback = False, "no option contract at the trigger (" + (ev.get("note") or "no quote") + ")"
+        skip = self._skip_reason(module, long or use_opt, sym)
+        if not skip and not use_opt and (not stop or not target):
             skip = "no stop/target armed"
         if skip:
             self._note(ev, pid, sym, "skipped", skip)
             return
         acct = self.account()
+        if use_opt:
+            lvl = acct.get("options_trading_level")
+            if lvl is not None and int(lvl) < 2:
+                use_opt, fallback = False, f"account options level {lvl} cannot buy calls/puts"
+        if use_opt:
+            if self._enter_option(raw, ev, acct, pid, sym, module, o, exits):
+                return
+            fallback = "option size rounds to 0 contracts at the risk/premium caps"
+        if fallback and not long:
+            # the short-side checks were skipped while an option was still possible
+            why = None
+            if not acct.get("shorting_enabled", True):
+                why = "shorting disabled"
+            else:
+                a = self._req("GET", f"/v2/assets/{sym}")
+                if not (a.get("shortable") and a.get("easy_to_borrow")):
+                    why = f"{sym} not easy to borrow for a short"
+            if why:
+                self._note(ev, pid, sym, "skipped", f"{fallback}; {why}")
+                return
         equity, bp = float(acct["equity"]), float(acct.get("buying_power") or acct["equity"])
         mp = self.p.get(module, self.p["scalp"])
         qty = size_order(equity, bp, price, float(stop), mp["risk_pct"], self.p["max_notional_frac"])
@@ -176,11 +244,38 @@ class Executor:
         self.record({"kind": "order", "status": "submitted", "play_id": pid, "symbol": sym, "entry_event": ev["id"],
                      "order_id": o.get("id"), "side": body["side"], "qty": qty, "limit": body["limit_price"],
                      "stop": body["stop_loss"]["stop_price"], "target": body["take_profit"]["limit_price"],
+                     "instrument": "shares", **({"fallback": fallback} if fallback else {}),
                      "time": datetime.now().astimezone().isoformat(), "account": "alpaca-paper"})
         log.info("paper order %s %s %d @ %s", body["side"], sym, qty, body["limit_price"])
         plan = {"stop": body["stop_loss"]["stop_price"], "target": body["take_profit"]["limit_price"],
                 "module": module}
         self.loop.call_soon_threadsafe(lambda: asyncio.ensure_future(self.watch_fill(o["id"], pid, sym, plan)))
+
+    def _enter_option(self, raw: dict, ev: dict, acct: dict, pid: str, sym: str, module: str, o: dict,
+                      exits: dict) -> bool:
+        """Buy the monitor's contract. Returns False when the size rounds to 0 (caller falls back to shares)."""
+        equity, bp = float(acct["equity"]), float(acct.get("buying_power") or acct["equity"])
+        mp = self.p.get(module, self.p["scalp"])
+        fill = float(o.get("fill_est") or o["ask"])
+        ostop = float(exits["option_stop"])
+        qty = size_option(equity, bp, fill, ostop, mp["risk_pct"], mp.get("premium_cap_pct", 0.10))
+        if qty < 1:
+            return False
+        limit = float(o["ask"])  # marketable: the live ask is already a valid tick
+        body = option_body(o["symbol"], qty, limit, f"rd-{pid}"[:48])
+        r = self._req("POST", "/v2/orders", json=body)
+        self.record({"kind": "order", "status": "submitted", "play_id": pid, "symbol": sym, "entry_event": ev["id"],
+                     "order_id": r.get("id"), "side": "buy", "qty": qty, "limit": body["limit_price"],
+                     "instrument": "option", "option_symbol": o["symbol"], "option_label": o.get("label"),
+                     "option_stop": exits.get("option_stop"), "option_target": exits.get("option_target"),
+                     "stop": exits.get("stop"), "target": exits.get("target"),
+                     "time": datetime.now().astimezone().isoformat(), "account": "alpaca-paper"})
+        log.info("paper option order buy %s %d @ %s", o["symbol"], qty, body["limit_price"])
+        plan = {"module": module, "instrument": "option", "label": o.get("label") or o["symbol"],
+                "option_stop": exits.get("option_stop"), "option_target": exits.get("option_target"),
+                "stop": exits.get("stop"), "target": exits.get("target")}
+        self.loop.call_soon_threadsafe(lambda: asyncio.ensure_future(self.watch_fill(r["id"], pid, sym, plan)))
+        return True
 
     def _skip_reason(self, module: str, long: bool, sym: str) -> str | None:
         if self.halted:
@@ -199,7 +294,7 @@ class Executor:
         pos = self.positions()
         if len(pos) >= self.p["max_positions"]:
             return f"{len(pos)} positions open (max {self.p['max_positions']})"
-        if any(p["symbol"] == sym for p in pos):
+        if holds_underlying(pos, sym):
             return f"already holding {sym}"
         if not long and not acct.get("shorting_enabled", True):
             return (f"shorting disabled on the account (equity ${eq:,.2f}; Alpaca allows short selling "
@@ -225,12 +320,22 @@ class Executor:
             except Exception:
                 continue
             if o.get("status") == "filled":
+                p = plan or {}
+                opt = p.get("instrument") == "option"
                 self.record({"kind": "fill", "play_id": pid, "symbol": sym, "order_id": order_id,
                              "qty": o.get("filled_qty"), "price": o.get("filled_avg_price"),
+                             "instrument": "option" if opt else "shares",
+                             **({"option_symbol": o.get("symbol")} if opt else {}),
                              "time": o.get("filled_at") or datetime.now().astimezone().isoformat(),
                              "account": "alpaca-paper"})
                 px, q = float(o["filled_avg_price"]), int(float(o.get("filled_qty") or 0))
-                p = plan or {}
+                if opt:
+                    risk = q * 100 * (px - float(p["option_stop"])) if p.get("option_stop") else None
+                    await self.tg_send(f"BOUGHT {q} {p.get('label')} @ ${px:.2f} ({p.get('module', '')})"
+                                       f"\noption stop ${p.get('option_stop')} · target ${p.get('option_target')}"
+                                       f" · stock stop ${p.get('stop')}" + (f" · risk ${risk:,.0f}" if risk else "")
+                                       + "\npaper account")
+                    return
                 risk = q * abs(px - float(p["stop"])) if p.get("stop") else None
                 verb = "BOUGHT" if o.get("side") == "buy" else "SHORTED"
                 await self.tg_send(f"{verb} {q} {sym} @ ${px:.2f} ({p.get('module', '')})"
@@ -272,12 +377,90 @@ class Executor:
         self.flattened_on = today
         held = {p["symbol"] for p in await asyncio.to_thread(self.positions)}
         mine = held & scalp_symbols
-        if not mine:
+        if mine:
+            closed = await asyncio.to_thread(self._close_symbols, mine)
+            self.record({"kind": "order", "status": "time_exit", "symbols": sorted(mine),
+                         "time": datetime.now().astimezone().isoformat(), "account": "alpaca-paper"})
+            await self.tg_send("CLOSED at 15:05 (scalp time exit): " + ", ".join(closed) + "\npaper account")
+        # option scalps are closed by the time_exit events (on_exit, with a P&L record); after a pause, close any
+        # option position on a scalp underlying that is still open as a safety net
+        await asyncio.sleep(20)
+        held = {p["symbol"] for p in await asyncio.to_thread(self.positions)}
+        left = {s for s in held if is_option_symbol(s) and option_root(s) in scalp_symbols}
+        if left:
+            closed = await asyncio.to_thread(self._close_symbols, left)
+            self.record({"kind": "order", "status": "time_exit", "symbols": sorted(left), "instrument": "option",
+                         "time": datetime.now().astimezone().isoformat(), "account": "alpaca-paper"})
+            await self.tg_send("CLOSED at 15:05 (option scalp time exit, safety net): " + ", ".join(closed)
+                               + "\npaper account")
+
+    async def on_exit(self, raw: dict, ev: dict) -> None:
+        """A monitor exit event fired for a desk play: if the play holds an option position, sell it to close.
+        (Share plays are closed by their Alpaca bracket; nothing to do here.)"""
+        if not self.enabled:
             return
-        closed = await asyncio.to_thread(self._close_symbols, mine)
-        self.record({"kind": "order", "status": "time_exit", "symbols": sorted(mine),
-                     "time": datetime.now().astimezone().isoformat(), "account": "alpaca-paper"})
-        await self.tg_send("CLOSED at 15:05 (scalp time exit): " + ", ".join(closed) + "\npaper account")
+        pid = raw.get("play_id")
+        if not pid or pid in self.closing:
+            return
+        try:
+            await asyncio.to_thread(self._exit_option, pid, raw.get("symbol"), ev)
+        except Exception as e:
+            log.exception("option exit failed")
+            self.record({"kind": "order", "status": "error", "reason": f"option exit: {str(e)[:250]}", "play_id": pid,
+                         "symbol": raw.get("symbol"), "time": datetime.now().astimezone().isoformat(),
+                         "account": "alpaca-paper"})
+            await self.tg_send(f"PAPER OPTION EXIT FAILED {raw.get('symbol')}: {str(e)[:200]}")
+
+    def _exit_option(self, pid: str, sym: str, ev: dict) -> None:
+        try:
+            entry = self._req("GET", "/v2/orders:by_client_order_id", params={"client_order_id": f"rd-{pid}"[:48]})
+        except RuntimeError:
+            return  # no desk order for this play
+        osym = entry.get("symbol")
+        if not is_option_symbol(osym) or entry.get("status") not in ("filled", "partially_filled"):
+            return
+        pos = next((p for p in self.positions() if p["symbol"] == osym), None)
+        if not pos or int(float(pos.get("qty") or 0)) <= 0:
+            return
+        self.closing.add(pid)
+        q = int(float(pos["qty"]))
+        body = {"symbol": osym, "qty": str(q), "side": "sell", "type": "market", "time_in_force": "day",
+                "client_order_id": f"rdx-{pid}"[:48]}
+        o = self._req("POST", "/v2/orders", json=body)
+        reason = ev.get("kind")
+        self.record({"kind": "order", "status": "submitted", "play_id": pid, "symbol": sym, "order_id": o.get("id"),
+                     "side": "sell", "qty": q, "instrument": "option", "option_symbol": osym, "reason": reason,
+                     "exit_event": ev.get("id"), "time": datetime.now().astimezone().isoformat(), "account": "alpaca-paper"})
+        log.info("paper option close %s %d (%s)", osym, q, reason)
+        info = {"entry": float(entry.get("filled_avg_price") or pos.get("avg_entry_price") or 0), "qty": q,
+                "osym": osym, "reason": reason}
+        self.loop.call_soon_threadsafe(lambda: asyncio.ensure_future(self.watch_close(o["id"], pid, sym, info)))
+
+    async def watch_close(self, order_id: str, pid: str, sym: str, info: dict) -> None:
+        for _ in range(60):
+            await asyncio.sleep(5)
+            try:
+                o = await asyncio.to_thread(self._req, "GET", f"/v2/orders/{order_id}")
+            except Exception:
+                continue
+            if o.get("status") == "filled":
+                px, q = float(o["filled_avg_price"]), int(float(o.get("filled_qty") or info["qty"]))
+                pnl = (px - info["entry"]) * q * 100
+                self.record({"kind": "exit_fill", "play_id": pid, "symbol": sym, "instrument": "option",
+                             "option_symbol": info["osym"], "reason": info["reason"], "qty": q, "price": px,
+                             "entry_price": info["entry"], "pnl": round(pnl, 2),
+                             "time": o.get("filled_at") or datetime.now().astimezone().isoformat(),
+                             "account": "alpaca-paper"})
+                await self.tg_send(f"SOLD {q} {info['osym']} @ ${px:.2f} ({info['reason']})\n"
+                                   f"{'+' if pnl >= 0 else '−'}${abs(pnl):,.2f}\npaper account")
+                return
+            if o.get("status") in ("canceled", "expired", "rejected"):
+                self.closing.discard(pid)
+                self.record({"kind": "order", "status": o["status"], "play_id": pid, "symbol": sym,
+                             "order_id": order_id, "instrument": "option", "reason": "option close not filled",
+                             "time": datetime.now().astimezone().isoformat(), "account": "alpaca-paper"})
+                await self.tg_send(f"PAPER OPTION CLOSE {o['status'].upper()} {info['osym']} - position still open")
+                return
 
     async def exit_loop(self) -> None:
         """Every 30 s: tell James when a bracket stop or target closes a desk position (legs filled after start)."""
@@ -351,6 +534,8 @@ class Executor:
             "long_market_value": float(a.get("long_market_value") or 0),
             "short_market_value": float(a.get("short_market_value") or 0),
             "halted": self.halted,
+            "instrument": self.p.get("instrument", "shares"),
+            "options_trading_level": a.get("options_trading_level"),
             "daytrade_count": int(a.get("daytrade_count") or 0),
             "pattern_day_trader": bool(a.get("pattern_day_trader")),
             "trading_blocked": bool(a.get("trading_blocked") or a.get("account_blocked")),

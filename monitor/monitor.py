@@ -8,8 +8,9 @@ and writes the event back to the feed repo so the desk can use it as the paper
 fill. A 30-second sweep of 1-minute bars backs up the stream, so a dropped
 connection never means a missed level.
 
-It never trades from this file. When monitor/exec.env holds Alpaca PAPER keys, executor.py places share
-bracket orders for confirmed desk entries in that paper account (see executor.py for the safety limits).
+It never trades from this file. When monitor/exec.env holds Alpaca PAPER keys, executor.py places orders for
+confirmed desk entries in that paper account: option contracts when watchlist.json "execution.instrument" is
+"options" (exits sent here via executor.on_exit), else share brackets (see executor.py for the safety limits).
 
 Settings come from environment variables; see .env.example.
 """
@@ -528,6 +529,11 @@ class Monitor:
                 for k in ("leg", "variant", "entry_event"):
                     if item.raw.get(k):
                         ev[k] = item.raw[k]
+                # options execution: any exit on a desk play closes its option position (executor.on_exit)
+                if item.kind in core.STOCK_EXIT_KINDS | core.OPTION_EXIT_KINDS | {"time_exit"} and not (
+                        item.raw.get("track_only") or item.raw.get("variant") or item.raw.get("quiet")):
+                    asyncio.get_running_loop().call_later(
+                        0.5, lambda r=dict(item.raw), e=ev: asyncio.ensure_future(self.exec.on_exit(r, e)))
             self.repo.pending.append(ev)
             log.info("%s %s %s @ %.2f (%s)", ev["kind"], item.symbol, "confirmed" if ev.get("confirmed", True) else "unconfirmed", price, source)
             if not item.raw.get("quiet"):
