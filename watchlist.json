@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T18:10:00Z",
- "source": "hourly check 2026-12-01 13:05",
+ "updated_at": "2026-12-01T19:12:00Z",
+ "source": "hourly check 2026-12-01 14:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -527,43 +527,6 @@
    },
    "pair": "NVDA-20261201",
    "plan": "NVDA long shares on 30-min opening-range high break (twin of PM-high break 160.73); stop 1% / 2R; 15:05 close"
-  },
-  {
-   "id": "20261201-scalp-PLTR-C:entry",
-   "play_id": "20261201-scalp-PLTR-C",
-   "symbol": "PLTR",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-01",
-   "armed_after": "2026-12-01T17:10:00Z",
-   "module": "scalp",
-   "setup": "intraday_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 180.79
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 178.5,
-   "target_stock": 185.37,
-   "plan": "PLTR call (intraday_break, found 12:05), trigger > 180.79 (HOD), stk stop 178.50 (base low), target 185.37 (2R); contract by rule (~12/04 $180C); 15:05 close"
   }
  ],
  "scan": {
