@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T19:40:00Z",
- "source": "live rule change 2026-12-01 (manual 22)",
+ "updated_at": "2026-12-01T20:10:00Z",
+ "source": "hourly check 2026-12-01 15:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
