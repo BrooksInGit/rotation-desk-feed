@@ -55,6 +55,17 @@ def test_session_stats_and_confirmation():
     assert names == {"extension", "market"}
     early = datetime(2026, 11, 9, 9, 40, tzinfo=ET)
     assert any(x.name == "open" and not x.ok for x in c.confirm_entry(item, "above", 100.2, 100.3, early, stats, 2e6, 0))
+    # manual 22 A: max distance from VWAP (VWAP 100 here)
+    item.raw["confirmation"]["max_vwap_dist_pct"] = 0.005
+    near = {x.name: x.ok for x in c.confirm_entry(item, "above", 100.2, 100.4, at, stats, 2e6, 0.001)}
+    assert near["vwap_dist"] is True
+    far = {x.name: x.ok for x in c.confirm_entry(item, "above", 100.6, 100.6, at, stats, 2e6, 0.001)}
+    assert far["vwap_dist"] is False and far["vwap"] is True
+    put = Item({"symbol": "XLE", "kind": "entry", "trigger": {"type": "below", "price": 99.4},
+                "confirmation": {"vwap": "below", "max_vwap_dist_pct": 0.005}})
+    assert {x.name: x.ok for x in c.confirm_entry(put, "below", 99.4, 99.4, at, stats, None, None)}["vwap_dist"] is False
+    # wrong side of VWAP is reported by the vwap check only
+    assert "vwap_dist" not in {x.name for x in c.confirm_entry(put, "below", 100.4, 100.4, at, stats, None, None)}
 
 
 def test_occ_and_contract_pick():

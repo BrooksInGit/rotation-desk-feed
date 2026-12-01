@@ -1,11 +1,11 @@
 {
- "updated_at": "2026-12-01T19:12:00Z",
- "source": "hourly check 2026-12-01 14:05",
+ "updated_at": "2026-12-01T19:40:00Z",
+ "source": "live rule change 2026-12-01 (manual 22)",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
    "option_stop_pct": 0.28,
-   "option_target_mult": 1.4,
+   "option_target_mult": 1.8,
    "stock_stop_pct": 0.01,
    "stock_target_r": 2.0
   },
@@ -368,7 +368,8 @@
     "rvol_min": 1.0,
     "skip_first_minutes": 5,
     "spy_block_pct": 0.0,
-    "vwap": "above"
+    "vwap": "above",
+    "max_vwap_dist_pct": 0.005
    },
    "contract_rule": {
     "dte": [
@@ -384,7 +385,8 @@
    "pair": "MSTR-20261201",
    "stock_stop": 87.0,
    "target_stock": 89.64,
-   "plan": "MSTR long shares on > 87.88 (PM high), stk stop 87.0, target 89.64 (2R); 15:05 close"
+   "plan": "MSTR long shares on > 87.88 (PM high), stk stop 87.0, target 89.64 (2R); 15:05 close [tracked only: pm_break demoted, manual 22 C]",
+   "track_only": true
   },
   {
    "id": "20261201-scalp-MSTR-C-orb:entry",
@@ -405,7 +407,8 @@
     "rvol_min": 1.0,
     "skip_first_minutes": 5,
     "spy_block_pct": 0.0,
-    "vwap": "above"
+    "vwap": "above",
+    "max_vwap_dist_pct": 0.005
    },
    "contract_rule": {
     "dte": [
@@ -440,7 +443,8 @@
     "rvol_min": 1.0,
     "skip_first_minutes": 5,
     "spy_block_pct": 0.0,
-    "vwap": "above"
+    "vwap": "above",
+    "max_vwap_dist_pct": 0.005
    },
    "contract_rule": {
     "dte": [
@@ -475,7 +479,8 @@
     "rvol_min": 1.0,
     "skip_first_minutes": 5,
     "spy_block_pct": 0.0,
-    "vwap": "above"
+    "vwap": "above",
+    "max_vwap_dist_pct": 0.005
    },
    "contract_rule": {
     "dte": [
@@ -491,7 +496,8 @@
    "pair": "NVDA-20261201",
    "stock_stop": 159.12,
    "target_stock": 163.95,
-   "plan": "NVDA long shares on > 160.73 (PM high), stk stop 159.12, target 163.95 (2R); 15:05 close"
+   "plan": "NVDA long shares on > 160.73 (PM high), stk stop 159.12, target 163.95 (2R); 15:05 close [tracked only: pm_break demoted, manual 22 C]",
+   "track_only": true
   },
   {
    "id": "20261201-scalp-NVDA-C-orb:entry",
@@ -512,7 +518,8 @@
     "rvol_min": 1.0,
     "skip_first_minutes": 5,
     "spy_block_pct": 0.0,
-    "vwap": "above"
+    "vwap": "above",
+    "max_vwap_dist_pct": 0.005
    },
    "contract_rule": {
     "dte": [

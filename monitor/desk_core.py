@@ -273,6 +273,13 @@ def confirm_entry(item: Item, direction: str, level: float, price: float, at: da
         ok = price >= stats.vwap if want == "above" else price <= stats.vwap
         side = "above" if price >= stats.vwap else "below"
         checks.append(Check("vwap", ok, f"{side} VWAP {stats.vwap:.2f}"))
+        # Manual 22 A (2026-12-01): don't chase. Entries more than this far past VWAP on the
+        # trade's side lost in both halves of the 11/11-12/01 sample; near-VWAP entries won.
+        mx = conf.get("max_vwap_dist_pct")
+        if mx is not None and ok:
+            dist = abs(price - stats.vwap) / stats.vwap
+            checks.append(Check("vwap_dist", dist <= float(mx),
+                                f"{dist*100:.2f}% from VWAP (max {float(mx)*100:.2f}%)"))
     if conf.get("rvol_min") is not None:
         rmin = float(conf["rvol_min"])
         rvol = rvol_same_time(stats.volume, at, rvol_profile) if rvol_profile else None

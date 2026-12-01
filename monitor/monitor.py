@@ -500,21 +500,25 @@ class Monitor:
                     self.unconfirmed[item.id] = (_time.time(), tries + 1)
                     # manual 12 E: when volume is the only failed check, open a tracked no-volume-rule twin
                     failed = {c.name for c in checks if not c.ok}
-                    shadow_id = f"{item.id}:no_rvol"
-                    if failed == {"rvol"} and shadow_id not in self.fired and not item.raw.get("variant"):
+                    # manual 22 B: when distance from VWAP is the only failed check, track it as "extended"
+                    variant = {frozenset({"rvol"}): "no_rvol", frozenset({"vwap_dist"}): "extended"}.get(frozenset(failed))
+                    shadow_id = f"{item.id}:{variant}"
+                    if variant and shadow_id not in self.fired and not item.raw.get("variant"):
                         self.fired.add(shadow_id)
-                        sraw = dict(item.raw, id=shadow_id, track_only=True, variant="no_rvol", quiet=True)
+                        sraw = dict(item.raw, id=shadow_id, track_only=True, variant=variant, quiet=True)
                         sitem = Item(sraw)
+                        dropped = "rvol" if variant == "no_rvol" else "vwap_dist"
                         sev = core.build_event(sitem, kind="entry", at=at, level=level, price=price, source=source,
-                                               checks=[c for c in checks if c.name != "rvol"], stats=stats,
+                                               checks=[c for c in checks if c.name != dropped], stats=stats,
                                                option_symbol=opt_sym, quote=quote, slippage_frac=slip,
-                                               note="Tracked: would have entered without the volume rule.",
+                                               note=("Tracked: would have entered without the volume rule." if variant == "no_rvol"
+                                                     else "Tracked: would have entered without the VWAP-distance rule."),
                                                crossed_at=crossed_at)
-                        sev["variant"] = "no_rvol"
-                        sev["rvol_note"] = next((c.note for c in checks if c.name == "rvol"), None)
+                        sev["variant"] = variant
+                        sev[f"{dropped}_note"] = next((c.note for c in checks if c.name == dropped), None)
                         self.arm_exits(sitem, sev)
                         self.repo.pending.append(sev)
-                        log.info("tracked no-rvol entry %s @ %.2f", item.symbol, price)
+                        log.info("tracked %s entry %s @ %.2f", variant, item.symbol, price)
                     if tries:  # only the first unconfirmed cross gets a message
                         self.repo.pending.append(ev)
                         return
