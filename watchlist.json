@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T16:12:00Z",
-  "source": "hourly check 2026-12-02 11:05 ET",
+  "updated_at": "2026-12-02T17:13:00Z",
+  "source": "hourly check 2026-12-02 12:05 ET",
   "slippage_frac": 0.25,
   "exit_rules": {
     "scalp": {
@@ -411,50 +411,6 @@
       "plan": "MRVL PUT orb 30m (desk trade); pm move -6.0%; 1% stk stop / 2R, 15:05 close"
     },
     {
-      "symbol": "MRVL",
-      "status": "active",
-      "expires": "2026-12-02",
-      "module": "scalp",
-      "direction": "put",
-      "contract_rule": {
-        "dte": [
-          0,
-          7
-        ],
-        "delta": [
-          0.4,
-          0.6
-        ],
-        "max_spread_pct": 0.05
-      },
-      "id": "20261202-scalp-MRVL-P-rc:entry",
-      "play_id": "20261202-scalp-MRVL-P-rc",
-      "kind": "entry",
-      "setup": "level_reclaim",
-      "track_only": true,
-      "trigger": {
-        "type": "reclaim_below",
-        "zone": [
-          146.19,
-          147.37
-        ],
-        "window": [
-          "09:45",
-          "11:30"
-        ]
-      },
-      "confirmation": {
-        "rvol_min": 1.0,
-        "vwap": "below",
-        "max_extension_pct": 0.01,
-        "spy_block_pct": 0.0075,
-        "max_vwap_dist_pct": 0.005
-      },
-      "stock_stop": 147.81,
-      "target_stock": 142.95,
-      "plan": "MRVL PUT level_reclaim (tracked) zone 146.19-147.37 (prior-day low), stk stop 147.81, target 142.95"
-    },
-    {
       "symbol": "OKTA",
       "status": "active",
       "expires": "2026-12-02",
@@ -526,50 +482,6 @@
         "max_vwap_dist_pct": 0.005
       },
       "plan": "OKTA PUT orb 30m (desk trade); pm move -3.4%; 1% stk stop / 2R, 15:05 close"
-    },
-    {
-      "symbol": "OKTA",
-      "status": "active",
-      "expires": "2026-12-02",
-      "module": "scalp",
-      "direction": "put",
-      "contract_rule": {
-        "dte": [
-          0,
-          7
-        ],
-        "delta": [
-          0.4,
-          0.6
-        ],
-        "max_spread_pct": 0.05
-      },
-      "id": "20261202-scalp-OKTA-P-rc:entry",
-      "play_id": "20261202-scalp-OKTA-P-rc",
-      "kind": "entry",
-      "setup": "level_reclaim",
-      "track_only": true,
-      "trigger": {
-        "type": "reclaim_below",
-        "zone": [
-          202.05,
-          203.67
-        ],
-        "window": [
-          "09:45",
-          "11:30"
-        ]
-      },
-      "confirmation": {
-        "rvol_min": 1.0,
-        "vwap": "below",
-        "max_extension_pct": 0.01,
-        "spy_block_pct": 0.0075,
-        "max_vwap_dist_pct": 0.005
-      },
-      "stock_stop": 204.28,
-      "target_stock": 197.59,
-      "plan": "OKTA PUT level_reclaim (tracked) zone 202.05-203.67 (prior-day low), stk stop 204.28, target 197.59"
     },
     {
       "symbol": "NEM",
@@ -826,50 +738,6 @@
         "max_vwap_dist_pct": 0.005
       },
       "plan": "MU PUT orb 30m (desk trade); pm move -2.3%; 1% stk stop / 2R, 15:05 close"
-    },
-    {
-      "symbol": "MU",
-      "status": "active",
-      "expires": "2026-12-02",
-      "module": "scalp",
-      "direction": "put",
-      "contract_rule": {
-        "dte": [
-          0,
-          7
-        ],
-        "delta": [
-          0.4,
-          0.6
-        ],
-        "max_spread_pct": 0.05
-      },
-      "id": "20261202-scalp-MU-P-rc:entry",
-      "play_id": "20261202-scalp-MU-P-rc",
-      "kind": "entry",
-      "setup": "level_reclaim",
-      "track_only": true,
-      "trigger": {
-        "type": "reclaim_below",
-        "zone": [
-          715.88,
-          721.64
-        ],
-        "window": [
-          "09:45",
-          "11:30"
-        ]
-      },
-      "confirmation": {
-        "rvol_min": 1.0,
-        "vwap": "below",
-        "max_extension_pct": 0.01,
-        "spy_block_pct": 0.0075,
-        "max_vwap_dist_pct": 0.005
-      },
-      "stock_stop": 723.8,
-      "target_stock": 700.04,
-      "plan": "MU PUT level_reclaim (tracked) zone 715.88-721.64 (shelf 11-16 close 719.02 / 11-18 open 718.50), stk stop 723.8, target 700.04"
     },
     {
       "symbol": "AMD",
