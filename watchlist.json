@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T20:09:00Z",
- "source": "hourly check 2026-12-02 15:05 ET",
+ "updated_at": "2026-12-02T21:50:00Z",
+ "source": "evening run 2026-12-02",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -17,42 +17,6 @@
   }
  },
  "watch": [
-  {
-   "id": "20261124-swing-NFLX-P:entry",
-   "play_id": "20261124-swing-NFLX-P",
-   "symbol": "NFLX",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-02",
-   "module": "swing",
-   "setup": "breakdown",
-   "direction": "put",
-   "trigger": {
-    "type": "below",
-    "price": 56.55
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5
-   },
-   "plan": "NFLX short shares (breakdown, individual laggard), trigger < 56.55, stk stop 59.75, target 50.15",
-   "stock_stop": 59.75,
-   "target_stock": 50.15,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
   {
    "id": "20261125-swing-AAPL-C:entry",
    "play_id": "20261125-swing-AAPL-C",
@@ -190,114 +154,6 @@
    "plan": "IWM long 45 @ 264.45 still open in Alpaca since 11/23 (bracket legs canceled, no protective orders; held over the weekend). Alert only."
   },
   {
-   "id": "20261127-swing-WMB-P:entry",
-   "play_id": "20261127-swing-WMB-P",
-   "symbol": "WMB",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-04",
-   "module": "swing",
-   "setup": "failed_rally",
-   "direction": "put",
-   "trigger": {
-    "type": "below",
-    "price": 66.78
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5
-   },
-   "plan": "WMB short shares (failed_rally, XLE laggard), trigger < 66.78, stk stop 67.95, target 64.44",
-   "stock_stop": 67.95,
-   "target_stock": 64.44,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
-  {
-   "id": "20261127-swing-OKE-P:entry",
-   "play_id": "20261127-swing-OKE-P",
-   "symbol": "OKE",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-04",
-   "module": "swing",
-   "setup": "failed_rally",
-   "direction": "put",
-   "trigger": {
-    "type": "below",
-    "price": 86.99
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5
-   },
-   "plan": "OKE short shares (failed_rally, XLE laggard), trigger < 86.99, stk stop 88.60, target 83.77",
-   "stock_stop": 88.6,
-   "target_stock": 83.77,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
-  {
-   "id": "20261130-swing-CVX-P:entry",
-   "play_id": "20261130-swing-CVX-P",
-   "symbol": "CVX",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-07",
-   "module": "swing",
-   "setup": "failed_rally",
-   "direction": "put",
-   "trigger": {
-    "type": "below",
-    "price": 211.95
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5
-   },
-   "plan": "CVX short shares (failed_rally, XLE laggard), trigger < 211.95, stk stop 215.53, target 204.79, ~57 sh",
-   "stock_stop": 215.53,
-   "target_stock": 204.79,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
-  {
    "id": "20261201-swing-OVV-P:entry",
    "play_id": "20261201-swing-OVV-P",
    "symbol": "OVV",
@@ -316,13 +172,9 @@
     "vwap": "below",
     "max_extension_pct": 0.025,
     "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
+    "skip_first_minutes": 5
    },
-   "plan": "OVV put (failed_rally, XOP laggard), trigger < 63.13, stk stop 64.95, target 59.49; option stop -45% / x1.8",
+   "plan": "OVV put (failed_rally, XOP, no longer a radar laggard), trigger < 63.13, stk stop 64.95, target 59.49; option stop -45% / x1.8",
    "stock_stop": 64.95,
    "target_stock": 59.49,
    "contract_rule": {
@@ -338,481 +190,124 @@
    }
   },
   {
-   "symbol": "MRVL",
-   "status": "active",
-   "expires": "2026-12-02",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261202-scalp-MRVL-P-pm:entry",
-   "play_id": "20261202-scalp-MRVL-P-pm",
+   "id": "20261202-swing-LOW-C:entry",
+   "play_id": "20261202-swing-LOW-C",
+   "symbol": "LOW",
    "kind": "entry",
-   "setup": "pm_break",
-   "pair": "MRVL-20261202",
-   "track_only": true,
-   "trigger": {
-    "type": "below",
-    "price": 140.3
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "MRVL PUT pm_break (tracked only) < 140.30 PM low; pm move -6.0%"
-  },
-  {
-   "symbol": "MRVL",
    "status": "active",
-   "expires": "2026-12-02",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261202-scalp-MRVL-P:entry",
-   "play_id": "20261202-scalp-MRVL-P",
-   "kind": "entry",
-   "setup": "orb",
-   "pair": "MRVL-20261202",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "MRVL PUT orb 30m (desk trade); pm move -6.0%; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "symbol": "OKTA",
-   "status": "active",
-   "expires": "2026-12-02",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261202-scalp-OKTA-P-pm:entry",
-   "play_id": "20261202-scalp-OKTA-P-pm",
-   "kind": "entry",
-   "setup": "pm_break",
-   "pair": "OKTA-20261202",
-   "track_only": true,
-   "trigger": {
-    "type": "below",
-    "price": 186.6
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "OKTA PUT pm_break (tracked only) < 186.60 PM low; pm move -3.4%"
-  },
-  {
-   "symbol": "OKTA",
-   "status": "active",
-   "expires": "2026-12-02",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261202-scalp-OKTA-P:entry",
-   "play_id": "20261202-scalp-OKTA-P",
-   "kind": "entry",
-   "setup": "orb",
-   "pair": "OKTA-20261202",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "OKTA PUT orb 30m (desk trade); pm move -3.4%; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "symbol": "NEM",
-   "status": "active",
-   "expires": "2026-12-02",
-   "module": "scalp",
+   "expires": "2026-12-09",
+   "module": "swing",
+   "setup": "breakout",
    "direction": "call",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261202-scalp-NEM-C-pm:entry",
-   "play_id": "20261202-scalp-NEM-C-pm",
-   "kind": "entry",
-   "setup": "pm_break",
-   "pair": "NEM-20261202",
-   "track_only": true,
    "trigger": {
     "type": "above",
-    "price": 109.48
+    "price": 239.45
    },
    "confirmation": {
     "rvol_min": 1.0,
     "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
     "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
    },
-   "plan": "NEM CALL pm_break (tracked only) > 109.48 PM high; pm move +2.9%"
+   "plan": "LOW call (breakout, XLY leader), trigger > 239.45, stk stop 234.25, target 249.85; option stop -45% / x1.8",
+   "stock_stop": 234.25,
+   "target_stock": 249.85,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
   },
   {
-   "symbol": "NEM",
+   "id": "20261202-swing-OMC-C:entry",
+   "play_id": "20261202-swing-OMC-C",
+   "symbol": "OMC",
+   "kind": "entry",
    "status": "active",
-   "expires": "2026-12-02",
-   "module": "scalp",
+   "expires": "2026-12-09",
+   "module": "swing",
+   "setup": "breakout",
    "direction": "call",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261202-scalp-NEM-C:entry",
-   "play_id": "20261202-scalp-NEM-C",
-   "kind": "entry",
-   "setup": "orb",
-   "pair": "NEM-20261202",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "NEM CALL orb 30m (desk trade); pm move +2.9%; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "symbol": "ARM",
-   "status": "active",
-   "expires": "2026-12-02",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261202-scalp-ARM-P-pm:entry",
-   "play_id": "20261202-scalp-ARM-P-pm",
-   "kind": "entry",
-   "setup": "pm_break",
-   "pair": "ARM-20261202",
-   "track_only": true,
-   "trigger": {
-    "type": "below",
-    "price": 170.73
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "ARM PUT pm_break (tracked only) < 170.73 PM low; pm move -2.9%"
-  },
-  {
-   "symbol": "SMCI",
-   "status": "active",
-   "expires": "2026-12-02",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261202-scalp-SMCI-P-pm:entry",
-   "play_id": "20261202-scalp-SMCI-P-pm",
-   "kind": "entry",
-   "setup": "pm_break",
-   "pair": "SMCI-20261202",
-   "track_only": true,
-   "trigger": {
-    "type": "below",
-    "price": 24.43
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "SMCI PUT pm_break (tracked only) < 24.43 PM low; pm move -2.6%"
-  },
-  {
-   "symbol": "SMCI",
-   "status": "active",
-   "expires": "2026-12-02",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261202-scalp-SMCI-P:entry",
-   "play_id": "20261202-scalp-SMCI-P",
-   "kind": "entry",
-   "setup": "orb",
-   "pair": "SMCI-20261202",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "SMCI PUT orb 30m (desk trade); pm move -2.6%; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "symbol": "MU",
-   "status": "active",
-   "expires": "2026-12-02",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261202-scalp-MU-P-pm:entry",
-   "play_id": "20261202-scalp-MU-P-pm",
-   "kind": "entry",
-   "setup": "pm_break",
-   "pair": "MU-20261202",
-   "track_only": true,
-   "trigger": {
-    "type": "below",
-    "price": 702.72
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "MU PUT pm_break (tracked only) < 702.72 PM low; pm move -2.3%"
-  },
-  {
-   "symbol": "MU",
-   "status": "active",
-   "expires": "2026-12-02",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261202-scalp-MU-P:entry",
-   "play_id": "20261202-scalp-MU-P",
-   "kind": "entry",
-   "setup": "orb",
-   "pair": "MU-20261202",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "MU PUT orb 30m (desk trade); pm move -2.3%; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "symbol": "AMD",
-   "status": "active",
-   "expires": "2026-12-02",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261202-scalp-AMD-P-pm:entry",
-   "play_id": "20261202-scalp-AMD-P-pm",
-   "kind": "entry",
-   "setup": "pm_break",
-   "pair": "AMD-20261202",
-   "track_only": true,
-   "trigger": {
-    "type": "below",
-    "price": 443.74
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "AMD PUT pm_break (tracked only) < 443.74 PM low; pm move -2.2%"
-  },
-  {
-   "symbol": "NBIX",
-   "status": "active",
-   "expires": "2026-12-02",
-   "module": "scalp",
-   "direction": "call",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261202-scalp-NBIX-C:entry",
-   "play_id": "20261202-scalp-NBIX-C",
-   "kind": "entry",
-   "setup": "intraday_break",
    "trigger": {
     "type": "above",
-    "price": 174.95
+    "price": 93.3
    },
-   "armed_after": "2026-12-02T19:08:00Z",
    "confirmation": {
     "rvol_min": 1.0,
     "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
     "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
    },
-   "stock_stop": 173.03,
-   "target_stock": 178.79,
-   "plan": "NBIX CALL intraday_break (desk, found 14:05 hourly) > 174.95; stk stop 173.03 / tgt 178.79 (2R); contract by rule (~175C weekly); 15:05 close"
+   "plan": "OMC call (breakout, XLC leader), trigger > 93.30, stk stop 89.55, target 100.80; option stop -45% / x1.8",
+   "stock_stop": 89.55,
+   "target_stock": 100.8,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "id": "20261202-swing-CHKP-C:entry",
+   "play_id": "20261202-swing-CHKP-C",
+   "symbol": "CHKP",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-09",
+   "module": "swing",
+   "setup": "pullback",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 165.67
+   },
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "CHKP call (pullback, CIBR leader), trigger > 165.67, stk stop 155.80, target 185.41; option stop -45% / x1.8",
+   "stock_stop": 155.8,
+   "target_stock": 185.41,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
   }
  ],
  "scan": {
