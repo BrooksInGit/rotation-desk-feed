@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T17:13:00Z",
-  "source": "hourly check 2026-12-02 12:05 ET",
+  "updated_at": "2026-12-02T19:09:00Z",
+  "source": "hourly check 2026-12-02 14:05 ET",
   "slippage_frac": 0.25,
   "exit_rules": {
     "scalp": {
@@ -775,6 +775,44 @@
         "max_vwap_dist_pct": 0.005
       },
       "plan": "AMD PUT pm_break (tracked only) < 443.74 PM low; pm move -2.2%"
+    },
+    {
+      "symbol": "NBIX",
+      "status": "active",
+      "expires": "2026-12-02",
+      "module": "scalp",
+      "direction": "call",
+      "contract_rule": {
+        "dte": [
+          0,
+          7
+        ],
+        "delta": [
+          0.4,
+          0.6
+        ],
+        "max_spread_pct": 0.05
+      },
+      "id": "20261202-scalp-NBIX-C:entry",
+      "play_id": "20261202-scalp-NBIX-C",
+      "kind": "entry",
+      "setup": "intraday_break",
+      "trigger": {
+        "type": "above",
+        "price": 174.95
+      },
+      "armed_after": "2026-12-02T19:08:00Z",
+      "confirmation": {
+        "rvol_min": 1.0,
+        "vwap": "above",
+        "max_extension_pct": 0.01,
+        "spy_block_pct": 0.0,
+        "skip_first_minutes": 5,
+        "max_vwap_dist_pct": 0.005
+      },
+      "stock_stop": 173.03,
+      "target_stock": 178.79,
+      "plan": "NBIX CALL intraday_break (desk, found 14:05 hourly) > 174.95; stk stop 173.03 / tgt 178.79 (2R); contract by rule (~175C weekly); 15:05 close"
     }
   ],
   "scan": {
