@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T17:12:00Z",
- "source": "hourly check 2026-12-03 12:05 ET",
+ "updated_at": "2026-12-03T19:10:00Z",
+ "source": "hourly check 2026-12-03 14:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -451,42 +451,6 @@
     "max_vwap_dist_pct": 0.005
    },
    "plan": "MSTR PUT pm_break (tracked only) < 68.02 PM low; pm move -16.1%"
-  },
-  {
-   "symbol": "MSTR",
-   "status": "active",
-   "expires": "2026-12-03",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261203-scalp-MSTR-P:entry",
-   "play_id": "20261203-scalp-MSTR-P",
-   "kind": "entry",
-   "setup": "orb",
-   "pair": "MSTR-20261203",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "MSTR PUT orb 30m (desk trade); pm move -16.1%; 1% stk stop / 2R, 15:05 close"
   },
   {
    "symbol": "COIN",
