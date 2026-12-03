@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03T06:52:58.669921-05:00",
+ "as_of": "2026-12-03T06:53:48.057593-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
  "equity": 24382.21,
@@ -9,7 +9,7 @@
  "long_market_value": 23354.65,
  "short_market_value": 0.0,
  "halted": false,
- "instrument": "options",
+ "instrument": "shares",
  "options_trading_level": 3,
  "daytrade_count": 0,
  "pattern_day_trader": false,
@@ -18,7 +18,7 @@
  "multiplier": "2",
  "limits": {
   "max_notional_frac": 0.5,
-  "max_positions": 999,
+  "max_positions": 3,
   "daily_loss_pct": 0.02,
   "scalp_last_entry": "15:00",
   "scalp_risk_pct": 0.005,
