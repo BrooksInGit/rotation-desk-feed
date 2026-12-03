@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T15:12:00Z",
- "source": "hourly check 2026-12-03 10:05 ET",
+ "updated_at": "2026-12-03T16:10:00Z",
+ "source": "hourly check 2026-12-03 11:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -845,78 +845,6 @@
     "max_vwap_dist_pct": 0.005
    },
    "plan": "CRM PUT orb 30m (desk trade); pm move -9.6%; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "symbol": "PANW",
-   "status": "active",
-   "expires": "2026-12-03",
-   "module": "scalp",
-   "direction": "call",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261203-scalp-PANW-C:entry",
-   "play_id": "20261203-scalp-PANW-C",
-   "kind": "entry",
-   "setup": "orb",
-   "pair": "PANW-20261203",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "PANW CALL orb 30m (desk trade); pm move +7.9%; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "symbol": "CRWD",
-   "status": "active",
-   "expires": "2026-12-03",
-   "module": "scalp",
-   "direction": "call",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261203-scalp-CRWD-C:entry",
-   "play_id": "20261203-scalp-CRWD-C",
-   "kind": "entry",
-   "setup": "orb",
-   "pair": "CRWD-20261203",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "CRWD CALL orb 30m (desk trade); pm move +6.4%; 1% stk stop / 2R, 15:05 close"
   },
   {
    "symbol": "SNOW",
