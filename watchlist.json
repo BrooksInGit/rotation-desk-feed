@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T16:10:00Z",
- "source": "hourly check 2026-12-03 11:05 ET",
+ "updated_at": "2026-12-03T17:12:00Z",
+ "source": "hourly check 2026-12-03 12:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -307,50 +307,6 @@
    "plan": "SPY PUT orb 30m (desk trade); pm move -0.8%; 1% stk stop / 2R, 15:05 close"
   },
   {
-   "symbol": "SPY",
-   "status": "active",
-   "expires": "2026-12-03",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261203-scalp-SPY-P-rc:entry",
-   "play_id": "20261203-scalp-SPY-P-rc",
-   "kind": "entry",
-   "setup": "level_reclaim",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     733.7,
-     739.6
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "stock_stop": 741.82,
-   "target_stock": 717.46,
-   "plan": "SPY PUT level_reclaim (tracked) zone 733.70-739.60 (shelf (2026-12-02 low + 13 more) 736.65), stk stop 741.82, target 717.46"
-  },
-  {
    "symbol": "QQQ",
    "status": "active",
    "expires": "2026-12-03",
@@ -424,50 +380,6 @@
    "plan": "QQQ PUT orb 30m (desk trade); pm move -0.7%; 1% stk stop / 2R, 15:05 close"
   },
   {
-   "symbol": "QQQ",
-   "status": "active",
-   "expires": "2026-12-03",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261203-scalp-QQQ-P-rc:entry",
-   "play_id": "20261203-scalp-QQQ-P-rc",
-   "kind": "entry",
-   "setup": "level_reclaim",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     663.59,
-     668.93
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "stock_stop": 670.94,
-   "target_stock": 648.89,
-   "plan": "QQQ PUT level_reclaim (tracked) zone 663.59-668.93 (prior close / gap fill 666.26), stk stop 670.94, target 648.89"
-  },
-  {
    "symbol": "IWM",
    "status": "active",
    "expires": "2026-12-03",
@@ -502,50 +414,6 @@
     "max_vwap_dist_pct": 0.005
    },
    "plan": "IWM PUT orb 30m (desk trade); pm move -0.7%; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "symbol": "IWM",
-   "status": "active",
-   "expires": "2026-12-03",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261203-scalp-IWM-P-rc:entry",
-   "play_id": "20261203-scalp-IWM-P-rc",
-   "kind": "entry",
-   "setup": "level_reclaim",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     275.64,
-     277.86
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "stock_stop": 278.69,
-   "target_stock": 269.54,
-   "plan": "IWM PUT level_reclaim (tracked) zone 275.64-277.86 (shelf (2026-11-16 high + 7 more) 276.75), stk stop 278.69, target 269.54"
   },
   {
    "symbol": "MSTR",
@@ -767,50 +635,6 @@
    "plan": "HOOD PUT orb 30m (desk trade); pm move -7.4%; 1% stk stop / 2R, 15:05 close"
   },
   {
-   "symbol": "HOOD",
-   "status": "active",
-   "expires": "2026-12-03",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261203-scalp-HOOD-P-rc:entry",
-   "play_id": "20261203-scalp-HOOD-P-rc",
-   "kind": "entry",
-   "setup": "level_reclaim",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     71.57,
-     72.15
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "stock_stop": 72.37,
-   "target_stock": 67.01,
-   "plan": "HOOD PUT level_reclaim (tracked) zone 71.57-72.15 (shelf (2026-11-17 open + 1 more) 71.86), stk stop 72.37, target 67.01"
-  },
-  {
    "symbol": "CRM",
    "status": "active",
    "expires": "2026-12-03",
@@ -918,50 +742,6 @@
     "max_vwap_dist_pct": 0.005
    },
    "plan": "SNOW CALL orb 30m (desk trade); pm move +4.2%; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "symbol": "SNOW",
-   "status": "active",
-   "expires": "2026-12-03",
-   "module": "scalp",
-   "direction": "call",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261203-scalp-SNOW-C-rc:entry",
-   "play_id": "20261203-scalp-SNOW-C-rc",
-   "kind": "entry",
-   "setup": "level_reclaim",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     305.73,
-     308.19
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "stock_stop": 304.81,
-   "target_stock": 327.0,
-   "plan": "SNOW CALL level_reclaim (tracked) zone 305.73-308.19 (shelf (2026-11-11 open + 1 more) 306.96), stk stop 304.81, target 327.00"
   }
  ],
  "scan": {
