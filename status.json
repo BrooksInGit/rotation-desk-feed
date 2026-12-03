@@ -1,3 +1,9 @@
 {
- "updated_at": "2026-12-03T11:53:48.061991+00:00"
+ "feed": "sip",
+ "market_open": false,
+ "options_feed": "opra",
+ "stream_connected": false,
+ "updated_at": "2026-12-03T11:53:48.628964+00:00",
+ "watching": 10,
+ "watchlist_updated_at": "2026-12-02T21:50:00Z"
 }
