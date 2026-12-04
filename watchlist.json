@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04T20:08:00Z",
- "source": "hourly check 2026-12-04 15:05",
+ "updated_at": "2026-12-04T21:45:00Z",
+ "source": "evening run 2026-12-04",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -58,12 +58,52 @@
    }
   },
   {
+   "id": "20261204-swing-ED-C:entry",
+   "play_id": "20261204-swing-ED-C",
+   "symbol": "ED",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-11",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 122.75
+   },
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "ED call (breakout, XLU leader), trigger > 122.75 (base high), stk stop 116.90, target 134.45; option stop -45% / x1.8",
+   "stock_stop": 116.9,
+   "target_stock": 134.45,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
    "id": "20261123-scalp-IWM-C:stop",
    "play_id": "20261123-scalp-IWM-C",
    "symbol": "IWM",
    "kind": "stop",
    "status": "active",
-   "expires": "2026-12-04",
+   "expires": "2026-12-07",
    "module": "scalp",
    "setup": "pm_break",
    "direction": "call",
@@ -79,7 +119,7 @@
    "symbol": "IWM",
    "kind": "target",
    "status": "active",
-   "expires": "2026-12-04",
+   "expires": "2026-12-07",
    "module": "scalp",
    "setup": "pm_break",
    "direction": "call",
