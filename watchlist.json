@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04T17:15:00Z",
- "source": "hourly check 2026-12-04 12:05",
+ "updated_at": "2026-12-04T20:08:00Z",
+ "source": "hourly check 2026-12-04 15:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -17,79 +17,6 @@
   }
  },
  "watch": [
-  {
-   "symbol": "IONQ",
-   "status": "active",
-   "expires": "2026-12-04",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261204-scalp-IONQ-P-pm:entry",
-   "play_id": "20261204-scalp-IONQ-P-pm",
-   "kind": "entry",
-   "setup": "pm_break",
-   "pair": "IONQ-20261204",
-   "track_only": true,
-   "trigger": {
-    "type": "below",
-    "price": 31.9227
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "IONQ PUT pm_break (tracked only) < 31.92 PM low; pm move -3.9%"
-  },
-  {
-   "symbol": "IONQ",
-   "status": "active",
-   "expires": "2026-12-04",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261204-scalp-IONQ-P:entry",
-   "play_id": "20261204-scalp-IONQ-P",
-   "kind": "entry",
-   "setup": "orb",
-   "pair": "IONQ-20261204",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "plan": "IONQ PUT orb 30m (desk trade); pm move -3.9%; 1% stk stop / 2R, 15:05 close"
-  },
   {
    "id": "20261203-swing-KRE-P:entry",
    "play_id": "20261203-swing-KRE-P",
