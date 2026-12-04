@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-03T21:53:01.135564-05:00",
+ "as_of": "2026-12-03T22:53:03.237132-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 24454.42,
+ "equity": 24444.07,
  "last_equity": 24473.13,
  "cash": -1857.38,
- "buying_power": 22597.04,
- "long_market_value": 26311.8,
+ "buying_power": 22586.69,
+ "long_market_value": 26301.45,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -35,8 +35,8 @@
    "cost_basis": "2884.940001",
    "unrealized_pl": "90.059999",
    "unrealized_plpc": "0.03122",
-   "unrealized_intraday_pl": "207.91",
-   "change_today": "0.07514"
+   "unrealized_intraday_pl": "-21.76",
+   "change_today": "-0.00726"
   },
   {
    "symbol": "GILD",
@@ -48,21 +48,21 @@
    "cost_basis": "3512.82",
    "unrealized_pl": "-82.22",
    "unrealized_plpc": "-0.02341",
-   "unrealized_intraday_pl": "-53.6",
-   "change_today": "-0.01538"
+   "unrealized_intraday_pl": "-5.4",
+   "change_today": "-0.00157"
   },
   {
    "symbol": "IWM",
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "275.8",
-   "market_value": "12411",
+   "current_price": "275.57",
+   "market_value": "12400.65",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "510.55002",
-   "unrealized_plpc": "0.0429",
-   "unrealized_intraday_pl": "-52.65",
-   "change_today": "-0.00422"
+   "unrealized_pl": "500.20002",
+   "unrealized_plpc": "0.04203",
+   "unrealized_intraday_pl": "-51.3",
+   "change_today": "-0.00412"
   },
   {
    "symbol": "LYV",
@@ -74,8 +74,8 @@
    "cost_basis": "4109.82",
    "unrealized_pl": "56.98",
    "unrealized_plpc": "0.01386",
-   "unrealized_intraday_pl": "-24.42",
-   "change_today": "-0.00583"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "RCL",
@@ -87,8 +87,8 @@
    "cost_basis": "3270.6",
    "unrealized_pl": "57.8",
    "unrealized_plpc": "0.01767",
-   "unrealized_intraday_pl": "21.9",
-   "change_today": "0.00662"
+   "unrealized_intraday_pl": "-2.6",
+   "change_today": "-0.00078"
   }
  ],
  "orders": [
