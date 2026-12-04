@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-04T03:53:14.944156-05:00",
+ "as_of": "2026-12-04T04:53:17.313667-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 24417.22,
- "last_equity": 24473.13,
- "cash": -1857.38,
- "buying_power": 22559.84,
- "long_market_value": 26274.6,
+ "equity": 24455.53,
+ "last_equity": 24525.12,
+ "cash": -1857.39,
+ "buying_power": 22598.14,
+ "long_market_value": 26312.92,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -30,39 +30,39 @@
    "qty": "17",
    "side": "long",
    "avg_entry_price": "169.702353",
-   "current_price": "175",
-   "market_value": "2975",
+   "current_price": "175.9218",
+   "market_value": "2990.6706",
    "cost_basis": "2884.940001",
-   "unrealized_pl": "90.059999",
-   "unrealized_plpc": "0.03122",
-   "unrealized_intraday_pl": "-21.76",
-   "change_today": "-0.00726"
+   "unrealized_pl": "105.730599",
+   "unrealized_plpc": "0.03665",
+   "unrealized_intraday_pl": "-6.0894",
+   "change_today": "-0.00203"
   },
   {
    "symbol": "GILD",
    "qty": "20",
    "side": "long",
    "avg_entry_price": "175.641",
-   "current_price": "171.53",
-   "market_value": "3430.6",
+   "current_price": "173",
+   "market_value": "3460",
    "cost_basis": "3512.82",
-   "unrealized_pl": "-82.22",
-   "unrealized_plpc": "-0.02341",
-   "unrealized_intraday_pl": "-5.4",
-   "change_today": "-0.00157"
+   "unrealized_pl": "-52.82",
+   "unrealized_plpc": "-0.01504",
+   "unrealized_intraday_pl": "24",
+   "change_today": "0.00698"
   },
   {
    "symbol": "IWM",
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "275.24",
-   "market_value": "12385.8",
+   "current_price": "275.09",
+   "market_value": "12379.05",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "485.35002",
-   "unrealized_plpc": "0.04078",
-   "unrealized_intraday_pl": "-66.15",
-   "change_today": "-0.00531"
+   "unrealized_pl": "478.60002",
+   "unrealized_plpc": "0.04022",
+   "unrealized_intraday_pl": "-72.9",
+   "change_today": "-0.00585"
   },
   {
    "symbol": "LYV",
@@ -1177,6 +1177,10 @@
   {
    "t": "2026-12-02",
    "equity": 24473.13
+  },
+  {
+   "t": "2026-12-03",
+   "equity": 24525.12
   }
  ]
 }
