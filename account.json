@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-04T16:51:57.423655-05:00",
+ "as_of": "2026-12-04T17:51:59.636839-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 24501.79,
+ "equity": 24523.64,
  "last_equity": 24525.12,
  "cash": -8834.37,
- "buying_power": 15317.42,
- "long_market_value": 33336.16,
+ "buying_power": 15339.27,
+ "long_market_value": 33358.01,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -30,13 +30,13 @@
    "qty": "17",
    "side": "long",
    "avg_entry_price": "169.702353",
-   "current_price": "181.75",
-   "market_value": "3089.75",
+   "current_price": "184",
+   "market_value": "3128",
    "cost_basis": "2884.940001",
-   "unrealized_pl": "204.809999",
-   "unrealized_plpc": "0.07099",
-   "unrealized_intraday_pl": "92.99",
-   "change_today": "0.03103"
+   "unrealized_pl": "243.059999",
+   "unrealized_plpc": "0.08425",
+   "unrealized_intraday_pl": "131.24",
+   "change_today": "0.04379"
   },
   {
    "symbol": "GEN270115C00032000",
@@ -69,13 +69,13 @@
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "275.92",
-   "market_value": "12416.4",
+   "current_price": "275.66",
+   "market_value": "12404.7",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "515.95002",
-   "unrealized_plpc": "0.04336",
-   "unrealized_intraday_pl": "-35.55",
-   "change_today": "-0.00285"
+   "unrealized_pl": "504.25002",
+   "unrealized_plpc": "0.04237",
+   "unrealized_intraday_pl": "-47.25",
+   "change_today": "-0.00379"
   },
   {
    "symbol": "LOW",
@@ -108,13 +108,13 @@
    "qty": "10",
    "side": "long",
    "avg_entry_price": "327.06",
-   "current_price": "329.62",
-   "market_value": "3296.2",
+   "current_price": "329.15",
+   "market_value": "3291.5",
    "cost_basis": "3270.6",
-   "unrealized_pl": "25.6",
-   "unrealized_plpc": "0.00783",
-   "unrealized_intraday_pl": "-34.8",
-   "change_today": "-0.01045"
+   "unrealized_pl": "20.9",
+   "unrealized_plpc": "0.00639",
+   "unrealized_intraday_pl": "-39.5",
+   "change_today": "-0.01186"
   }
  ],
  "orders": [
