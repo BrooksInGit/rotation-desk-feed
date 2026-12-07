@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T17:12:00Z",
- "source": "hourly check 2026-12-07 12:05 ET",
+ "updated_at": "2026-12-07T18:12:00Z",
+ "source": "hourly check 2026-12-07 13:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -21,42 +21,6 @@
   "instrument": "options"
  },
  "watch": [
-  {
-   "id": "20261207-scalp-QQQ-P:entry",
-   "play_id": "20261207-scalp-QQQ-P",
-   "symbol": "QQQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-07",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "pair": "QQQ-20261207",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "QQQ PUT orb 30m (desk trade); pm move -1.1%; 1% stk stop / 2R, 15:05 close"
-  },
   {
    "id": "20261207-scalp-TSLA-P:entry",
    "play_id": "20261207-scalp-TSLA-P",
@@ -345,46 +309,6 @@
     "max_spread_pct": 0.05
    },
    "plan": "ANT PUT orb 30m (desk trade); pm move -5.5%; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "id": "20261203-swing-KRE-P:entry",
-   "play_id": "20261203-swing-KRE-P",
-   "symbol": "KRE",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-10",
-   "module": "swing",
-   "setup": "breakdown",
-   "direction": "put",
-   "trigger": {
-    "type": "below",
-    "price": 66.0
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "KRE put (breakdown, sector ETF fallback, KRE laggard), trigger < 66.00, stk stop 69.45, target 59.10; option stop -45% / x1.8",
-   "stock_stop": 69.45,
-   "target_stock": 59.1,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
   },
   {
    "id": "20261204-swing-ED-C:entry",
