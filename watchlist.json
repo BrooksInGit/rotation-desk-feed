@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T16:12:00Z",
- "source": "hourly check 2026-12-07 11:05",
+ "updated_at": "2026-12-07T17:12:00Z",
+ "source": "hourly check 2026-12-07 12:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -58,50 +58,6 @@
    "plan": "QQQ PUT orb 30m (desk trade); pm move -1.1%; 1% stk stop / 2R, 15:05 close"
   },
   {
-   "id": "20261207-scalp-QQQ-P-rc:entry",
-   "play_id": "20261207-scalp-QQQ-P-rc",
-   "symbol": "QQQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-07",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     649.45,
-     654.67
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 656.63,
-   "target_stock": 642.92,
-   "plan": "QQQ PUT level_reclaim (tracked) zone 649.45-654.67 (prior-day low 652.06), stk stop 656.63, target 642.92"
-  },
-  {
    "id": "20261207-scalp-TSLA-P:entry",
    "play_id": "20261207-scalp-TSLA-P",
    "symbol": "TSLA",
@@ -138,50 +94,6 @@
    "plan": "TSLA PUT orb 30m (desk trade); pm move -8.6%; 1% stk stop / 2R, 15:05 close"
   },
   {
-   "id": "20261207-scalp-TSLA-P-rc:entry",
-   "play_id": "20261207-scalp-TSLA-P-rc",
-   "symbol": "TSLA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-07",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     377.66,
-     380.7
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 381.84,
-   "target_stock": 361.69,
-   "plan": "TSLA PUT level_reclaim (tracked) zone 377.66-380.70 (shelf 11-10h,11-18l 379.18), stk stop 381.84, target 361.69"
-  },
-  {
    "id": "20261207-scalp-SNDK-P:entry",
    "play_id": "20261207-scalp-SNDK-P",
    "symbol": "SNDK",
@@ -216,50 +128,6 @@
     "max_spread_pct": 0.05
    },
    "plan": "SNDK PUT orb 30m (desk trade); pm move -7.9%; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "id": "20261207-scalp-SNDK-P-rc:entry",
-   "play_id": "20261207-scalp-SNDK-P-rc",
-   "symbol": "SNDK",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-07",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     96.04,
-     96.82
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 97.11,
-   "target_stock": 94.32,
-   "plan": "SNDK PUT level_reclaim (tracked) zone 96.04-96.82 (prior-day low 96.43), stk stop 97.11, target 94.32"
   },
   {
    "id": "20261207-scalp-NBIS-P:entry",
@@ -335,50 +203,6 @@
    "plan": "IONQ CALL pm_break (tracked only) > 33.69 PM high; pm move +2.8%"
   },
   {
-   "id": "20261207-scalp-IONQ-C-rc:entry",
-   "play_id": "20261207-scalp-IONQ-C-rc",
-   "symbol": "IONQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-07",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     30.87,
-     31.11
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 30.78,
-   "target_stock": 33.69,
-   "plan": "IONQ CALL level_reclaim (tracked) zone 30.87-31.11 (prior close / gap fill 30.99), stk stop 30.78, target 33.69"
-  },
-  {
    "id": "20261207-scalp-NVDA-P:entry",
    "play_id": "20261207-scalp-NVDA-P",
    "symbol": "NVDA",
@@ -413,50 +237,6 @@
     "max_spread_pct": 0.05
    },
    "plan": "NVDA PUT orb 30m (desk trade); pm move -5.4%; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "id": "20261207-scalp-NVDA-P-rc:entry",
-   "play_id": "20261207-scalp-NVDA-P-rc",
-   "symbol": "NVDA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-07",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     135.96,
-     137.06
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 137.47,
-   "target_stock": 130.61,
-   "plan": "NVDA PUT level_reclaim (tracked) zone 135.96-137.06 (prior-day low 136.51), stk stop 137.47, target 130.61"
   },
   {
    "id": "20261207-scalp-MU-P:entry",
@@ -495,50 +275,6 @@
    "plan": "MU PUT orb 30m (desk trade); pm move -5.8%; 1% stk stop / 2R, 15:05 close"
   },
   {
-   "id": "20261207-scalp-MU-P-rc:entry",
-   "play_id": "20261207-scalp-MU-P-rc",
-   "symbol": "MU",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-07",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     685.97,
-     691.47
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 693.54,
-   "target_stock": 679.08,
-   "plan": "MU PUT level_reclaim (tracked) zone 685.97-691.47 (shelf 11-09l,11-18l,11-19l,11-23o,12-01l 688.72), stk stop 693.54, target 679.08"
-  },
-  {
    "id": "20261207-scalp-BE-P:entry",
    "play_id": "20261207-scalp-BE-P",
    "symbol": "BE",
@@ -573,50 +309,6 @@
     "max_spread_pct": 0.05
    },
    "plan": "BE PUT orb 30m (desk trade); pm move -6.3%; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "id": "20261207-scalp-BE-P-rc:entry",
-   "play_id": "20261207-scalp-BE-P-rc",
-   "symbol": "BE",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-07",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     207.96,
-     209.64
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 210.27,
-   "target_stock": 201.5,
-   "plan": "BE PUT level_reclaim (tracked) zone 207.96-209.64 (shelf 11-12h,12-01l,12-04l 208.80), stk stop 210.27, target 201.50"
   },
   {
    "id": "20261207-scalp-ANT-P:entry",
