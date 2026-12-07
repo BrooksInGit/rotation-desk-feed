@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T15:10:00Z",
- "source": "hourly check 2026-12-07 10:05",
+ "updated_at": "2026-12-07T16:12:00Z",
+ "source": "hourly check 2026-12-07 11:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -333,42 +333,6 @@
     "max_spread_pct": 0.05
    },
    "plan": "IONQ CALL pm_break (tracked only) > 33.69 PM high; pm move +2.8%"
-  },
-  {
-   "id": "20261207-scalp-IONQ-C:entry",
-   "play_id": "20261207-scalp-IONQ-C",
-   "symbol": "IONQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-07",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "pair": "IONQ-20261207",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "IONQ CALL orb 30m (desk trade); pm move +2.8%; 1% stk stop / 2R, 15:05 close"
   },
   {
    "id": "20261207-scalp-IONQ-C-rc:entry",
