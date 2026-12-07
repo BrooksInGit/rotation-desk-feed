@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-07T03:54:27.686784-05:00",
+ "as_of": "2026-12-07T04:54:30.327313-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 24565.6,
+ "equity": 24594.2,
  "last_equity": 24524.55,
  "cash": -8834.41,
- "buying_power": 15381.19,
- "long_market_value": 33400.01,
+ "buying_power": 15409.79,
+ "long_market_value": 33428.61,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -69,13 +69,13 @@
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "275.64",
-   "market_value": "12403.8",
+   "current_price": "276.3",
+   "market_value": "12433.5",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "503.35002",
-   "unrealized_plpc": "0.0423",
-   "unrealized_intraday_pl": "-7.2",
-   "change_today": "-0.00058"
+   "unrealized_pl": "533.05002",
+   "unrealized_plpc": "0.04479",
+   "unrealized_intraday_pl": "22.5",
+   "change_today": "0.00181"
   },
   {
    "symbol": "LOW",
@@ -108,13 +108,13 @@
    "qty": "10",
    "side": "long",
    "avg_entry_price": "327.06",
-   "current_price": "329.62",
-   "market_value": "3296.2",
+   "current_price": "329.51",
+   "market_value": "3295.1",
    "cost_basis": "3270.6",
-   "unrealized_pl": "25.6",
-   "unrealized_plpc": "0.00783",
-   "unrealized_intraday_pl": "0",
-   "change_today": "0"
+   "unrealized_pl": "24.5",
+   "unrealized_plpc": "0.00749",
+   "unrealized_intraday_pl": "-1.1",
+   "change_today": "-0.00033"
   }
  ],
  "orders": [
