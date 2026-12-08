@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-07T18:52:26.988894-05:00",
+ "as_of": "2026-12-07T19:52:29.416593-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 23847.05,
+ "equity": 24008.43,
  "last_equity": 24524.55,
  "cash": -2510.2,
- "buying_power": 21056.85,
- "long_market_value": 26357.25,
+ "buying_power": 21218.23,
+ "long_market_value": 26518.63,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -30,13 +30,13 @@
    "qty": "17",
    "side": "long",
    "avg_entry_price": "169.702353",
-   "current_price": "173.63",
-   "market_value": "2951.71",
+   "current_price": "175.4",
+   "market_value": "2981.8",
    "cost_basis": "2884.940001",
-   "unrealized_pl": "66.769999",
-   "unrealized_plpc": "0.02314",
-   "unrealized_intraday_pl": "-138.04",
-   "change_today": "-0.04468"
+   "unrealized_pl": "96.859999",
+   "unrealized_plpc": "0.03357",
+   "unrealized_intraday_pl": "-107.95",
+   "change_today": "-0.03494"
   },
   {
    "symbol": "GEN270115C00032000",
@@ -69,26 +69,26 @@
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "270.84",
-   "market_value": "12187.8",
+   "current_price": "271.01",
+   "market_value": "12195.45",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "287.35002",
-   "unrealized_plpc": "0.02415",
-   "unrealized_intraday_pl": "-223.2",
-   "change_today": "-0.01798"
+   "unrealized_pl": "295.00002",
+   "unrealized_plpc": "0.02479",
+   "unrealized_intraday_pl": "-215.55",
+   "change_today": "-0.01737"
   },
   {
    "symbol": "LYV",
    "qty": "22",
    "side": "long",
    "avg_entry_price": "186.81",
-   "current_price": "191.37",
-   "market_value": "4210.14",
+   "current_price": "196.99",
+   "market_value": "4333.78",
    "cost_basis": "4109.82",
-   "unrealized_pl": "100.32",
-   "unrealized_plpc": "0.02441",
-   "unrealized_intraday_pl": "-6.16",
-   "change_today": "-0.00146"
+   "unrealized_pl": "223.96",
+   "unrealized_plpc": "0.05449",
+   "unrealized_intraday_pl": "117.48",
+   "change_today": "0.02786"
   },
   {
    "symbol": "RCL",
@@ -135,7 +135,7 @@
      "client_order_id": "02207bea-c1fa-4fba-a949-5e99b99282d9",
      "submitted_at": "2026-12-04T14:40:33.76031Z",
      "filled_at": null,
-     "canceled_at": "2026-12-07T20:30:59.104435472Z"
+     "canceled_at": "2026-12-07T20:30:59.104435Z"
     },
     {
      "symbol": "LOW",
@@ -149,8 +149,8 @@
      "status": "filled",
      "order_class": "bracket",
      "client_order_id": "96fa023a-3972-4576-ace2-fd238096c8f0",
-     "submitted_at": "2026-12-07T20:30:59.109219841Z",
-     "filled_at": "2026-12-07T20:30:59.482195577Z",
+     "submitted_at": "2026-12-07T20:30:59.10922Z",
+     "filled_at": "2026-12-07T20:30:59.482196Z",
      "canceled_at": null
     }
    ]
