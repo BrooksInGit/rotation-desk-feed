@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-07T21:52:34.568372-05:00",
+ "as_of": "2026-12-07T22:52:36.952886-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 24022.83,
+ "equity": 24030.48,
  "last_equity": 24524.55,
  "cash": -2510.2,
- "buying_power": 21232.63,
- "long_market_value": 26533.03,
+ "buying_power": 21240.28,
+ "long_market_value": 26540.68,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -35,8 +35,8 @@
    "cost_basis": "2884.940001",
    "unrealized_pl": "96.859999",
    "unrealized_plpc": "0.03357",
-   "unrealized_intraday_pl": "-107.95",
-   "change_today": "-0.03494"
+   "unrealized_intraday_pl": "-41.48",
+   "change_today": "-0.01372"
   },
   {
    "symbol": "GEN270115C00032000",
@@ -61,21 +61,21 @@
    "cost_basis": "3512.82",
    "unrealized_pl": "-32.82",
    "unrealized_plpc": "-0.00934",
-   "unrealized_intraday_pl": "-18.4",
-   "change_today": "-0.00526"
+   "unrealized_intraday_pl": "13",
+   "change_today": "0.00375"
   },
   {
    "symbol": "IWM",
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "271.33",
-   "market_value": "12209.85",
+   "current_price": "271.5",
+   "market_value": "12217.5",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "309.40002",
-   "unrealized_plpc": "0.026",
-   "unrealized_intraday_pl": "-201.15",
-   "change_today": "-0.01621"
+   "unrealized_pl": "317.05002",
+   "unrealized_plpc": "0.02664",
+   "unrealized_intraday_pl": "2.7",
+   "change_today": "0.00022"
   },
   {
    "symbol": "LYV",
@@ -87,8 +87,8 @@
    "cost_basis": "4109.82",
    "unrealized_pl": "223.96",
    "unrealized_plpc": "0.05449",
-   "unrealized_intraday_pl": "117.48",
-   "change_today": "0.02786"
+   "unrealized_intraday_pl": "123.64",
+   "change_today": "0.02937"
   },
   {
    "symbol": "RCL",
@@ -100,8 +100,8 @@
    "cost_basis": "3270.6",
    "unrealized_pl": "-23",
    "unrealized_plpc": "-0.00703",
-   "unrealized_intraday_pl": "-48.6",
-   "change_today": "-0.01474"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   }
  ],
  "orders": [
