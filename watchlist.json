@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T21:50:00Z",
- "source": "evening run 2026-12-07",
+ "updated_at": "2026-12-08T13:58:00Z",
+ "source": "pre-market brief 2026-12-08",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -236,6 +236,708 @@
     "type": "above",
     "price": 36.59
    }
+  },
+  {
+   "id": "20261208-scalp-META-C-pm:entry",
+   "play_id": "20261208-scalp-META-C-pm",
+   "symbol": "META",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "call",
+   "pair": "META-20261208",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 669.43
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "plan": "META CALL pm_break (tracked only) > 669.43 PM high; pm move +2.37%; likely 665/670C"
+  },
+  {
+   "id": "20261208-scalp-META-C:entry",
+   "play_id": "20261208-scalp-META-C",
+   "symbol": "META",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "call",
+   "pair": "META-20261208",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "plan": "META CALL orb 30m (desk trade); pm move +2.37%; likely 665/670C; 1% stk stop / 2R, 15:05 close"
+  },
+  {
+   "id": "20261208-scalp-META-C-rc:entry",
+   "play_id": "20261208-scalp-META-C-rc",
+   "symbol": "META",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     656.54,
+     661.82
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "rvol_min": 1,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0075,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 654.57,
+   "target_stock": 676.32,
+   "plan": "META CALL level_reclaim (tracked) zone 656.54-661.82 (PDH 12/07 659.18), stk stop 654.57, target 676.32"
+  },
+  {
+   "id": "20261208-scalp-IONQ-P-pm:entry",
+   "play_id": "20261208-scalp-IONQ-P-pm",
+   "symbol": "IONQ",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "put",
+   "pair": "IONQ-20261208",
+   "track_only": true,
+   "trigger": {
+    "type": "below",
+    "price": 30.5
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "below",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "plan": "IONQ PUT pm_break (tracked only) < 30.50 PM low; pm move -2.27%; likely 30.5P"
+  },
+  {
+   "id": "20261208-scalp-IONQ-P:entry",
+   "play_id": "20261208-scalp-IONQ-P",
+   "symbol": "IONQ",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "put",
+   "pair": "IONQ-20261208",
+   "trigger": {
+    "type": "orb_low",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "below",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "plan": "IONQ PUT orb 30m (desk trade); pm move -2.27%; likely 30.5P; 1% stk stop / 2R, 15:05 close"
+  },
+  {
+   "id": "20261208-scalp-IONQ-P-rc:entry",
+   "play_id": "20261208-scalp-IONQ-P-rc",
+   "symbol": "IONQ",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "track_only": true,
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     31.09,
+     31.33
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "rvol_min": 1,
+    "vwap": "below",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0075,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 31.42,
+   "target_stock": 30.5,
+   "plan": "IONQ PUT level_reclaim (tracked) zone 31.09-31.33 (prior close / gap fill 31.21), stk stop 31.42, target 30.50"
+  },
+  {
+   "id": "20261208-scalp-MU-C-pm:entry",
+   "play_id": "20261208-scalp-MU-C-pm",
+   "symbol": "MU",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "call",
+   "pair": "MU-20261208",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 699.0
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "plan": "MU CALL pm_break (tracked only) > 699.00 PM high; pm move +1.63%; likely 690C"
+  },
+  {
+   "id": "20261208-scalp-MU-C:entry",
+   "play_id": "20261208-scalp-MU-C",
+   "symbol": "MU",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "call",
+   "pair": "MU-20261208",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "plan": "MU CALL orb 30m (desk trade); pm move +1.63%; likely 690C; 1% stk stop / 2R, 15:05 close"
+  },
+  {
+   "id": "20261208-scalp-MU-C-rc:entry",
+   "play_id": "20261208-scalp-MU-C-rc",
+   "symbol": "MU",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     679.4,
+     684.85
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "rvol_min": 1,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0075,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 677.36,
+   "target_stock": 699.0,
+   "plan": "MU CALL level_reclaim (tracked) zone 679.40-684.85 (PDH 12/07 682.13), stk stop 677.36, target 699.00"
+  },
+  {
+   "id": "20261208-scalp-UBER-P-pm:entry",
+   "play_id": "20261208-scalp-UBER-P-pm",
+   "symbol": "UBER",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "put",
+   "pair": "UBER-20261208",
+   "track_only": true,
+   "trigger": {
+    "type": "below",
+    "price": 62.65
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "below",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "plan": "UBER PUT pm_break (tracked only) < 62.65 PM low; pm move -1.97%; likely 62.5P"
+  },
+  {
+   "id": "20261208-scalp-UBER-P:entry",
+   "play_id": "20261208-scalp-UBER-P",
+   "symbol": "UBER",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "put",
+   "pair": "UBER-20261208",
+   "trigger": {
+    "type": "orb_low",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "below",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "plan": "UBER PUT orb 30m (desk trade); pm move -1.97%; likely 62.5P; 1% stk stop / 2R, 15:05 close"
+  },
+  {
+   "id": "20261208-scalp-UBER-P-rc:entry",
+   "play_id": "20261208-scalp-UBER-P-rc",
+   "symbol": "UBER",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "track_only": true,
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     63.14,
+     63.64
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "rvol_min": 1,
+    "vwap": "below",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0075,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 63.83,
+   "target_stock": 61.76,
+   "plan": "UBER PUT level_reclaim (tracked) zone 63.14-63.64 (PDL 12/07 63.39), stk stop 63.83, target 61.76"
+  },
+  {
+   "id": "20261208-scalp-AMD-C-pm:entry",
+   "play_id": "20261208-scalp-AMD-C-pm",
+   "symbol": "AMD",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "call",
+   "pair": "AMD-20261208",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 444.65
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "plan": "AMD CALL pm_break (tracked only) > 444.65 PM high; pm move +1.63%; likely 435C"
+  },
+  {
+   "id": "20261208-scalp-AMD-C:entry",
+   "play_id": "20261208-scalp-AMD-C",
+   "symbol": "AMD",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "call",
+   "pair": "AMD-20261208",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "plan": "AMD CALL orb 30m (desk trade); pm move +1.63%; likely 435C; 1% stk stop / 2R, 15:05 close"
+  },
+  {
+   "id": "20261208-scalp-AMD-C-rc:entry",
+   "play_id": "20261208-scalp-AMD-C-rc",
+   "symbol": "AMD",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     430.24,
+     433.7
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "rvol_min": 1,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0075,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 428.95,
+   "target_stock": 444.65,
+   "plan": "AMD CALL level_reclaim (tracked) zone 430.24-433.70 (PDH 12/07 431.97), stk stop 428.95, target 444.65"
+  },
+  {
+   "id": "20261208-scalp-INTC-C-pm:entry",
+   "play_id": "20261208-scalp-INTC-C-pm",
+   "symbol": "INTC",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "call",
+   "pair": "INTC-20261208",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 57.46
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "plan": "INTC CALL pm_break (tracked only) > 57.46 PM high; pm move +1.62%; likely 56.5C"
+  },
+  {
+   "id": "20261208-scalp-INTC-C:entry",
+   "play_id": "20261208-scalp-INTC-C",
+   "symbol": "INTC",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "call",
+   "pair": "INTC-20261208",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "plan": "INTC CALL orb 30m (desk trade); pm move +1.62%; likely 56.5C; 1% stk stop / 2R, 15:05 close"
+  },
+  {
+   "id": "20261208-scalp-INTC-C-rc:entry",
+   "play_id": "20261208-scalp-INTC-C-rc",
+   "symbol": "INTC",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-08",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     55.98,
+     56.42
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "rvol_min": 1,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0075,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 55.81,
+   "target_stock": 57.46,
+   "plan": "INTC CALL level_reclaim (tracked) zone 55.98-56.42 (PDH 12/07 56.20), stk stop 55.81, target 57.46"
   }
  ],
  "scan": {
@@ -269,6 +971,10 @@
     "etf": true
    },
    {
+    "symbol": "KRE",
+    "etf": true
+   },
+   {
     "symbol": "PAVE",
     "etf": true
    },
@@ -282,6 +988,10 @@
    },
    {
     "symbol": "XBI",
+    "etf": true
+   },
+   {
+    "symbol": "XHB",
     "etf": true
    },
    {
@@ -609,6 +1319,58 @@
     "group": "IYT"
    },
    {
+    "symbol": "ZION",
+    "group": "KRE"
+   },
+   {
+    "symbol": "CFG",
+    "group": "KRE"
+   },
+   {
+    "symbol": "HBAN",
+    "group": "KRE"
+   },
+   {
+    "symbol": "RF",
+    "group": "KRE"
+   },
+   {
+    "symbol": "KEY",
+    "group": "KRE"
+   },
+   {
+    "symbol": "TFC",
+    "group": "KRE"
+   },
+   {
+    "symbol": "FITB",
+    "group": "KRE"
+   },
+   {
+    "symbol": "MTB",
+    "group": "KRE"
+   },
+   {
+    "symbol": "EWBC",
+    "group": "KRE"
+   },
+   {
+    "symbol": "WAL",
+    "group": "KRE"
+   },
+   {
+    "symbol": "FHN",
+    "group": "KRE"
+   },
+   {
+    "symbol": "PNFP",
+    "group": "KRE"
+   },
+   {
+    "symbol": "COLB",
+    "group": "KRE"
+   },
+   {
     "symbol": "PWR",
     "group": "PAVE"
    },
@@ -807,6 +1569,66 @@
    {
     "symbol": "ACAD",
     "group": "XBI"
+   },
+   {
+    "symbol": "DHI",
+    "group": "XHB"
+   },
+   {
+    "symbol": "LEN",
+    "group": "XHB"
+   },
+   {
+    "symbol": "PHM",
+    "group": "XHB"
+   },
+   {
+    "symbol": "NVR",
+    "group": "XHB"
+   },
+   {
+    "symbol": "TOL",
+    "group": "XHB"
+   },
+   {
+    "symbol": "KBH",
+    "group": "XHB"
+   },
+   {
+    "symbol": "MTH",
+    "group": "XHB"
+   },
+   {
+    "symbol": "BLDR",
+    "group": "XHB"
+   },
+   {
+    "symbol": "HD",
+    "group": "XHB"
+   },
+   {
+    "symbol": "LOW",
+    "group": "XHB"
+   },
+   {
+    "symbol": "MAS",
+    "group": "XHB"
+   },
+   {
+    "symbol": "OC",
+    "group": "XHB"
+   },
+   {
+    "symbol": "SHW",
+    "group": "XHB"
+   },
+   {
+    "symbol": "TREX",
+    "group": "XHB"
+   },
+   {
+    "symbol": "LII",
+    "group": "XHB"
    },
    {
     "symbol": "META",
@@ -1181,19 +2003,11 @@
     "group": "XLY"
    },
    {
-    "symbol": "HD",
-    "group": "XLY"
-   },
-   {
     "symbol": "MCD",
     "group": "XLY"
    },
    {
     "symbol": "BKNG",
-    "group": "XLY"
-   },
-   {
-    "symbol": "LOW",
     "group": "XLY"
    },
    {
@@ -1395,123 +2209,9 @@
    {
     "symbol": "SOFI",
     "lane": true
-   },
-   {
-    "symbol": "XHB",
-    "etf": true
-   },
-   {
-    "symbol": "DHI",
-    "group": "XHB"
-   },
-   {
-    "symbol": "LEN",
-    "group": "XHB"
-   },
-   {
-    "symbol": "PHM",
-    "group": "XHB"
-   },
-   {
-    "symbol": "NVR",
-    "group": "XHB"
-   },
-   {
-    "symbol": "TOL",
-    "group": "XHB"
-   },
-   {
-    "symbol": "KBH",
-    "group": "XHB"
-   },
-   {
-    "symbol": "MTH",
-    "group": "XHB"
-   },
-   {
-    "symbol": "BLDR",
-    "group": "XHB"
-   },
-   {
-    "symbol": "MAS",
-    "group": "XHB"
-   },
-   {
-    "symbol": "OC",
-    "group": "XHB"
-   },
-   {
-    "symbol": "SHW",
-    "group": "XHB"
-   },
-   {
-    "symbol": "TREX",
-    "group": "XHB"
-   },
-   {
-    "symbol": "LII",
-    "group": "XHB"
-   },
-   {
-    "symbol": "KRE",
-    "etf": true
-   },
-   {
-    "symbol": "ZION",
-    "group": "KRE"
-   },
-   {
-    "symbol": "CFG",
-    "group": "KRE"
-   },
-   {
-    "symbol": "HBAN",
-    "group": "KRE"
-   },
-   {
-    "symbol": "RF",
-    "group": "KRE"
-   },
-   {
-    "symbol": "KEY",
-    "group": "KRE"
-   },
-   {
-    "symbol": "TFC",
-    "group": "KRE"
-   },
-   {
-    "symbol": "FITB",
-    "group": "KRE"
-   },
-   {
-    "symbol": "MTB",
-    "group": "KRE"
-   },
-   {
-    "symbol": "EWBC",
-    "group": "KRE"
-   },
-   {
-    "symbol": "WAL",
-    "group": "KRE"
-   },
-   {
-    "symbol": "FHN",
-    "group": "KRE"
-   },
-   {
-    "symbol": "PNFP",
-    "group": "KRE"
-   },
-   {
-    "symbol": "COLB",
-    "group": "KRE"
    }
   ],
-  "exclude": [
-   "TOL"
-  ],
+  "exclude": [],
   "params": {
    "rvol_min": 0.8,
    "base_minutes": 30,
