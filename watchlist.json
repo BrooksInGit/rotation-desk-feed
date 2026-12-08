@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08T16:08:00Z",
- "source": "hourly check 2026-12-08 11:05 ET",
+ "updated_at": "2026-12-08T17:09:00Z",
+ "source": "hourly check 2026-12-08 12:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -347,50 +347,6 @@
    "plan": "IONQ PUT orb 30m (desk trade); pm move -2.27%; likely 30.5P; 1% stk stop / 2R, 15:05 close"
   },
   {
-   "id": "20261208-scalp-IONQ-P-rc:entry",
-   "play_id": "20261208-scalp-IONQ-P-rc",
-   "symbol": "IONQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-08",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     31.09,
-     31.33
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 31.42,
-   "target_stock": 30.5,
-   "plan": "IONQ PUT level_reclaim (tracked) zone 31.09-31.33 (prior close / gap fill 31.21), stk stop 31.42, target 30.50"
-  },
-  {
    "id": "20261208-scalp-MU-C-pm:entry",
    "play_id": "20261208-scalp-MU-C-pm",
    "symbol": "MU",
@@ -462,50 +418,6 @@
     "max_spread_pct": 0.05
    },
    "plan": "MU CALL orb 30m (desk trade); pm move +1.63%; likely 690C; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "id": "20261208-scalp-MU-C-rc:entry",
-   "play_id": "20261208-scalp-MU-C-rc",
-   "symbol": "MU",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-08",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     679.4,
-     684.85
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 677.36,
-   "target_stock": 699.0,
-   "plan": "MU CALL level_reclaim (tracked) zone 679.40-684.85 (PDH 12/07 682.13), stk stop 677.36, target 699.00"
   },
   {
    "id": "20261208-scalp-AMD-C-pm:entry",
@@ -581,50 +493,6 @@
    "plan": "AMD CALL orb 30m (desk trade); pm move +1.63%; likely 435C; 1% stk stop / 2R, 15:05 close"
   },
   {
-   "id": "20261208-scalp-AMD-C-rc:entry",
-   "play_id": "20261208-scalp-AMD-C-rc",
-   "symbol": "AMD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-08",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     430.24,
-     433.7
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 428.95,
-   "target_stock": 444.65,
-   "plan": "AMD CALL level_reclaim (tracked) zone 430.24-433.70 (PDH 12/07 431.97), stk stop 428.95, target 444.65"
-  },
-  {
    "id": "20261208-scalp-INTC-C-pm:entry",
    "play_id": "20261208-scalp-INTC-C-pm",
    "symbol": "INTC",
@@ -696,50 +564,6 @@
     "max_spread_pct": 0.05
    },
    "plan": "INTC CALL orb 30m (desk trade); pm move +1.62%; likely 56.5C; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "id": "20261208-scalp-INTC-C-rc:entry",
-   "play_id": "20261208-scalp-INTC-C-rc",
-   "symbol": "INTC",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-08",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     55.98,
-     56.42
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 55.81,
-   "target_stock": 57.46,
-   "plan": "INTC CALL level_reclaim (tracked) zone 55.98-56.42 (PDH 12/07 56.20), stk stop 55.81, target 57.46"
   }
  ],
  "scan": {
