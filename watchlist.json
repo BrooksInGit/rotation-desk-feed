@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08T15:12:00Z",
- "source": "hourly check 2026-12-08 10:05",
+ "updated_at": "2026-12-08T16:08:00Z",
+ "source": "hourly check 2026-12-08 11:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -311,50 +311,6 @@
    "plan": "META CALL orb 30m (desk trade); pm move +2.37%; likely 665/670C; 1% stk stop / 2R, 15:05 close"
   },
   {
-   "id": "20261208-scalp-META-C-rc:entry",
-   "play_id": "20261208-scalp-META-C-rc",
-   "symbol": "META",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-08",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     656.54,
-     661.82
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 654.57,
-   "target_stock": 676.32,
-   "plan": "META CALL level_reclaim (tracked) zone 656.54-661.82 (PDH 12/07 659.18), stk stop 654.57, target 676.32"
-  },
-  {
    "id": "20261208-scalp-IONQ-P:entry",
    "play_id": "20261208-scalp-IONQ-P",
    "symbol": "IONQ",
@@ -550,42 +506,6 @@
    "stock_stop": 677.36,
    "target_stock": 699.0,
    "plan": "MU CALL level_reclaim (tracked) zone 679.40-684.85 (PDH 12/07 682.13), stk stop 677.36, target 699.00"
-  },
-  {
-   "id": "20261208-scalp-UBER-P:entry",
-   "play_id": "20261208-scalp-UBER-P",
-   "symbol": "UBER",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-08",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "pair": "UBER-20261208",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "UBER PUT orb 30m (desk trade); pm move -1.97%; likely 62.5P; 1% stk stop / 2R, 15:05 close"
   },
   {
    "id": "20261208-scalp-AMD-C-pm:entry",
