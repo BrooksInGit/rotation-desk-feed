@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08T13:58:00Z",
- "source": "pre-market brief 2026-12-08",
+ "updated_at": "2026-12-08T14:02:00Z",
+ "source": "pre-market brief 2026-12-08 (core list update)",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -2209,9 +2209,17 @@
    {
     "symbol": "SOFI",
     "lane": true
+   },
+   {
+    "symbol": "CELH"
+   },
+   {
+    "symbol": "NAVN"
    }
   ],
-  "exclude": [],
+  "exclude": [
+   "NAVN"
+  ],
   "params": {
    "rvol_min": 0.8,
    "base_minutes": 30,
