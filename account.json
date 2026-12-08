@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-08T00:52:41.920950-05:00",
+ "as_of": "2026-12-08T01:52:44.483547-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 23931.59,
+ "equity": 23933.39,
  "last_equity": 24524.55,
  "cash": -2510.2,
- "buying_power": 21141.39,
- "long_market_value": 26441.79,
+ "buying_power": 21143.19,
+ "long_market_value": 26443.59,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -48,8 +48,8 @@
    "cost_basis": "400",
    "unrealized_pl": "-120",
    "unrealized_plpc": "-0.3",
-   "unrealized_intraday_pl": "-100",
-   "change_today": "-0.26316"
+   "unrealized_intraday_pl": "-10",
+   "change_today": "-0.03448"
   },
   {
    "symbol": "GILD",
@@ -69,13 +69,13 @@
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "272.05",
-   "market_value": "12242.25",
+   "current_price": "272.09",
+   "market_value": "12244.05",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "341.80002",
-   "unrealized_plpc": "0.02872",
-   "unrealized_intraday_pl": "27.45",
-   "change_today": "0.00225"
+   "unrealized_pl": "343.60002",
+   "unrealized_plpc": "0.02887",
+   "unrealized_intraday_pl": "29.25",
+   "change_today": "0.00239"
   },
   {
    "symbol": "LYV",
