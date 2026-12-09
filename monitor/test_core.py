@@ -204,6 +204,15 @@ def test_scan_movers_group_and_lane():
     assert c.snapshot_moves({"X": {"latestTrade": {"p": 110}, "prevDailyBar": {"c": 100}}})["X"] - 0.1 < 1e-9
 
 
+def test_scan_symbols_accepts_published_list():
+    want = {"NVDA": "SMH", "SPY": None}
+    for syms in ({"nvda": {"group": "SMH"}, "SPY": None},
+                 [{"symbol": "NVDA", "group": "SMH"}, {"symbol": "SPY", "index": True}, {"group": "X"}, None]):
+        assert {k: v.get("group") for k, v in c.scan_symbols({"symbols": syms}).items()} == want
+    assert c.scan_symbols({"symbols": ["amd"]}) == {"AMD": {}}
+    assert c.scan_symbols({"symbols": "junk"}) == {} and c.scan_symbols({}) == {}
+
+
 def test_intraday_break_qualifies():
     p = c.scan_params({})
     now = datetime(2026, 11, 9, 11, 0, tzinfo=ET)
@@ -279,8 +288,9 @@ def test_monitor_scan_once_arms_and_survives_restart():
     m.rest, m.repo, m.today, m.market_open = FakeRest(), FakeRepo(), D, True
     m.items, m.discovered, m.auto_items, m.auto_plays, m.fired = [], [], [], set(), set()
     m.scan_note, m.ws, m.stream_ok, m.subscribed = "", None, False, set()
-    m.feed_meta = {"scan": {"symbols": {"NVDA": {"group": "SMH"}, "AMD": {"group": "SMH"}, "INTC": {"group": "SMH"},
-                                        "SMH": {}}, "exclude": ["INTC"]}}
+    m.feed_meta = {"scan": {"symbols": [{"symbol": "NVDA", "group": "SMH"}, {"symbol": "AMD", "group": "SMH"},
+                                        {"symbol": "INTC", "group": "SMH"}, {"symbol": "SMH", "etf": True}],
+                            "exclude": ["INTC"]}}
     p = c.scan_params(m.feed_meta["scan"])
     early = datetime(2026, 11, 9, 9, 50, tzinfo=ET)
     asyncio.run(m.scan_once(early, p))

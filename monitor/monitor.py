@@ -301,7 +301,8 @@ class Monitor:
         self.vwap: dict[str, float] = {}                 # session VWAP per symbol, refreshed by the sweep
         self.touched: dict[str, datetime] = {}           # reclaim items: when price first traded into the zone
         self.discovered: list[Item] = []                 # entries the live scan armed today (manual 14)
-        self.scan_note: str = ""                         # last scan outcome, for the log and status.json
+        self.scan_note: str = ""                         # last scan outcome, for the log
+        self.scan_ok = True                              # False after a failed scan, so the hourly check scans instead
         self.exec = Executor(Path(__file__).resolve().parent, self.tg, s.tg_token, s.tg_chat, self.repo.pending.append)
 
     # ------------------------------------------------------------ helpers
@@ -608,7 +609,7 @@ class Monitor:
                     "watching": len(self.stock_items()) + len(self.option_items()),
                     "feed": self.s.feed, "options_feed": self.s.options_feed,
                     "watchlist_updated_at": self.feed_meta.get("updated_at"),
-                    "scan": {"on": bool((self.feed_meta.get("scan") or {}).get("symbols")),
+                    "scan": {"on": self.scan_ok and bool(core.scan_symbols(self.feed_meta.get("scan") or {})),
                              "found_today": len(self.discovered)},
                 }
                 await asyncio.to_thread(self.repo.flush, datetime.now(ET))
@@ -682,7 +683,9 @@ class Monitor:
             p = core.scan_params(self.feed_meta.get("scan") or {})
             try:
                 await self.scan_once(datetime.now(ET), p)
+                self.scan_ok = True
             except Exception:
+                self.scan_ok = False
                 log.exception("scan error")
             await asyncio.sleep(max(30, int(p["every_s"])))
 

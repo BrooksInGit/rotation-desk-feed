@@ -463,7 +463,16 @@ def scan_params(scan: dict) -> dict:
 
 
 def scan_symbols(scan: dict) -> dict[str, dict]:
-    return {k.upper(): (v or {}) for k, v in ((scan or {}).get("symbols") or {}).items()}
+    """Scan list as {SYMBOL: meta}. Accepts {"NVDA": {"group": "SMH"}}, [{"symbol": "NVDA", "group": "SMH"}]
+    (what the pre-market brief publishes) and ["NVDA"]; anything else is skipped, never an error."""
+    raw = (scan or {}).get("symbols") or {}
+    if isinstance(raw, dict):
+        pairs = list(raw.items())
+    elif isinstance(raw, list):
+        pairs = [(x.get("symbol"), x) if isinstance(x, dict) else (x, {}) for x in raw]
+    else:
+        pairs = []
+    return {k.upper(): (v if isinstance(v, dict) else {}) for k, v in pairs if isinstance(k, str) and k}
 
 
 def snapshot_moves(snaps: dict) -> dict[str, float]:

@@ -65,6 +65,7 @@ Optional top-level `scan` block. Published by the pre-market brief; every later 
 
 - `symbols`: the scan list. Direction is the stock's own move (manual 17); by default only names moving the same way as SPY count (`with_spy`). `group` is the name's sector ETF, used for the `sector_today` tag (and as a filter only if `with_group: true`); `lane: true`
   lets a momentum-lane name count in either direction, `index: true` halves the move needed.
+  A list of `{"symbol": "NVDA", "group": "SMH"}` entries works too.
 - `exclude`: names to skip today (earnings today, anything the desk does not want).
 - `params`: any of the defaults in `desk_core.SCAN_DEFAULTS`.
 - From `start` to `cutoff` ET, once a minute, the monitor takes the `top_n` biggest movers and checks completed
@@ -78,4 +79,4 @@ Optional top-level `scan` block. Published by the pre-market brief; every later 
 - `execute: false` (default) arms it `track_only`: measured, never ordered. `true` lets a confirmed entry go to the
   paper executor like any desk entry. `telegram: true` sends a line on each find.
 - The desk does not publish these items in `watchlist.json`; the monitor holds them and restores them from the
-  events file after a restart. `status.json` shows `scan.on` and `scan.found_today`.
+  events file after a restart. `status.json` shows `scan.on` and `scan.found_today`. `scan.on` is false after a failed scan.
