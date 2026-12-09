@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T17:09:00Z",
- "source": "hourly check 2026-12-09 12:05 ET",
+ "updated_at": "2026-12-09T18:10:00Z",
+ "source": "hourly check 2026-12-09 13:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -56,43 +56,6 @@
     "max_spread_pct": 0.05
    },
    "plan": "NVDA CALL orb 30m (desk trade); pm move +1.95%; likely 133C; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "id": "20261209-scalp-UBER-P-pm:entry",
-   "play_id": "20261209-scalp-UBER-P-pm",
-   "symbol": "UBER",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-09",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "put",
-   "pair": "UBER-20261209",
-   "track_only": true,
-   "trigger": {
-    "type": "below",
-    "price": 61.0
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "UBER PUT pm_break (tracked only) < 61.0 PM low; pm move -1.76%; likely 61P"
   },
   {
    "id": "20261209-scalp-CRWD-P:entry",
