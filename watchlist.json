@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T18:10:00Z",
- "source": "hourly check 2026-12-09 13:05 ET",
+ "updated_at": "2026-12-09T19:10:00Z",
+ "source": "hourly check 2026-12-09 14:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -92,46 +92,6 @@
     "max_spread_pct": 0.05
    },
    "plan": "CRWD PUT orb 30m (desk trade); pm move -2.87%; likely 250P; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "id": "20261207-swing-BMRN-C:entry",
-   "play_id": "20261207-swing-BMRN-C",
-   "symbol": "BMRN",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 67.79
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "BMRN call (breakout, XBI leader), trigger > 67.79 (5-session base high), stk stop 64.50, target 74.37; option stop -45% / x1.8 (01/15 chain wide at close; share fallback likely)",
-   "stock_stop": 64.5,
-   "target_stock": 74.37,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
   },
   {
    "id": "20261207-swing-EXEL-C:entry",
