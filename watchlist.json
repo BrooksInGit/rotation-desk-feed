@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T13:52:00Z",
- "source": "pre-market brief 2026-12-09",
+ "updated_at": "2026-12-09T15:12:00Z",
+ "source": "hourly check 2026-12-09 10:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -21,43 +21,6 @@
   "instrument": "options"
  },
  "watch": [
-  {
-   "id": "20261209-scalp-MSTR-C-pm:entry",
-   "play_id": "20261209-scalp-MSTR-C-pm",
-   "symbol": "MSTR",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-09",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "pair": "MSTR-20261209",
-   "track_only": true,
-   "trigger": {
-    "type": "above",
-    "price": 68.33
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "MSTR CALL pm_break (tracked only) > 68.33 PM high; pm move +5.35%; likely 68C"
-  },
   {
    "id": "20261209-scalp-MSTR-C:entry",
    "play_id": "20261209-scalp-MSTR-C",
@@ -139,79 +102,6 @@
    "plan": "MSTR CALL level_reclaim (tracked) zone 65.81-66.33 (shelf 12/07-12/08 highs (66.09/66.06) 66.07), stk stop 65.61, target 68.33"
   },
   {
-   "id": "20261209-scalp-COIN-C-pm:entry",
-   "play_id": "20261209-scalp-COIN-C-pm",
-   "symbol": "COIN",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-09",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "pair": "COIN-20261209",
-   "track_only": true,
-   "trigger": {
-    "type": "above",
-    "price": 103.65
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "COIN CALL pm_break (tracked only) > 103.65 PM high; pm move +4.79%; likely 103C"
-  },
-  {
-   "id": "20261209-scalp-COIN-C:entry",
-   "play_id": "20261209-scalp-COIN-C",
-   "symbol": "COIN",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-09",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "pair": "COIN-20261209",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "COIN CALL orb 30m (desk trade); pm move +4.79%; likely 103C; 1% stk stop / 2R, 15:05 close"
-  },
-  {
    "id": "20261209-scalp-COIN-C-rc:entry",
    "play_id": "20261209-scalp-COIN-C-rc",
    "symbol": "COIN",
@@ -254,43 +144,6 @@
    "stock_stop": 99.02,
    "target_stock": 103.65,
    "plan": "COIN CALL level_reclaim (tracked) zone 99.32-100.11 (PDH 12/08 (shelf with 12/07 high 99.35) 99.715), stk stop 99.02, target 103.65"
-  },
-  {
-   "id": "20261209-scalp-HOOD-C-pm:entry",
-   "play_id": "20261209-scalp-HOOD-C-pm",
-   "symbol": "HOOD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-09",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "pair": "HOOD-20261209",
-   "track_only": true,
-   "trigger": {
-    "type": "above",
-    "price": 71.49
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "HOOD CALL pm_break (tracked only) > 71.49 PM high; pm move +2.59%; likely 71C"
   },
   {
    "id": "20261209-scalp-HOOD-C:entry",
@@ -373,43 +226,6 @@
    "plan": "HOOD CALL level_reclaim (tracked) zone 69.88-70.44 (PDH 12/08 70.16), stk stop 69.67, target 71.98"
   },
   {
-   "id": "20261209-scalp-NVDA-C-pm:entry",
-   "play_id": "20261209-scalp-NVDA-C-pm",
-   "symbol": "NVDA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-09",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "pair": "NVDA-20261209",
-   "track_only": true,
-   "trigger": {
-    "type": "above",
-    "price": 133.33
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "NVDA CALL pm_break (tracked only) > 133.33 PM high; pm move +1.95%; likely 133C"
-  },
-  {
    "id": "20261209-scalp-NVDA-C:entry",
    "play_id": "20261209-scalp-NVDA-C",
    "symbol": "NVDA",
@@ -444,87 +260,6 @@
     "max_spread_pct": 0.05
    },
    "plan": "NVDA CALL orb 30m (desk trade); pm move +1.95%; likely 133C; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "id": "20261209-scalp-NVDA-C-rc:entry",
-   "play_id": "20261209-scalp-NVDA-C-rc",
-   "symbol": "NVDA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-09",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     130.3,
-     131.34
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 129.91,
-   "target_stock": 134.2,
-   "plan": "NVDA CALL level_reclaim (tracked) zone 130.3-131.34 (shelf 12/07 close 130.87 / 12/08 open 130.77 130.82), stk stop 129.91, target 134.2"
-  },
-  {
-   "id": "20261209-scalp-SMCI-C-pm:entry",
-   "play_id": "20261209-scalp-SMCI-C-pm",
-   "symbol": "SMCI",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-09",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "pair": "SMCI-20261209",
-   "track_only": true,
-   "trigger": {
-    "type": "above",
-    "price": 22.75
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "SMCI CALL pm_break (tracked only) > 22.75 PM high; pm move +1.56%; likely 22.5/23C"
   },
   {
    "id": "20261209-scalp-SMCI-C:entry",
@@ -841,43 +576,6 @@
    "plan": "UBER PUT level_reclaim (tracked) zone 61.44-61.94 (PDL 12/08 61.69), stk stop 62.13, target 60.06"
   },
   {
-   "id": "20261209-scalp-CRWD-P-pm:entry",
-   "play_id": "20261209-scalp-CRWD-P-pm",
-   "symbol": "CRWD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-09",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "put",
-   "pair": "CRWD-20261209",
-   "track_only": true,
-   "trigger": {
-    "type": "below",
-    "price": 249.03
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "CRWD PUT pm_break (tracked only) < 249.03 PM low; pm move -2.87%; likely 250P"
-  },
-  {
    "id": "20261209-scalp-CRWD-P:entry",
    "play_id": "20261209-scalp-CRWD-P",
    "symbol": "CRWD",
@@ -1139,46 +837,6 @@
    "trigger": {
     "type": "above",
     "price": 36.59
-   }
-  },
-  {
-   "id": "20261208-swing-KO-C:entry",
-   "play_id": "20261208-swing-KO-C",
-   "symbol": "KO",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 97.18
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "KO call (breakout, XLP leader), trigger > 97.18 (5-session base high), stk stop 93.56, target 104.42; option stop -45% / x1.8",
-   "stock_stop": 93.56,
-   "target_stock": 104.42,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
    }
   },
   {
