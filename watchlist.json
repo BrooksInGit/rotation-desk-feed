@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T20:10:00Z",
- "source": "hourly check 2026-12-09 15:05 ET",
+ "updated_at": "2026-12-09T21:50:00Z",
+ "source": "evening run 2026-12-09",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -40,13 +40,9 @@
     "vwap": "above",
     "max_extension_pct": 0.025,
     "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
+    "skip_first_minutes": 5
    },
-   "plan": "EXEL call (breakout, XBI leader), trigger > 70.59 (base pivot), stk stop 66.40, target 78.97; option stop -45% / x1.8 (01/15 chain thin; share fallback likely)",
+   "plan": "EXEL call (breakout, XBI; off the 12/09 leaders list so no rs_exempt), trigger > 70.59 (base pivot), stk stop 66.40, target 78.97; option stop -45% / x1.8 (01/15 chain thin; share fallback likely)",
    "stock_stop": 66.4,
    "target_stock": 78.97,
    "contract_rule": {
@@ -233,6 +229,126 @@
    "plan": "VRTX call (breakout, XLV leader), trigger > 548.43 (5-session base high), stk stop 524.13, target 597.03; option stop -45% / x1.8; 01/15 chain wide at close, share fallback likely",
    "stock_stop": 524.13,
    "target_stock": 597.03,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "id": "20261209-swing-TGT-C:entry",
+   "play_id": "20261209-swing-TGT-C",
+   "symbol": "TGT",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-16",
+   "module": "swing",
+   "setup": "pullback",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 174.64
+   },
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "TGT call (pullback, XLP leader), trigger > 174.64 (prior-day high), stk stop 169.13, target 185.66; option stop -45% / x1.8; 01/15 chain wide at close, share fallback likely",
+   "stock_stop": 169.13,
+   "target_stock": 185.66,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "id": "20261209-swing-LOW-C:entry",
+   "play_id": "20261209-swing-LOW-C",
+   "symbol": "LOW",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-16",
+   "module": "swing",
+   "setup": "pullback",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 235.48
+   },
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "LOW call (pullback, XHB leader), trigger > 235.48 (prior-day high), stk stop 228.17, target 250.1; option stop -45% / x1.8; 01/15 chain wide at close, share fallback likely",
+   "stock_stop": 228.17,
+   "target_stock": 250.1,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "id": "20261209-swing-MAS-C:entry",
+   "play_id": "20261209-swing-MAS-C",
+   "symbol": "MAS",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-16",
+   "module": "swing",
+   "setup": "pullback",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 86.15
+   },
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "MAS call (pullback, XHB leader), trigger > 86.15 (prior-day high), stk stop 82.79, target 92.87; option stop -45% / x1.8; 01/15 chain wide at close, share fallback likely",
+   "stock_stop": 82.79,
+   "target_stock": 92.87,
    "contract_rule": {
     "dte": [
      30,
