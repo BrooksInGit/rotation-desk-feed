@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-09T02:53:04.640255-05:00",
+ "as_of": "2026-12-09T03:53:07.229164-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 24095.45,
- "last_equity": 23942.47,
+ "equity": 24089.6,
+ "last_equity": 24131.42,
  "cash": -2510.35,
- "buying_power": 21165.1,
- "long_market_value": 26605.8,
+ "buying_power": 21159.25,
+ "long_market_value": 26599.95,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -69,13 +69,13 @@
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "269.9",
-   "market_value": "12145.5",
+   "current_price": "269.77",
+   "market_value": "12139.65",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "245.05002",
-   "unrealized_plpc": "0.02059",
-   "unrealized_intraday_pl": "-26.55",
-   "change_today": "-0.00218"
+   "unrealized_pl": "239.20002",
+   "unrealized_plpc": "0.0201",
+   "unrealized_intraday_pl": "-32.4",
+   "change_today": "-0.00266"
   },
   {
    "symbol": "LYV",
@@ -1260,6 +1260,10 @@
   {
    "t": "2026-12-07",
    "equity": 23942.47
+  },
+  {
+   "t": "2026-12-08",
+   "equity": 24131.42
   }
  ]
 }
