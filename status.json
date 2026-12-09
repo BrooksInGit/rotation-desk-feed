@@ -3,11 +3,11 @@
  "market_open": true,
  "options_feed": "opra",
  "scan": {
-  "found_today": 3,
+  "found_today": 4,
   "on": true
  },
  "stream_connected": true,
- "updated_at": "2026-12-09T16:38:18.739102+00:00",
- "watching": 42,
+ "updated_at": "2026-12-09T16:38:51.656143+00:00",
+ "watching": 43,
  "watchlist_updated_at": "2026-12-09T16:09:00Z"
 }
