@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T15:12:00Z",
- "source": "hourly check 2026-12-09 10:05 ET",
+ "updated_at": "2026-12-09T16:09:00Z",
+ "source": "hourly check 2026-12-09 11:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -21,42 +21,6 @@
   "instrument": "options"
  },
  "watch": [
-  {
-   "id": "20261209-scalp-MSTR-C:entry",
-   "play_id": "20261209-scalp-MSTR-C",
-   "symbol": "MSTR",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-09",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "pair": "MSTR-20261209",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "MSTR CALL orb 30m (desk trade); pm move +5.35%; likely 68C; 1% stk stop / 2R, 15:05 close"
-  },
   {
    "id": "20261209-scalp-MSTR-C-rc:entry",
    "play_id": "20261209-scalp-MSTR-C-rc",
@@ -146,42 +110,6 @@
    "plan": "COIN CALL level_reclaim (tracked) zone 99.32-100.11 (PDH 12/08 (shelf with 12/07 high 99.35) 99.715), stk stop 99.02, target 103.65"
   },
   {
-   "id": "20261209-scalp-HOOD-C:entry",
-   "play_id": "20261209-scalp-HOOD-C",
-   "symbol": "HOOD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-09",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "pair": "HOOD-20261209",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "HOOD CALL orb 30m (desk trade); pm move +2.59%; likely 71C; 1% stk stop / 2R, 15:05 close"
-  },
-  {
    "id": "20261209-scalp-HOOD-C-rc:entry",
    "play_id": "20261209-scalp-HOOD-C-rc",
    "symbol": "HOOD",
@@ -262,42 +190,6 @@
    "plan": "NVDA CALL orb 30m (desk trade); pm move +1.95%; likely 133C; 1% stk stop / 2R, 15:05 close"
   },
   {
-   "id": "20261209-scalp-SMCI-C:entry",
-   "play_id": "20261209-scalp-SMCI-C",
-   "symbol": "SMCI",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-09",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "pair": "SMCI-20261209",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "SMCI CALL orb 30m (desk trade); pm move +1.56%; likely 22.5/23C; 1% stk stop / 2R, 15:05 close"
-  },
-  {
    "id": "20261209-scalp-SMCI-C-rc:entry",
    "play_id": "20261209-scalp-SMCI-C-rc",
    "symbol": "SMCI",
@@ -340,79 +232,6 @@
    "stock_stop": 22.18,
    "target_stock": 22.93,
    "plan": "SMCI CALL level_reclaim (tracked) zone 22.25-22.43 (prior close 12/08 (gap fill) 22.34), stk stop 22.18, target 22.93"
-  },
-  {
-   "id": "20261209-scalp-MSFT-P-pm:entry",
-   "play_id": "20261209-scalp-MSFT-P-pm",
-   "symbol": "MSFT",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-09",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "put",
-   "pair": "MSFT-20261209",
-   "track_only": true,
-   "trigger": {
-    "type": "below",
-    "price": 460.37
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "MSFT PUT pm_break (tracked only) < 460.37 PM low; pm move -2.83%; likely 462.5P"
-  },
-  {
-   "id": "20261209-scalp-MSFT-P:entry",
-   "play_id": "20261209-scalp-MSFT-P",
-   "symbol": "MSFT",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-09",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "pair": "MSFT-20261209",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "MSFT PUT orb 30m (desk trade); pm move -2.83%; likely 462.5P; 1% stk stop / 2R, 15:05 close"
   },
   {
    "id": "20261209-scalp-MSFT-P-rc:entry",
