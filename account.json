@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-10T03:54:49.285725-05:00",
+ "as_of": "2026-12-10T04:54:51.671138-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 24035.75,
+ "equity": 24027.15,
  "last_equity": 24153.88,
  "cash": -2510.35,
- "buying_power": 21155.4,
- "long_market_value": 26546.1,
+ "buying_power": 21146.8,
+ "long_market_value": 26537.5,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -69,13 +69,13 @@
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "269.86",
-   "market_value": "12143.7",
+   "current_price": "270.3",
+   "market_value": "12163.5",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "243.25002",
-   "unrealized_plpc": "0.02044",
-   "unrealized_intraday_pl": "-116.1",
-   "change_today": "-0.00947"
+   "unrealized_pl": "263.05002",
+   "unrealized_plpc": "0.0221",
+   "unrealized_intraday_pl": "-96.3",
+   "change_today": "-0.00785"
   },
   {
    "symbol": "LYV",
@@ -95,13 +95,13 @@
    "qty": "10",
    "side": "long",
    "avg_entry_price": "327.06",
-   "current_price": "336",
-   "market_value": "3360",
+   "current_price": "333.16",
+   "market_value": "3331.6",
    "cost_basis": "3270.6",
-   "unrealized_pl": "89.4",
-   "unrealized_plpc": "0.02733",
-   "unrealized_intraday_pl": "-3.3",
-   "change_today": "-0.00098"
+   "unrealized_pl": "61",
+   "unrealized_plpc": "0.01865",
+   "unrealized_intraday_pl": "-31.7",
+   "change_today": "-0.00943"
   }
  ],
  "orders": [
