@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T19:09:00Z",
- "source": "hourly check 2026-12-10 14:05 ET",
+ "updated_at": "2026-12-10T20:14:00Z",
+ "source": "hourly check 2026-12-10 15:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -432,38 +432,6 @@
     ],
     "max_spread_pct": 0.08
    }
-  },
-  {
-   "id": "20261123-scalp-IWM-C:stop",
-   "play_id": "20261123-scalp-IWM-C",
-   "symbol": "IWM",
-   "kind": "stop",
-   "status": "active",
-   "expires": "2026-12-10",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "below",
-    "price": 261.92
-   },
-   "plan": "IWM long 45 @ 264.45 still open in Alpaca since 11/23 (bracket legs canceled, no protective orders; held over the weekend). Alert only."
-  },
-  {
-   "id": "20261123-scalp-IWM-C:target",
-   "play_id": "20261123-scalp-IWM-C",
-   "symbol": "IWM",
-   "kind": "target",
-   "status": "active",
-   "expires": "2026-12-10",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 269.86
-   },
-   "plan": "IWM long 45 @ 264.45 still open in Alpaca since 11/23 (bracket legs canceled, no protective orders; held over the weekend). Alert only."
   }
  ],
  "scan": {
