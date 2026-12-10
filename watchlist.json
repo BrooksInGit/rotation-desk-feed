@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T16:14:00Z",
- "source": "hourly check 2026-12-10 11:05 ET",
+ "updated_at": "2026-12-10T17:09:00Z",
+ "source": "hourly check 2026-12-10 12:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -21,50 +21,6 @@
   "instrument": "options"
  },
  "watch": [
-  {
-   "id": "20261210-scalp-IWM-P-rc:entry",
-   "play_id": "20261210-scalp-IWM-P-rc",
-   "symbol": "IWM",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-10",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     270.44,
-     272.61
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 273.43,
-   "target_stock": 264.46,
-   "plan": "IWM PUT level_reclaim (tracked) zone 270.44-272.61 (shelf 11-16 low, 11-17 open, 11-18 high, 11-19 open 271.52), stk stop 273.43, target 264.46"
-  },
   {
    "id": "20261210-scalp-RIVN-C:entry",
    "play_id": "20261210-scalp-RIVN-C",
@@ -102,50 +58,6 @@
    "plan": "RIVN CALL orb 30m (desk trade); pm move +2.04%; likely 11C; 1% stk stop / 2R, 15:05 close"
   },
   {
-   "id": "20261210-scalp-RIVN-C-rc:entry",
-   "play_id": "20261210-scalp-RIVN-C-rc",
-   "symbol": "RIVN",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-10",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     10.77,
-     10.85
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 10.74,
-   "target_stock": 11.13,
-   "plan": "RIVN CALL level_reclaim (tracked) zone 10.77-10.85 (prior close (gap fill) 10.81), stk stop 10.74, target 11.13"
-  },
-  {
    "id": "20261210-scalp-AVGO-C:entry",
    "play_id": "20261210-scalp-AVGO-C",
    "symbol": "AVGO",
@@ -180,50 +92,6 @@
     "max_spread_pct": 0.05
    },
    "plan": "AVGO CALL orb 30m (desk trade); pm move +1.77%; likely 322.5C; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "id": "20261210-scalp-AVGO-C-rc:entry",
-   "play_id": "20261210-scalp-AVGO-C-rc",
-   "symbol": "AVGO",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-10",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     317.15,
-     319.7
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 316.2,
-   "target_stock": 326.5,
-   "plan": "AVGO CALL level_reclaim (tracked) zone 317.15-319.7 (shelf 11-30 low, 12-09 high 318.43), stk stop 316.2, target 326.5"
   },
   {
    "id": "20261207-swing-EXEL-C:entry",
