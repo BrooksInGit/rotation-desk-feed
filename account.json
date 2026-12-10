@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-10T02:54:46.797019-05:00",
+ "as_of": "2026-12-10T03:54:49.285725-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 24051.9,
- "last_equity": 24131.42,
+ "equity": 24035.75,
+ "last_equity": 24153.88,
  "cash": -2510.35,
- "buying_power": 21171.55,
- "long_market_value": 26562.25,
+ "buying_power": 21155.4,
+ "long_market_value": 26546.1,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -56,26 +56,26 @@
    "qty": "20",
    "side": "long",
    "avg_entry_price": "175.641",
-   "current_price": "169.96",
-   "market_value": "3399.2",
+   "current_price": "171.2",
+   "market_value": "3424",
    "cost_basis": "3512.82",
-   "unrealized_pl": "-113.62",
-   "unrealized_plpc": "-0.03234",
-   "unrealized_intraday_pl": "-32.2",
-   "change_today": "-0.00938"
+   "unrealized_pl": "-88.82",
+   "unrealized_plpc": "-0.02528",
+   "unrealized_intraday_pl": "-7.4",
+   "change_today": "-0.00216"
   },
   {
    "symbol": "IWM",
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "270.77",
-   "market_value": "12184.65",
+   "current_price": "269.86",
+   "market_value": "12143.7",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "284.20002",
-   "unrealized_plpc": "0.02388",
-   "unrealized_intraday_pl": "-75.15",
-   "change_today": "-0.00613"
+   "unrealized_pl": "243.25002",
+   "unrealized_plpc": "0.02044",
+   "unrealized_intraday_pl": "-116.1",
+   "change_today": "-0.00947"
   },
   {
    "symbol": "LYV",
@@ -1260,6 +1260,10 @@
   {
    "t": "2026-12-08",
    "equity": 24131.42
+  },
+  {
+   "t": "2026-12-09",
+   "equity": 24153.88
   }
  ]
 }
