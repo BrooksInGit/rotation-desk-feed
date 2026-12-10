@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-10T15:02:21.183016-05:00",
+ "as_of": "2026-12-10T15:12:23.446226-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 23755.06,
+ "equity": 23736.26,
  "last_equity": 24153.88,
- "cash": 8973.97,
- "buying_power": 9833.43,
- "long_market_value": 26073.89,
- "short_market_value": -11292.8,
+ "cash": 9604.66,
+ "buying_power": 33030.92,
+ "long_market_value": 14131.6,
+ "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
  "options_trading_level": 3,
@@ -30,13 +30,13 @@
    "qty": "17",
    "side": "long",
    "avg_entry_price": "169.702353",
-   "current_price": "171.975",
-   "market_value": "2923.575",
+   "current_price": "171.555",
+   "market_value": "2916.435",
    "cost_basis": "2884.940001",
-   "unrealized_pl": "38.634999",
-   "unrealized_plpc": "0.01339",
-   "unrealized_intraday_pl": "-58.055",
-   "change_today": "-0.01947"
+   "unrealized_pl": "31.494999",
+   "unrealized_plpc": "0.01092",
+   "unrealized_intraday_pl": "-65.195",
+   "change_today": "-0.02187"
   },
   {
    "symbol": "GEN270115C00032000",
@@ -56,65 +56,39 @@
    "qty": "20",
    "side": "long",
    "avg_entry_price": "175.641",
-   "current_price": "169.01",
-   "market_value": "3380.2",
+   "current_price": "168.82",
+   "market_value": "3376.4",
    "cost_basis": "3512.82",
-   "unrealized_pl": "-132.62",
-   "unrealized_plpc": "-0.03775",
-   "unrealized_intraday_pl": "-51.2",
-   "change_today": "-0.01492"
-  },
-  {
-   "symbol": "IWM",
-   "qty": "45",
-   "side": "long",
-   "avg_entry_price": "264.454444",
-   "current_price": "264.98",
-   "market_value": "11924.1",
-   "cost_basis": "11900.44998",
-   "unrealized_pl": "23.65002",
-   "unrealized_plpc": "0.00199",
-   "unrealized_intraday_pl": "-335.7",
-   "change_today": "-0.02738"
+   "unrealized_pl": "-136.42",
+   "unrealized_plpc": "-0.03883",
+   "unrealized_intraday_pl": "-55",
+   "change_today": "-0.01603"
   },
   {
    "symbol": "LYV",
    "qty": "22",
    "side": "long",
    "avg_entry_price": "186.81",
-   "current_price": "193.73",
-   "market_value": "4262.06",
+   "current_price": "193.48",
+   "market_value": "4256.56",
    "cost_basis": "4109.82",
-   "unrealized_pl": "152.24",
-   "unrealized_plpc": "0.03704",
-   "unrealized_intraday_pl": "3.96",
-   "change_today": "0.00093"
+   "unrealized_pl": "146.74",
+   "unrealized_plpc": "0.0357",
+   "unrealized_intraday_pl": "-1.54",
+   "change_today": "-0.00036"
   },
   {
    "symbol": "RCL",
    "qty": "10",
    "side": "long",
    "avg_entry_price": "327.06",
-   "current_price": "327.395",
-   "market_value": "3273.95",
+   "current_price": "327.22",
+   "market_value": "3272.2",
    "cost_basis": "3270.6",
-   "unrealized_pl": "3.35",
-   "unrealized_plpc": "0.00102",
-   "unrealized_intraday_pl": "-89.35",
-   "change_today": "-0.02657"
-  },
-  {
-   "symbol": "SPY",
-   "qty": "-16",
-   "side": "short",
-   "avg_entry_price": "717.77",
-   "current_price": "705.8",
-   "market_value": "-11292.8",
-   "cost_basis": "-11484.32",
-   "unrealized_pl": "191.52",
-   "unrealized_plpc": "0.01668",
-   "unrealized_intraday_pl": "191.52",
-   "change_today": "-0.02615"
+   "unrealized_pl": "1.6",
+   "unrealized_plpc": "0.00049",
+   "unrealized_intraday_pl": "-91.1",
+   "change_today": "-0.02709"
   }
  ],
  "orders": [
@@ -130,8 +104,8 @@
    "status": "filled",
    "order_class": "bracket",
    "client_order_id": "rd-20261210-scalp-SPY-P",
-   "submitted_at": "2026-12-10T15:14:44.712684615Z",
-   "filled_at": "2026-12-10T15:14:45.525243821Z",
+   "submitted_at": "2026-12-10T15:14:44.712685Z",
+   "filled_at": "2026-12-10T15:14:45.525244Z",
    "canceled_at": null,
    "legs": [
     {
@@ -143,12 +117,12 @@
      "limit_price": "703.47",
      "stop_price": null,
      "type": "limit",
-     "status": "new",
+     "status": "canceled",
      "order_class": "bracket",
      "client_order_id": "10ac4d84-3d0d-4333-ada6-a638fbb0b589",
-     "submitted_at": "2026-12-10T15:14:45.5309969Z",
+     "submitted_at": "2026-12-10T15:14:45.530997Z",
      "filled_at": null,
-     "canceled_at": null
+     "canceled_at": "2026-12-10T20:05:07.831118Z"
     },
     {
      "symbol": "SPY",
@@ -159,12 +133,12 @@
      "limit_price": null,
      "stop_price": "725.01",
      "type": "stop",
-     "status": "held",
+     "status": "canceled",
      "order_class": "bracket",
      "client_order_id": "e5793fe3-281e-4c53-8a5e-4e616d61d559",
-     "submitted_at": "2026-12-10T15:14:44.687343159Z",
+     "submitted_at": "2026-12-10T15:14:44.687343Z",
      "filled_at": null,
-     "canceled_at": null
+     "canceled_at": "2026-12-10T20:05:07.816371Z"
     }
    ]
   },
