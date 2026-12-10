@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-09T21:54:35.164252-05:00",
+ "as_of": "2026-12-09T22:54:37.493166-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
  "equity": 24055.5,
@@ -35,8 +35,8 @@
    "cost_basis": "2884.940001",
    "unrealized_pl": "105.359999",
    "unrealized_plpc": "0.03652",
-   "unrealized_intraday_pl": "-94.52",
-   "change_today": "-0.03064"
+   "unrealized_intraday_pl": "8.67",
+   "change_today": "0.00291"
   },
   {
    "symbol": "GEN270115C00032000",
@@ -61,8 +61,8 @@
    "cost_basis": "3512.82",
    "unrealized_pl": "-113.62",
    "unrealized_plpc": "-0.03234",
-   "unrealized_intraday_pl": "-35.2",
-   "change_today": "-0.01025"
+   "unrealized_intraday_pl": "-32.2",
+   "change_today": "-0.00938"
   },
   {
    "symbol": "IWM",
@@ -74,8 +74,8 @@
    "cost_basis": "11900.44998",
    "unrealized_pl": "287.80002",
    "unrealized_plpc": "0.02418",
-   "unrealized_intraday_pl": "16.2",
-   "change_today": "0.00133"
+   "unrealized_intraday_pl": "-71.55",
+   "change_today": "-0.00584"
   },
   {
    "symbol": "LYV",
@@ -87,8 +87,8 @@
    "cost_basis": "4109.82",
    "unrealized_pl": "148.28",
    "unrealized_plpc": "0.03608",
-   "unrealized_intraday_pl": "26.4",
-   "change_today": "0.00624"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "RCL",
@@ -100,8 +100,8 @@
    "cost_basis": "3270.6",
    "unrealized_pl": "89.4",
    "unrealized_plpc": "0.02733",
-   "unrealized_intraday_pl": "61.2",
-   "change_today": "0.01855"
+   "unrealized_intraday_pl": "-3.3",
+   "change_today": "-0.00098"
   }
  ],
  "orders": [
