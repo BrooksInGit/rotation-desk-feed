@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-10T08:55:01.521927-05:00",
+ "as_of": "2026-12-10T09:31:04.746350-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 23979.81,
+ "equity": 23858.13,
  "last_equity": 24153.88,
  "cash": -2510.35,
- "buying_power": 21099.46,
- "long_market_value": 26490.16,
+ "buying_power": 21037.78,
+ "long_market_value": 26368.48,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -30,78 +30,78 @@
    "qty": "17",
    "side": "long",
    "avg_entry_price": "169.702353",
-   "current_price": "175.89",
-   "market_value": "2990.13",
+   "current_price": "175.37",
+   "market_value": "2981.29",
    "cost_basis": "2884.940001",
-   "unrealized_pl": "105.189999",
-   "unrealized_plpc": "0.03646",
-   "unrealized_intraday_pl": "8.5",
-   "change_today": "0.00285"
+   "unrealized_pl": "96.349999",
+   "unrealized_plpc": "0.0334",
+   "unrealized_intraday_pl": "-0.34",
+   "change_today": "-0.00011"
   },
   {
    "symbol": "GEN270115C00032000",
    "qty": "2",
    "side": "long",
    "avg_entry_price": "2",
-   "current_price": "1.85",
-   "market_value": "370",
+   "current_price": "1.55",
+   "market_value": "310",
    "cost_basis": "400",
-   "unrealized_pl": "-30",
-   "unrealized_plpc": "-0.075",
-   "unrealized_intraday_pl": "0",
-   "change_today": "0"
+   "unrealized_pl": "-90",
+   "unrealized_plpc": "-0.225",
+   "unrealized_intraday_pl": "-60",
+   "change_today": "-0.16216"
   },
   {
    "symbol": "GILD",
    "qty": "20",
    "side": "long",
    "avg_entry_price": "175.641",
-   "current_price": "170.85",
-   "market_value": "3417",
+   "current_price": "169.835",
+   "market_value": "3396.7",
    "cost_basis": "3512.82",
-   "unrealized_pl": "-95.82",
-   "unrealized_plpc": "-0.02728",
-   "unrealized_intraday_pl": "-14.4",
-   "change_today": "-0.0042"
+   "unrealized_pl": "-116.12",
+   "unrealized_plpc": "-0.03306",
+   "unrealized_intraday_pl": "-34.7",
+   "change_today": "-0.01011"
   },
   {
    "symbol": "IWM",
    "qty": "45",
    "side": "long",
    "avg_entry_price": "264.454444",
-   "current_price": "269.69",
-   "market_value": "12136.05",
+   "current_price": "270.08",
+   "market_value": "12153.6",
    "cost_basis": "11900.44998",
-   "unrealized_pl": "235.60002",
-   "unrealized_plpc": "0.0198",
-   "unrealized_intraday_pl": "-123.75",
-   "change_today": "-0.01009"
+   "unrealized_pl": "253.15002",
+   "unrealized_plpc": "0.02127",
+   "unrealized_intraday_pl": "-106.2",
+   "change_today": "-0.00866"
   },
   {
    "symbol": "LYV",
    "qty": "22",
    "side": "long",
    "avg_entry_price": "186.81",
-   "current_price": "192.99",
-   "market_value": "4245.78",
+   "current_price": "192.77",
+   "market_value": "4240.94",
    "cost_basis": "4109.82",
-   "unrealized_pl": "135.96",
-   "unrealized_plpc": "0.03308",
-   "unrealized_intraday_pl": "-12.32",
-   "change_today": "-0.00289"
+   "unrealized_pl": "131.12",
+   "unrealized_plpc": "0.0319",
+   "unrealized_intraday_pl": "-17.16",
+   "change_today": "-0.00403"
   },
   {
    "symbol": "RCL",
    "qty": "10",
    "side": "long",
    "avg_entry_price": "327.06",
-   "current_price": "333.12",
-   "market_value": "3331.2",
+   "current_price": "328.865",
+   "market_value": "3288.65",
    "cost_basis": "3270.6",
-   "unrealized_pl": "60.6",
-   "unrealized_plpc": "0.01853",
-   "unrealized_intraday_pl": "-32.1",
-   "change_today": "-0.00954"
+   "unrealized_pl": "18.05",
+   "unrealized_plpc": "0.00552",
+   "unrealized_intraday_pl": "-74.65",
+   "change_today": "-0.0222"
   }
  ],
  "orders": [
@@ -1005,10 +1005,6 @@
   }
  ],
  "equity_curve": [
-  {
-   "t": "2026-09-09",
-   "equity": 0.0
-  },
   {
    "t": "2026-09-10",
    "equity": 0.0
