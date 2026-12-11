@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T15:09:00Z",
- "source": "hourly check 2026-12-11 10:05",
+ "updated_at": "2026-12-11T16:10:00Z",
+ "source": "hourly check 2026-12-11 11:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -680,43 +680,6 @@
    "plan": "APP CALL level_reclaim (tracked) zone 452.98-456.62 (prior-day high 454.8), stk stop 451.62, target 466.62"
   },
   {
-   "id": "20261211-scalp-GOOGL-P-pm:entry",
-   "play_id": "20261211-scalp-GOOGL-P-pm",
-   "symbol": "GOOGL",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-11",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "put",
-   "pair": "GOOGL-20261211",
-   "track_only": true,
-   "trigger": {
-    "type": "below",
-    "price": 265.72
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "GOOGL PUT pm_break (tracked only) < 265.72 PM low; pm move -2.25%; likely 265P"
-  },
-  {
    "id": "20261211-scalp-GOOGL-P:entry",
    "play_id": "20261211-scalp-GOOGL-P",
    "symbol": "GOOGL",
@@ -795,42 +758,6 @@
    "stock_stop": 272.18,
    "target_stock": 263.27,
    "plan": "GOOGL PUT level_reclaim (tracked) zone 269.21-271.37 (shelf 11-27l,12-10l 270.29), stk stop 272.18, target 263.27"
-  },
-  {
-   "id": "20261211-scalp-OXY-P:entry",
-   "play_id": "20261211-scalp-OXY-P",
-   "symbol": "OXY",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-11",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "pair": "OXY-20261211",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "plan": "OXY PUT orb 30m (desk trade); pm move -3.92%; likely 51P; 1% stk stop / 2R, 15:05 close"
   },
   {
    "id": "20261211-scalp-OXY-P-rc:entry",
