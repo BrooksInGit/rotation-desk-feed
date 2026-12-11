@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11T00:52:54.729664-05:00",
+ "as_of": "2026-12-11T01:52:56.929765-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
  "equity": 23684.47,
@@ -48,8 +48,8 @@
    "cost_basis": "400",
    "unrealized_pl": "-120",
    "unrealized_plpc": "-0.3",
-   "unrealized_intraday_pl": "-90",
-   "change_today": "-0.24324"
+   "unrealized_intraday_pl": "-40",
+   "change_today": "-0.125"
   },
   {
    "symbol": "GILD",
