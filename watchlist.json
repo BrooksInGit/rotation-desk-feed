@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T16:10:00Z",
- "source": "hourly check 2026-12-11 11:05",
+ "updated_at": "2026-12-11T17:10:00Z",
+ "source": "hourly check 2026-12-11 12:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -93,50 +93,6 @@
     "max_spread_pct": 0.05
    },
    "plan": "GFI CALL orb 30m (desk trade); pm move +5.12%; likely 39C; 1% stk stop / 2R, 15:05 close"
-  },
-  {
-   "id": "20261211-scalp-GFI-C-rc:entry",
-   "play_id": "20261211-scalp-GFI-C-rc",
-   "symbol": "GFI",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-11",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "track_only": true,
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     37.97,
-     38.27
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 37.86,
-   "target_stock": 39.28,
-   "plan": "GFI CALL level_reclaim (tracked) zone 37.97-38.27 (shelf 12-08l,12-08o,12-09l 38.12), stk stop 37.86, target 39.28"
   },
   {
    "id": "20261211-scalp-UAL-C-pm:entry",
