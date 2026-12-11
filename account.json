@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-11T07:53:10.534602-05:00",
+ "as_of": "2026-12-11T08:53:12.777734-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 23799.47,
+ "equity": 23835.62,
  "last_equity": 23740.57,
  "cash": 9604.16,
- "buying_power": 33123.63,
- "long_market_value": 14195.31,
+ "buying_power": 33159.78,
+ "long_market_value": 14231.46,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -30,13 +30,13 @@
    "qty": "17",
    "side": "long",
    "avg_entry_price": "169.702353",
-   "current_price": "171.25",
-   "market_value": "2911.25",
+   "current_price": "172",
+   "market_value": "2924",
    "cost_basis": "2884.940001",
-   "unrealized_pl": "26.309999",
-   "unrealized_plpc": "0.00912",
-   "unrealized_intraday_pl": "1.7",
-   "change_today": "0.00058"
+   "unrealized_pl": "39.059999",
+   "unrealized_plpc": "0.01354",
+   "unrealized_intraday_pl": "14.45",
+   "change_today": "0.00497"
   },
   {
    "symbol": "GEN270115C00032000",
@@ -56,13 +56,13 @@
    "qty": "20",
    "side": "long",
    "avg_entry_price": "175.641",
-   "current_price": "169.21",
-   "market_value": "3384.2",
+   "current_price": "169.455",
+   "market_value": "3389.1",
    "cost_basis": "3512.82",
-   "unrealized_pl": "-128.62",
-   "unrealized_plpc": "-0.03661",
-   "unrealized_intraday_pl": "-3.6",
-   "change_today": "-0.00106"
+   "unrealized_pl": "-123.72",
+   "unrealized_plpc": "-0.03522",
+   "unrealized_intraday_pl": "1.3",
+   "change_today": "0.00038"
   },
   {
    "symbol": "LYV",
@@ -82,13 +82,13 @@
    "qty": "10",
    "side": "long",
    "avg_entry_price": "327.06",
-   "current_price": "336.55",
-   "market_value": "3365.5",
+   "current_price": "338.4",
+   "market_value": "3384",
    "cost_basis": "3270.6",
-   "unrealized_pl": "94.9",
-   "unrealized_plpc": "0.02902",
-   "unrealized_intraday_pl": "100.8",
-   "change_today": "0.03088"
+   "unrealized_pl": "113.4",
+   "unrealized_plpc": "0.03467",
+   "unrealized_intraday_pl": "119.3",
+   "change_today": "0.03654"
   }
  ],
  "orders": [
