@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-14T06:28:46.654452-05:00",
+ "as_of": "2026-12-14T07:28:49.099869-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 23541.78,
+ "equity": 23501.76,
  "last_equity": 23568.06,
  "cash": 13964.36,
- "buying_power": 28248.72,
- "long_market_value": 14101.13,
- "short_market_value": -4523.71,
+ "buying_power": 28199.42,
+ "long_market_value": 14065.75,
+ "short_market_value": -4528.35,
  "halted": false,
  "instrument": "options",
  "options_trading_level": 3,
@@ -30,13 +30,13 @@
    "qty": "17",
    "side": "long",
    "avg_entry_price": "169.702353",
-   "current_price": "170.31",
-   "market_value": "2895.27",
+   "current_price": "170.02",
+   "market_value": "2890.34",
    "cost_basis": "2884.940001",
-   "unrealized_pl": "10.329999",
-   "unrealized_plpc": "0.00358",
-   "unrealized_intraday_pl": "0",
-   "change_today": "0"
+   "unrealized_pl": "5.399999",
+   "unrealized_plpc": "0.00187",
+   "unrealized_intraday_pl": "-4.93",
+   "change_today": "-0.0017"
   },
   {
    "symbol": "GEN270115C00032000",
@@ -56,13 +56,13 @@
    "qty": "20",
    "side": "long",
    "avg_entry_price": "175.641",
-   "current_price": "167.27",
-   "market_value": "3345.4",
+   "current_price": "165.7475",
+   "market_value": "3314.95",
    "cost_basis": "3512.82",
-   "unrealized_pl": "-167.42",
-   "unrealized_plpc": "-0.04766",
-   "unrealized_intraday_pl": "20.8",
-   "change_today": "0.00626"
+   "unrealized_pl": "-197.87",
+   "unrealized_plpc": "-0.05633",
+   "unrealized_intraday_pl": "-9.65",
+   "change_today": "-0.0029"
   },
   {
    "symbol": "LYV",
@@ -95,13 +95,13 @@
    "qty": "-29",
    "side": "short",
    "avg_entry_price": "153.99",
-   "current_price": "155.99",
-   "market_value": "-4523.71",
+   "current_price": "156.15",
+   "market_value": "-4528.35",
    "cost_basis": "-4465.71",
-   "unrealized_pl": "-58",
-   "unrealized_plpc": "-0.01299",
-   "unrealized_intraday_pl": "2.32",
-   "change_today": "-0.00051"
+   "unrealized_pl": "-62.64",
+   "unrealized_plpc": "-0.01403",
+   "unrealized_intraday_pl": "-2.32",
+   "change_today": "0.00051"
   }
  ],
  "orders": [
