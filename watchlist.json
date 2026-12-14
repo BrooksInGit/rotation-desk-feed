@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T17:08:00Z",
- "source": "hourly check 2026-12-14 12:05",
+ "updated_at": "2026-12-14T18:08:00Z",
+ "source": "hourly check 2026-12-14 13:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -55,74 +55,6 @@
      0.7
     ],
     "max_spread_pct": 0.08
-   }
-  },
-  {
-   "id": "20261203-swing-GEN-C:option_stop",
-   "play_id": "20261203-swing-GEN-C",
-   "symbol": "GEN",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "option_symbol": "GEN270115C00032000",
-   "plan": "GEN 01/15 $32C x2 filled 2.00 (Alpaca, 12/04 09:35); option stop 1.09 / target 3.56; stk stop 29.45 / target 36.59 (manual 21 overnight exits)",
-   "kind": "option_stop",
-   "trigger": {
-    "type": "below",
-    "price": 1.09
-   }
-  },
-  {
-   "id": "20261203-swing-GEN-C:option_target",
-   "play_id": "20261203-swing-GEN-C",
-   "symbol": "GEN",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "option_symbol": "GEN270115C00032000",
-   "plan": "GEN 01/15 $32C x2 filled 2.00 (Alpaca, 12/04 09:35); option stop 1.09 / target 3.56; stk stop 29.45 / target 36.59 (manual 21 overnight exits)",
-   "kind": "option_target",
-   "trigger": {
-    "type": "above",
-    "price": 3.56
-   }
-  },
-  {
-   "id": "20261203-swing-GEN-C:stop",
-   "play_id": "20261203-swing-GEN-C",
-   "symbol": "GEN",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "option_symbol": "GEN270115C00032000",
-   "plan": "GEN 01/15 $32C x2 filled 2.00 (Alpaca, 12/04 09:35); option stop 1.09 / target 3.56; stk stop 29.45 / target 36.59 (manual 21 overnight exits)",
-   "kind": "stop",
-   "trigger": {
-    "type": "below",
-    "price": 29.45
-   }
-  },
-  {
-   "id": "20261203-swing-GEN-C:target",
-   "play_id": "20261203-swing-GEN-C",
-   "symbol": "GEN",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "option_symbol": "GEN270115C00032000",
-   "plan": "GEN 01/15 $32C x2 filled 2.00 (Alpaca, 12/04 09:35); option stop 1.09 / target 3.56; stk stop 29.45 / target 36.59 (manual 21 overnight exits)",
-   "kind": "target",
-   "trigger": {
-    "type": "above",
-    "price": 36.59
    }
   },
   {
