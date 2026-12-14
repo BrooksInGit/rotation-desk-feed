@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T16:09:00Z",
- "source": "hourly check 2026-12-14 11:05",
+ "updated_at": "2026-12-14T17:08:00Z",
+ "source": "hourly check 2026-12-14 12:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -542,50 +542,6 @@
    "plan": "IWM CALL orb (desk trade; +0.58% pre-mkt, IWM, radar neutral); likely 12/18 $265C; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
   },
   {
-   "id": "20261214-scalp-IWM-C-rc:entry",
-   "play_id": "20261214-scalp-IWM-C-rc",
-   "symbol": "IWM",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     262.2,
-     264.3
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 261.41,
-   "target_stock": 270.08,
-   "track_only": true,
-   "plan": "IWM CALL level_reclaim TRACKED at prior close / gap fill zone 262.2-264.3; stk stop 261.41, target 270.08"
-  },
-  {
    "id": "20261214-scalp-TSLA-C:entry",
    "play_id": "20261214-scalp-TSLA-C",
    "symbol": "TSLA",
@@ -657,50 +613,6 @@
    "pair": "TSLA-20261214",
    "track_only": true,
    "plan": "TSLA CALL pm_break TRACKED (> 356.34, PM high); likely 12/18 $355C"
-  },
-  {
-   "id": "20261214-scalp-TSLA-C-rc:entry",
-   "play_id": "20261214-scalp-TSLA-C-rc",
-   "symbol": "TSLA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     351.54,
-     354.36
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 350.49,
-   "target_stock": 362.1,
-   "track_only": true,
-   "plan": "TSLA CALL level_reclaim TRACKED at prior-day high 352.95 zone 351.54-354.36; stk stop 350.49, target 362.1"
   },
   {
    "id": "20261214-scalp-BA-P:entry",
@@ -776,50 +688,6 @@
    "plan": "BA PUT pm_break TRACKED (< 152.94, PM low); likely 12/18 $152.5P"
   },
   {
-   "id": "20261214-scalp-BA-P-rc:entry",
-   "play_id": "20261214-scalp-BA-P-rc",
-   "symbol": "BA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     158.17,
-     159.45
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 159.93,
-   "target_stock": 152.95,
-   "track_only": true,
-   "plan": "BA PUT level_reclaim TRACKED at prior-day low 158.81 zone 158.17-159.45; stk stop 159.93, target 152.95"
-  },
-  {
    "id": "20261214-scalp-CRWD-P:entry",
    "play_id": "20261214-scalp-CRWD-P",
    "symbol": "CRWD",
@@ -893,50 +761,6 @@
    "plan": "CRWD PUT pm_break TRACKED (< 225.28, PM low); likely 12/18 $225P"
   },
   {
-   "id": "20261214-scalp-CRWD-P-rc:entry",
-   "play_id": "20261214-scalp-CRWD-P-rc",
-   "symbol": "CRWD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     226.75,
-     228.57
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 229.26,
-   "target_stock": 221.73,
-   "track_only": true,
-   "plan": "CRWD PUT level_reclaim TRACKED at shelf 227.66 (daily highs/lows/opens within 0.5%, last 20 sessions) zone 226.75-228.57; stk stop 229.26, target 221.73"
-  },
-  {
    "id": "20261214-scalp-PANW-P:entry",
    "play_id": "20261214-scalp-PANW-P",
    "symbol": "PANW",
@@ -1008,50 +832,6 @@
    "pair": "PANW-20261214",
    "track_only": true,
    "plan": "PANW PUT pm_break TRACKED (< 431.89, PM low); likely 12/18 $430P"
-  },
-  {
-   "id": "20261214-scalp-PANW-P-rc:entry",
-   "play_id": "20261214-scalp-PANW-P-rc",
-   "symbol": "PANW",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     438.06,
-     441.58
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 442.9,
-   "target_stock": 428.38,
-   "track_only": true,
-   "plan": "PANW PUT level_reclaim TRACKED at prior close / gap fill zone 438.06-441.58; stk stop 442.9, target 428.38"
   }
  ],
  "scan": {
