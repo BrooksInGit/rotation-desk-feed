@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T20:08:00Z",
- "source": "hourly check 2026-12-14 15:05",
+ "updated_at": "2026-12-14T21:50:00Z",
+ "source": "evening scan 2026-12-14",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -21,42 +21,6 @@
   "instrument": "options"
  },
  "watch": [
-  {
-   "id": "20261207-swing-EXEL-C:entry",
-   "play_id": "20261207-swing-EXEL-C",
-   "symbol": "EXEL",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 70.59
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5
-   },
-   "plan": "EXEL call (breakout, XBI; off the 12/09 leaders list so no rs_exempt), trigger > 70.59 (base pivot), stk stop 66.40, target 78.97; option stop -45% / x1.8 (01/15 chain thin; share fallback likely)",
-   "stock_stop": 66.4,
-   "target_stock": 78.97,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
   {
    "id": "20261208-swing-KR-C:entry",
    "play_id": "20261208-swing-KR-C",
@@ -184,11 +148,7 @@
     "vwap": "above",
     "max_extension_pct": 0.025,
     "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
+    "skip_first_minutes": 5
    },
    "plan": "LOW call (pullback, XHB; off the 12/10 leaders list, no rs_exempt), trigger > 235.48 (prior-day high), stk stop 228.17, target 250.1; option stop -45% / x1.8; 01/15 chain wide at close, share fallback likely",
    "stock_stop": 228.17,
@@ -224,11 +184,7 @@
     "vwap": "above",
     "max_extension_pct": 0.025,
     "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
+    "skip_first_minutes": 5
    },
    "plan": "MAS call (pullback, XHB; off the 12/10 leaders list, no rs_exempt), trigger > 86.15 (prior-day high), stk stop 82.79, target 92.87; option stop -45% / x1.8; 01/15 chain wide at close, share fallback likely",
    "stock_stop": 82.79,
@@ -438,221 +394,124 @@
    }
   },
   {
-   "id": "20261214-scalp-IWM-C:entry",
-   "play_id": "20261214-scalp-IWM-C",
-   "symbol": "IWM",
+   "id": "20261214-swing-NOC-C:entry",
+   "play_id": "20261214-swing-NOC-C",
+   "symbol": "NOC",
    "kind": "entry",
    "status": "active",
-   "expires": "2026-12-14",
-   "module": "scalp",
-   "setup": "orb",
+   "expires": "2026-12-21",
+   "module": "swing",
+   "setup": "pullback",
    "direction": "call",
    "trigger": {
-    "type": "orb_high",
-    "minutes": 30
+    "type": "above",
+    "price": 577.91
+   },
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "NOC call (pullback, ITA leader), trigger > 577.91, stk stop 562.5, target 608.73; option stop -45% / x1.8; expiry must be before 01/26 earnings",
+   "stock_stop": 562.5,
+   "target_stock": 608.73,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "id": "20261214-swing-VZ-C:entry",
+   "play_id": "20261214-swing-VZ-C",
+   "symbol": "VZ",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-21",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 49.56
    },
    "confirmation": {
     "rvol_min": 0.8,
     "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
     "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
    },
+   "plan": "VZ call (breakout, XLC leader), trigger > 49.56, stk stop 47.15, target 54.38; option stop -45% / x1.8; expiry must be before 01/29 earnings",
+   "stock_stop": 47.15,
+   "target_stock": 54.38,
    "contract_rule": {
     "dte": [
-     0,
-     7
+     30,
+     60
     ],
     "delta": [
      0.4,
-     0.6
+     0.7
     ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "IWM-20261214",
-   "plan": "IWM CALL orb (desk trade; +0.58% pre-mkt, IWM, radar neutral); likely 12/18 $265C; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+    "max_spread_pct": 0.08
+   }
   },
   {
-   "id": "20261214-scalp-TSLA-C:entry",
-   "play_id": "20261214-scalp-TSLA-C",
-   "symbol": "TSLA",
+   "id": "20261214-swing-AMT-C:entry",
+   "play_id": "20261214-swing-AMT-C",
+   "symbol": "AMT",
    "kind": "entry",
    "status": "active",
-   "expires": "2026-12-14",
-   "module": "scalp",
-   "setup": "orb",
+   "expires": "2026-12-21",
+   "module": "swing",
+   "setup": "breakout",
    "direction": "call",
    "trigger": {
-    "type": "orb_high",
-    "minutes": 30
+    "type": "above",
+    "price": 192.33
    },
    "confirmation": {
     "rvol_min": 0.8,
     "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
     "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
    },
+   "plan": "AMT call (breakout, XLRE leader), trigger > 192.33, stk stop 180.9, target 215.19; option stop -45% / x1.8",
+   "stock_stop": 180.9,
+   "target_stock": 215.19,
    "contract_rule": {
     "dte": [
-     0,
-     7
+     30,
+     60
     ],
     "delta": [
      0.4,
-     0.6
+     0.7
     ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "TSLA-20261214",
-   "plan": "TSLA CALL orb (desk trade; +1.78% pre-mkt, XLY, radar neutral); likely 12/18 $355C; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261214-scalp-BA-P:entry",
-   "play_id": "20261214-scalp-BA-P",
-   "symbol": "BA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "BA-20261214",
-   "plan": "BA PUT orb (desk trade; -4.17% pre-mkt, ITA, radar against); likely 12/18 $152.5P; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261214-scalp-CRWD-P:entry",
-   "play_id": "20261214-scalp-CRWD-P",
-   "symbol": "CRWD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "CRWD-20261214",
-   "plan": "CRWD PUT orb (desk trade; -2.64% pre-mkt, CIBR, radar neutral); likely 12/18 $225P; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261214-scalp-CRWD-P-pm:entry",
-   "play_id": "20261214-scalp-CRWD-P-pm",
-   "symbol": "CRWD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "put",
-   "trigger": {
-    "type": "below",
-    "price": 225.28
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "CRWD-20261214",
-   "track_only": true,
-   "plan": "CRWD PUT pm_break TRACKED (< 225.28, PM low); likely 12/18 $225P"
-  },
-  {
-   "id": "20261214-scalp-PANW-P:entry",
-   "play_id": "20261214-scalp-PANW-P",
-   "symbol": "PANW",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "PANW-20261214",
-   "plan": "PANW PUT orb (desk trade; -1.80% pre-mkt, CIBR, radar neutral); likely 12/18 $430P; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+    "max_spread_pct": 0.08
+   }
   }
  ],
  "scan": {
