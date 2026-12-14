@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T13:48:49Z",
- "source": "pre-market brief 2026-12-14",
+ "updated_at": "2026-12-14T15:08:30Z",
+ "source": "hourly check 2026-12-14 10:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -540,43 +540,6 @@
    },
    "pair": "IWM-20261214",
    "plan": "IWM CALL orb (desk trade; +0.58% pre-mkt, IWM, radar neutral); likely 12/18 $265C; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261214-scalp-IWM-C-pm:entry",
-   "play_id": "20261214-scalp-IWM-C-pm",
-   "symbol": "IWM",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-14",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 265.13
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "IWM-20261214",
-   "track_only": true,
-   "plan": "IWM CALL pm_break TRACKED (> 265.13, PM high); likely 12/18 $265C"
   },
   {
    "id": "20261214-scalp-IWM-C-rc:entry",
