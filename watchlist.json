@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T16:10:00Z",
- "source": "hourly check 2026-12-15 11:05 ET",
+ "updated_at": "2026-12-15T17:10:00Z",
+ "source": "hourly check 2026-12-15 12:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -500,42 +500,6 @@
    "plan": "QQQ CALL pm_break (tracked) above 640.04, QQQ 12/18 $637C likely"
   },
   {
-   "id": "20261215-scalp-ORCL-C:entry",
-   "play_id": "20261215-scalp-ORCL-C",
-   "symbol": "ORCL",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "ORCL-20261215",
-   "plan": "ORCL CALL orb (desk), ORCL 12/18 $104C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
    "id": "20261215-scalp-RDDT-P:entry",
    "play_id": "20261215-scalp-RDDT-P",
    "symbol": "RDDT",
@@ -698,42 +662,6 @@
    "plan": "TSLA CALL level_reclaim (tracked) zone 361.12-364.02 (gap fill / prior close 362.57 (12/10 high 362.45)), stk stop 360.04, target 373.2765"
   },
   {
-   "id": "20261215-scalp-MU-C:entry",
-   "play_id": "20261215-scalp-MU-C",
-   "symbol": "MU",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "MU-20261215",
-   "plan": "MU CALL orb (desk), MU 12/18 $755C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
    "id": "20261215-scalp-MU-C-rc:entry",
    "play_id": "20261215-scalp-MU-C-rc",
    "symbol": "MU",
@@ -858,42 +786,6 @@
    },
    "track_only": true,
    "plan": "META CALL level_reclaim (tracked) zone 656.5-661.78 (gap fill / prior close 659.14 (shelf 656.61-659.14)), stk stop 654.53, target 675.5"
-  },
-  {
-   "id": "20261215-scalp-PLTR-C:entry",
-   "play_id": "20261215-scalp-PLTR-C",
-   "symbol": "PLTR",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "PLTR-20261215",
-   "plan": "PLTR CALL orb (desk), PLTR 12/18 $180C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
   },
   {
    "id": "20261215-scalp-AVGO-C:entry",
