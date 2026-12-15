@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-15T08:51:16.793050-05:00",
+ "as_of": "2026-12-15T09:31:19.527906-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 23281.37,
+ "equity": 23215.12,
  "last_equity": 23270.66,
  "cash": 17419.17,
- "buying_power": 31744.18,
- "long_market_value": 10340.38,
- "short_market_value": -4478.18,
+ "buying_power": 31650.09,
+ "long_market_value": 10288.05,
+ "short_market_value": -4492.1,
  "halted": false,
  "instrument": "options",
  "options_trading_level": 3,
@@ -30,52 +30,52 @@
    "qty": "17",
    "side": "long",
    "avg_entry_price": "169.702353",
-   "current_price": "170.02",
-   "market_value": "2890.34",
+   "current_price": "168.27",
+   "market_value": "2860.59",
    "cost_basis": "2884.940001",
-   "unrealized_pl": "5.399999",
-   "unrealized_plpc": "0.00187",
-   "unrealized_intraday_pl": "15.98",
-   "change_today": "0.00556"
+   "unrealized_pl": "-24.350001",
+   "unrealized_plpc": "-0.00844",
+   "unrealized_intraday_pl": "-13.77",
+   "change_today": "-0.00479"
   },
   {
    "symbol": "LYV",
    "qty": "22",
    "side": "long",
    "avg_entry_price": "186.81",
-   "current_price": "193.62",
-   "market_value": "4259.64",
+   "current_price": "194.13",
+   "market_value": "4270.86",
    "cost_basis": "4109.82",
-   "unrealized_pl": "149.82",
-   "unrealized_plpc": "0.03645",
-   "unrealized_intraday_pl": "0",
-   "change_today": "0"
+   "unrealized_pl": "161.04",
+   "unrealized_plpc": "0.03918",
+   "unrealized_intraday_pl": "11.22",
+   "change_today": "0.00263"
   },
   {
    "symbol": "RCL",
    "qty": "10",
    "side": "long",
    "avg_entry_price": "327.06",
-   "current_price": "319.04",
-   "market_value": "3190.4",
+   "current_price": "315.66",
+   "market_value": "3156.6",
    "cost_basis": "3270.6",
-   "unrealized_pl": "-80.2",
-   "unrealized_plpc": "-0.02452",
-   "unrealized_intraday_pl": "30.4",
-   "change_today": "0.00962"
+   "unrealized_pl": "-114",
+   "unrealized_plpc": "-0.03486",
+   "unrealized_intraday_pl": "-3.4",
+   "change_today": "-0.00108"
   },
   {
    "symbol": "XLK",
    "qty": "-29",
    "side": "short",
    "avg_entry_price": "153.99",
-   "current_price": "154.42",
-   "market_value": "-4478.18",
+   "current_price": "154.9",
+   "market_value": "-4492.1",
    "cost_basis": "-4465.71",
-   "unrealized_pl": "-12.47",
-   "unrealized_plpc": "-0.00279",
-   "unrealized_intraday_pl": "-35.67",
-   "change_today": "0.00803"
+   "unrealized_pl": "-26.39",
+   "unrealized_plpc": "-0.00591",
+   "unrealized_intraday_pl": "-49.59",
+   "change_today": "0.01116"
   }
  ],
  "orders": [
@@ -1129,10 +1129,6 @@
   }
  ],
  "equity_curve": [
-  {
-   "t": "2026-09-14",
-   "equity": 0.0
-  },
   {
    "t": "2026-09-15",
    "equity": 0.0
