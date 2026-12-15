@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T21:50:00Z",
- "source": "evening scan 2026-12-14",
+ "updated_at": "2026-12-15T13:58:00Z",
+ "source": "pre-market brief 2026-12-15",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -512,6 +512,1141 @@
     ],
     "max_spread_pct": 0.08
    }
+  },
+  {
+   "id": "20261215-scalp-SPY-C:entry",
+   "play_id": "20261215-scalp-SPY-C",
+   "symbol": "SPY",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "call",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "SPY-20261215",
+   "plan": "SPY CALL orb (desk), SPY 12/18 $702C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261215-scalp-SPY-C-pm:entry",
+   "play_id": "20261215-scalp-SPY-C-pm",
+   "symbol": "SPY",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 704.37
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "SPY-20261215",
+   "track_only": true,
+   "plan": "SPY CALL pm_break (tracked) above 704.37, SPY 12/18 $702C likely"
+  },
+  {
+   "id": "20261215-scalp-SPY-C-rc:entry",
+   "play_id": "20261215-scalp-SPY-C-rc",
+   "symbol": "SPY",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     694.64,
+     700.22
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "stock_stop": 692.56,
+   "target_stock": 715.54,
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "track_only": true,
+   "plan": "SPY CALL level_reclaim (tracked) zone 694.64-700.22 (gap fill / prior close 697.43 (pdL 697.33)), stk stop 692.56, target 715.54"
+  },
+  {
+   "id": "20261215-scalp-QQQ-C:entry",
+   "play_id": "20261215-scalp-QQQ-C",
+   "symbol": "QQQ",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "call",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "QQQ-20261215",
+   "plan": "QQQ CALL orb (desk), QQQ 12/18 $637C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261215-scalp-QQQ-C-pm:entry",
+   "play_id": "20261215-scalp-QQQ-C-pm",
+   "symbol": "QQQ",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 640.04
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "QQQ-20261215",
+   "track_only": true,
+   "plan": "QQQ CALL pm_break (tracked) above 640.04, QQQ 12/18 $637C likely"
+  },
+  {
+   "id": "20261215-scalp-QQQ-C-rc:entry",
+   "play_id": "20261215-scalp-QQQ-C-rc",
+   "symbol": "QQQ",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     629.27,
+     634.33
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "stock_stop": 627.38,
+   "target_stock": 648.23,
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "track_only": true,
+   "plan": "QQQ CALL level_reclaim (tracked) zone 629.27-634.33 (gap fill / prior close 631.80 (pdL 631.74)), stk stop 627.38, target 648.23"
+  },
+  {
+   "id": "20261215-scalp-ORCL-C:entry",
+   "play_id": "20261215-scalp-ORCL-C",
+   "symbol": "ORCL",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "call",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "ORCL-20261215",
+   "plan": "ORCL CALL orb (desk), ORCL 12/18 $104C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261215-scalp-ORCL-C-pm:entry",
+   "play_id": "20261215-scalp-ORCL-C-pm",
+   "symbol": "ORCL",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 105.22
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "ORCL-20261215",
+   "track_only": true,
+   "plan": "ORCL CALL pm_break (tracked) above 105.22, ORCL 12/18 $104C likely"
+  },
+  {
+   "id": "20261215-scalp-RDDT-P:entry",
+   "play_id": "20261215-scalp-RDDT-P",
+   "symbol": "RDDT",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "put",
+   "trigger": {
+    "type": "orb_low",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "below",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "RDDT-20261215",
+   "plan": "RDDT PUT orb (desk), RDDT 12/18 $91P likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261215-scalp-RDDT-P-pm:entry",
+   "play_id": "20261215-scalp-RDDT-P-pm",
+   "symbol": "RDDT",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 91.0
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "below",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "RDDT-20261215",
+   "track_only": true,
+   "plan": "RDDT PUT pm_break (tracked) below 91.0, RDDT 12/18 $91P likely"
+  },
+  {
+   "id": "20261215-scalp-RDDT-P-rc:entry",
+   "play_id": "20261215-scalp-RDDT-P-rc",
+   "symbol": "RDDT",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     92.52,
+     93.26
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "stock_stop": 93.54,
+   "target_stock": 90.48,
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "below",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "track_only": true,
+   "plan": "RDDT PUT level_reclaim (tracked) zone 92.52-93.26 (20-day shelf 92.71-93.19 (12/08, 12/10, 12/14 lows)), stk stop 93.54, target 90.48"
+  },
+  {
+   "id": "20261215-scalp-TSLA-C:entry",
+   "play_id": "20261215-scalp-TSLA-C",
+   "symbol": "TSLA",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "call",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "TSLA-20261215",
+   "plan": "TSLA CALL orb (desk), TSLA 12/18 $372.5C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261215-scalp-TSLA-C-pm:entry",
+   "play_id": "20261215-scalp-TSLA-C-pm",
+   "symbol": "TSLA",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 373.29
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "TSLA-20261215",
+   "track_only": true,
+   "plan": "TSLA CALL pm_break (tracked) above 373.29, TSLA 12/18 $372.5C likely"
+  },
+  {
+   "id": "20261215-scalp-TSLA-C-rc:entry",
+   "play_id": "20261215-scalp-TSLA-C-rc",
+   "symbol": "TSLA",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     361.12,
+     364.02
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "stock_stop": 360.04,
+   "target_stock": 373.2765,
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "track_only": true,
+   "plan": "TSLA CALL level_reclaim (tracked) zone 361.12-364.02 (gap fill / prior close 362.57 (12/10 high 362.45)), stk stop 360.04, target 373.2765"
+  },
+  {
+   "id": "20261215-scalp-MU-C:entry",
+   "play_id": "20261215-scalp-MU-C",
+   "symbol": "MU",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "call",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "MU-20261215",
+   "plan": "MU CALL orb (desk), MU 12/18 $755C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261215-scalp-MU-C-pm:entry",
+   "play_id": "20261215-scalp-MU-C-pm",
+   "symbol": "MU",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 764.91
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "MU-20261215",
+   "track_only": true,
+   "plan": "MU CALL pm_break (tracked) above 764.91, MU 12/18 $755C likely"
+  },
+  {
+   "id": "20261215-scalp-MU-C-rc:entry",
+   "play_id": "20261215-scalp-MU-C-rc",
+   "symbol": "MU",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     736.69,
+     742.61
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "stock_stop": 734.48,
+   "target_stock": 764.9,
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "track_only": true,
+   "plan": "MU CALL level_reclaim (tracked) zone 736.69-742.61 (gap fill / prior close 739.65 (shelf 738.27-739.76)), stk stop 734.48, target 764.9"
+  },
+  {
+   "id": "20261215-scalp-META-C:entry",
+   "play_id": "20261215-scalp-META-C",
+   "symbol": "META",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "call",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "META-20261215",
+   "plan": "META CALL orb (desk), META 12/18 $672.5C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261215-scalp-META-C-pm:entry",
+   "play_id": "20261215-scalp-META-C-pm",
+   "symbol": "META",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 675.51
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "META-20261215",
+   "track_only": true,
+   "plan": "META CALL pm_break (tracked) above 675.51, META 12/18 $672.5C likely"
+  },
+  {
+   "id": "20261215-scalp-META-C-rc:entry",
+   "play_id": "20261215-scalp-META-C-rc",
+   "symbol": "META",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     656.5,
+     661.78
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "stock_stop": 654.53,
+   "target_stock": 675.5,
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "track_only": true,
+   "plan": "META CALL level_reclaim (tracked) zone 656.5-661.78 (gap fill / prior close 659.14 (shelf 656.61-659.14)), stk stop 654.53, target 675.5"
+  },
+  {
+   "id": "20261215-scalp-PLTR-C:entry",
+   "play_id": "20261215-scalp-PLTR-C",
+   "symbol": "PLTR",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "call",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "PLTR-20261215",
+   "plan": "PLTR CALL orb (desk), PLTR 12/18 $180C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261215-scalp-PLTR-C-pm:entry",
+   "play_id": "20261215-scalp-PLTR-C-pm",
+   "symbol": "PLTR",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 179.21
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "PLTR-20261215",
+   "track_only": true,
+   "plan": "PLTR CALL pm_break (tracked) above 179.21, PLTR 12/18 $180C likely"
+  },
+  {
+   "id": "20261215-scalp-PLTR-C-rc:entry",
+   "play_id": "20261215-scalp-PLTR-C-rc",
+   "symbol": "PLTR",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     175.81,
+     177.23
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "stock_stop": 175.28,
+   "target_stock": 181.13,
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "track_only": true,
+   "plan": "PLTR CALL level_reclaim (tracked) zone 175.81-177.23 (shelf 176.21-176.82 (12/07 open, 12/04 low)), stk stop 175.28, target 181.13"
+  },
+  {
+   "id": "20261215-scalp-AVGO-C:entry",
+   "play_id": "20261215-scalp-AVGO-C",
+   "symbol": "AVGO",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "call",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "AVGO-20261215",
+   "plan": "AVGO CALL orb (desk), AVGO 12/18 $355C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261215-scalp-AVGO-C-pm:entry",
+   "play_id": "20261215-scalp-AVGO-C-pm",
+   "symbol": "AVGO",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 357.0
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "AVGO-20261215",
+   "track_only": true,
+   "plan": "AVGO CALL pm_break (tracked) above 357.0, AVGO 12/18 $355C likely"
+  },
+  {
+   "id": "20261215-scalp-AVGO-C-rc:entry",
+   "play_id": "20261215-scalp-AVGO-C-rc",
+   "symbol": "AVGO",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     346.73,
+     349.51
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "stock_stop": 345.69,
+   "target_stock": 356.99,
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "track_only": true,
+   "plan": "AVGO CALL level_reclaim (tracked) zone 346.73-349.51 (gap fill / prior close 348.12 (pdL 348.07)), stk stop 345.69, target 356.99"
+  },
+  {
+   "id": "20261215-scalp-AMZN-C:entry",
+   "play_id": "20261215-scalp-AMZN-C",
+   "symbol": "AMZN",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "call",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "AMZN-20261215",
+   "plan": "AMZN CALL orb (desk), AMZN 12/18 $257.5C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261215-scalp-AMZN-C-pm:entry",
+   "play_id": "20261215-scalp-AMZN-C-pm",
+   "symbol": "AMZN",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 258.16
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "AMZN-20261215",
+   "track_only": true,
+   "plan": "AMZN CALL pm_break (tracked) above 258.16, AMZN 12/18 $257.5C likely"
+  },
+  {
+   "id": "20261215-scalp-AMZN-C-rc:entry",
+   "play_id": "20261215-scalp-AMZN-C-rc",
+   "symbol": "AMZN",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-15",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     254.85,
+     256.89
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "stock_stop": 254.09,
+   "target_stock": 262.49,
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "track_only": true,
+   "plan": "AMZN CALL level_reclaim (tracked) zone 254.85-256.89 (shelf 255.83-255.90 (12/07 open, 12/11 high)), stk stop 254.09, target 262.49"
   }
  ],
  "scan": {
@@ -1792,7 +2927,9 @@
    }
   ],
   "exclude": [
-   "ORCL"
+   "HEI",
+   "NDSN",
+   "WOR"
   ],
   "params": {
    "rvol_min": 0.8,
