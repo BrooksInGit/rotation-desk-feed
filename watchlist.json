@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T17:10:00Z",
- "source": "hourly check 2026-12-15 12:05 ET",
+ "updated_at": "2026-12-15T20:10:00Z",
+ "source": "hourly check 2026-12-15 15:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
