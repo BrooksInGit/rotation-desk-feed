@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T13:58:00Z",
- "source": "pre-market brief 2026-12-15",
+ "updated_at": "2026-12-15T15:11:00Z",
+ "source": "hourly check 2026-12-15 10:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -314,126 +314,6 @@
    }
   },
   {
-   "id": "20261211-swing-DIS-C:entry",
-   "play_id": "20261211-swing-DIS-C",
-   "symbol": "DIS",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-18",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 133.89
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "DIS call (breakout over 5-session base high, XLC leader), trigger > 133.89, stk stop 130.7, target 140.27; option stop -45% / x1.8; expiry must be before 02/01 earnings",
-   "stock_stop": 130.7,
-   "target_stock": 140.27,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
-  {
-   "id": "20261211-swing-WELL-C:entry",
-   "play_id": "20261211-swing-WELL-C",
-   "symbol": "WELL",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-18",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 258.23
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "WELL call (breakout over 5-session base high, XLRE leader), trigger > 258.23, stk stop 249.7, target 275.29; option stop -45% / x1.8; expiry must be before 02/09 earnings",
-   "stock_stop": 249.7,
-   "target_stock": 275.29,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
-  {
-   "id": "20261214-swing-NOC-C:entry",
-   "play_id": "20261214-swing-NOC-C",
-   "symbol": "NOC",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-21",
-   "module": "swing",
-   "setup": "pullback",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 577.91
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "NOC call (pullback, ITA leader), trigger > 577.91, stk stop 562.5, target 608.73; option stop -45% / x1.8; expiry must be before 01/26 earnings",
-   "stock_stop": 562.5,
-   "target_stock": 608.73,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
-  {
    "id": "20261214-swing-VZ-C:entry",
    "play_id": "20261214-swing-VZ-C",
    "symbol": "VZ",
@@ -461,46 +341,6 @@
    "plan": "VZ call (breakout, XLC leader), trigger > 49.56, stk stop 47.15, target 54.38; option stop -45% / x1.8; expiry must be before 01/29 earnings",
    "stock_stop": 47.15,
    "target_stock": 54.38,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
-  {
-   "id": "20261214-swing-AMT-C:entry",
-   "play_id": "20261214-swing-AMT-C",
-   "symbol": "AMT",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-21",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 192.33
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "AMT call (breakout, XLRE leader), trigger > 192.33, stk stop 180.9, target 215.19; option stop -45% / x1.8",
-   "stock_stop": 180.9,
-   "target_stock": 215.19,
    "contract_rule": {
     "dte": [
      30,
@@ -585,51 +425,6 @@
    "pair": "SPY-20261215",
    "track_only": true,
    "plan": "SPY CALL pm_break (tracked) above 704.37, SPY 12/18 $702C likely"
-  },
-  {
-   "id": "20261215-scalp-SPY-C-rc:entry",
-   "play_id": "20261215-scalp-SPY-C-rc",
-   "symbol": "SPY",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     694.64,
-     700.22
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 692.56,
-   "target_stock": 715.54,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "SPY CALL level_reclaim (tracked) zone 694.64-700.22 (gap fill / prior close 697.43 (pdL 697.33)), stk stop 692.56, target 715.54"
   },
   {
    "id": "20261215-scalp-QQQ-C:entry",
@@ -786,43 +581,6 @@
    "plan": "ORCL CALL orb (desk), ORCL 12/18 $104C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
   },
   {
-   "id": "20261215-scalp-ORCL-C-pm:entry",
-   "play_id": "20261215-scalp-ORCL-C-pm",
-   "symbol": "ORCL",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 105.22
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "ORCL-20261215",
-   "track_only": true,
-   "plan": "ORCL CALL pm_break (tracked) above 105.22, ORCL 12/18 $104C likely"
-  },
-  {
    "id": "20261215-scalp-RDDT-P:entry",
    "play_id": "20261215-scalp-RDDT-P",
    "symbol": "RDDT",
@@ -857,43 +615,6 @@
    },
    "pair": "RDDT-20261215",
    "plan": "RDDT PUT orb (desk), RDDT 12/18 $91P likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261215-scalp-RDDT-P-pm:entry",
-   "play_id": "20261215-scalp-RDDT-P-pm",
-   "symbol": "RDDT",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "put",
-   "trigger": {
-    "type": "below",
-    "price": 91.0
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "RDDT-20261215",
-   "track_only": true,
-   "plan": "RDDT PUT pm_break (tracked) below 91.0, RDDT 12/18 $91P likely"
   },
   {
    "id": "20261215-scalp-RDDT-P-rc:entry",
@@ -977,43 +698,6 @@
    "plan": "TSLA CALL orb (desk), TSLA 12/18 $372.5C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
   },
   {
-   "id": "20261215-scalp-TSLA-C-pm:entry",
-   "play_id": "20261215-scalp-TSLA-C-pm",
-   "symbol": "TSLA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 373.29
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "TSLA-20261215",
-   "track_only": true,
-   "plan": "TSLA CALL pm_break (tracked) above 373.29, TSLA 12/18 $372.5C likely"
-  },
-  {
    "id": "20261215-scalp-TSLA-C-rc:entry",
    "play_id": "20261215-scalp-TSLA-C-rc",
    "symbol": "TSLA",
@@ -1093,43 +777,6 @@
    },
    "pair": "MU-20261215",
    "plan": "MU CALL orb (desk), MU 12/18 $755C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261215-scalp-MU-C-pm:entry",
-   "play_id": "20261215-scalp-MU-C-pm",
-   "symbol": "MU",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 764.91
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "MU-20261215",
-   "track_only": true,
-   "plan": "MU CALL pm_break (tracked) above 764.91, MU 12/18 $755C likely"
   },
   {
    "id": "20261215-scalp-MU-C-rc:entry",
@@ -1213,43 +860,6 @@
    "plan": "META CALL orb (desk), META 12/18 $672.5C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
   },
   {
-   "id": "20261215-scalp-META-C-pm:entry",
-   "play_id": "20261215-scalp-META-C-pm",
-   "symbol": "META",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 675.51
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "META-20261215",
-   "track_only": true,
-   "plan": "META CALL pm_break (tracked) above 675.51, META 12/18 $672.5C likely"
-  },
-  {
    "id": "20261215-scalp-META-C-rc:entry",
    "play_id": "20261215-scalp-META-C-rc",
    "symbol": "META",
@@ -1331,88 +941,6 @@
    "plan": "PLTR CALL orb (desk), PLTR 12/18 $180C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
   },
   {
-   "id": "20261215-scalp-PLTR-C-pm:entry",
-   "play_id": "20261215-scalp-PLTR-C-pm",
-   "symbol": "PLTR",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 179.21
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "PLTR-20261215",
-   "track_only": true,
-   "plan": "PLTR CALL pm_break (tracked) above 179.21, PLTR 12/18 $180C likely"
-  },
-  {
-   "id": "20261215-scalp-PLTR-C-rc:entry",
-   "play_id": "20261215-scalp-PLTR-C-rc",
-   "symbol": "PLTR",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     175.81,
-     177.23
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 175.28,
-   "target_stock": 181.13,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "PLTR CALL level_reclaim (tracked) zone 175.81-177.23 (shelf 176.21-176.82 (12/07 open, 12/04 low)), stk stop 175.28, target 181.13"
-  },
-  {
    "id": "20261215-scalp-AVGO-C:entry",
    "play_id": "20261215-scalp-AVGO-C",
    "symbol": "AVGO",
@@ -1447,43 +975,6 @@
    },
    "pair": "AVGO-20261215",
    "plan": "AVGO CALL orb (desk), AVGO 12/18 $355C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261215-scalp-AVGO-C-pm:entry",
-   "play_id": "20261215-scalp-AVGO-C-pm",
-   "symbol": "AVGO",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 357.0
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "AVGO-20261215",
-   "track_only": true,
-   "plan": "AVGO CALL pm_break (tracked) above 357.0, AVGO 12/18 $355C likely"
   },
   {
    "id": "20261215-scalp-AVGO-C-rc:entry",
@@ -1565,43 +1056,6 @@
    },
    "pair": "AMZN-20261215",
    "plan": "AMZN CALL orb (desk), AMZN 12/18 $257.5C likely, opt stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261215-scalp-AMZN-C-pm:entry",
-   "play_id": "20261215-scalp-AMZN-C-pm",
-   "symbol": "AMZN",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 258.16
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "AMZN-20261215",
-   "track_only": true,
-   "plan": "AMZN CALL pm_break (tracked) above 258.16, AMZN 12/18 $257.5C likely"
   },
   {
    "id": "20261215-scalp-AMZN-C-rc:entry",
