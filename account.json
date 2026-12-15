@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-14T21:50:51.855460-05:00",
+ "as_of": "2026-12-14T22:50:54.192876-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 23254.15,
+ "equity": 23246.61,
  "last_equity": 23568.06,
  "cash": 17419.32,
- "buying_power": 31747.85,
+ "buying_power": 31725.23,
  "long_market_value": 10297.64,
- "short_market_value": -4462.81,
+ "short_market_value": -4470.35,
  "halted": false,
  "instrument": "options",
  "options_trading_level": 3,
@@ -35,8 +35,8 @@
    "cost_basis": "2884.940001",
    "unrealized_pl": "-11.940001",
    "unrealized_plpc": "-0.00414",
-   "unrealized_intraday_pl": "-22.27",
-   "change_today": "-0.00769"
+   "unrealized_intraday_pl": "-1.36",
+   "change_today": "-0.00047"
   },
   {
    "symbol": "LYV",
@@ -48,8 +48,8 @@
    "cost_basis": "4109.82",
    "unrealized_pl": "149.82",
    "unrealized_plpc": "0.03645",
-   "unrealized_intraday_pl": "-50.82",
-   "change_today": "-0.01179"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "RCL",
@@ -61,21 +61,21 @@
    "cost_basis": "3270.6",
    "unrealized_pl": "-105.6",
    "unrealized_plpc": "-0.03229",
-   "unrealized_intraday_pl": "-144.4",
-   "change_today": "-0.04363"
+   "unrealized_intraday_pl": "5",
+   "change_today": "0.00158"
   },
   {
    "symbol": "XLK",
    "qty": "-29",
    "side": "short",
    "avg_entry_price": "153.99",
-   "current_price": "153.89",
-   "market_value": "-4462.81",
+   "current_price": "154.15",
+   "market_value": "-4470.35",
    "cost_basis": "-4465.71",
-   "unrealized_pl": "2.9",
-   "unrealized_plpc": "0.00065",
-   "unrealized_intraday_pl": "63.22",
-   "change_today": "-0.01397"
+   "unrealized_pl": "-4.64",
+   "unrealized_plpc": "-0.00104",
+   "unrealized_intraday_pl": "-27.84",
+   "change_today": "0.00627"
   }
  ],
  "orders": [
