@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T15:11:00Z",
- "source": "hourly check 2026-12-15 10:05 ET",
+ "updated_at": "2026-12-15T16:10:00Z",
+ "source": "hourly check 2026-12-15 11:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -498,51 +498,6 @@
    "pair": "QQQ-20261215",
    "track_only": true,
    "plan": "QQQ CALL pm_break (tracked) above 640.04, QQQ 12/18 $637C likely"
-  },
-  {
-   "id": "20261215-scalp-QQQ-C-rc:entry",
-   "play_id": "20261215-scalp-QQQ-C-rc",
-   "symbol": "QQQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-15",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     629.27,
-     634.33
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 627.38,
-   "target_stock": 648.23,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "QQQ CALL level_reclaim (tracked) zone 629.27-634.33 (gap fill / prior close 631.80 (pdL 631.74)), stk stop 627.38, target 648.23"
   },
   {
    "id": "20261215-scalp-ORCL-C:entry",
