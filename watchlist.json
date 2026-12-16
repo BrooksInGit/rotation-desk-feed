@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T13:47:51Z",
- "source": "pre-market brief 2026-12-16",
+ "updated_at": "2026-12-16T15:13:00Z",
+ "source": "hourly check 2026-12-16 10:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -137,43 +137,6 @@
    },
    "track_only": true,
    "plan": "SPY CALL level_reclaim (tracked), zone 685.7-691.2 (prior-day low 688.45), stk stop 683.64, target 706.32"
-  },
-  {
-   "id": "20261216-scalp-QQQ-C:entry",
-   "play_id": "20261216-scalp-QQQ-C",
-   "symbol": "QQQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 635.97
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "QQQ-20261216",
-   "track_only": true,
-   "plan": "QQQ CALL pm_break (tracked only, 22C), > 635.97 pre-mkt high; PM +1.35% vs 626.53; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
   },
   {
    "id": "20261216-scalp-QQQ-C-orb:entry",
@@ -373,43 +336,6 @@
    "plan": "AMD CALL level_reclaim (tracked), zone 424.55-427.95 (prior-day high 426.25), stk stop 423.28, target 448.87"
   },
   {
-   "id": "20261216-scalp-ARM-C:entry",
-   "play_id": "20261216-scalp-ARM-C",
-   "symbol": "ARM",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 166.16
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "ARM-20261216",
-   "track_only": true,
-   "plan": "ARM CALL pm_break (tracked only, 22C), > 166.16 pre-mkt high; PM +6.11% vs 156.44; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
-  },
-  {
    "id": "20261216-scalp-ARM-C-orb:entry",
    "play_id": "20261216-scalp-ARM-C-orb",
    "symbol": "ARM",
@@ -490,43 +416,6 @@
    "plan": "ARM CALL level_reclaim (tracked), zone 162.18-163.48 (prior-day high 162.83), stk stop 161.69, target 167.06"
   },
   {
-   "id": "20261216-scalp-MU-C:entry",
-   "play_id": "20261216-scalp-MU-C",
-   "symbol": "MU",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 780.41
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "MU-20261216",
-   "track_only": true,
-   "plan": "MU CALL pm_break (tracked only, 22C), > 780.41 pre-mkt high; PM +4.59% vs 743.26; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
-  },
-  {
    "id": "20261216-scalp-MU-C-orb:entry",
    "play_id": "20261216-scalp-MU-C-orb",
    "symbol": "MU",
@@ -563,43 +452,6 @@
    "plan": "MU CALL orb (desk trade), > 30-min opening-range high; PM +4.59%, PM high 780.4, PD high 776.59; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
   },
   {
-   "id": "20261216-scalp-INTC-C:entry",
-   "play_id": "20261216-scalp-INTC-C",
-   "symbol": "INTC",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 53.75
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "INTC-20261216",
-   "track_only": true,
-   "plan": "INTC CALL pm_break (tracked only, 22C), > 53.75 pre-mkt high; PM +4.41% vs 51.32; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
-  },
-  {
    "id": "20261216-scalp-INTC-C-orb:entry",
    "play_id": "20261216-scalp-INTC-C-orb",
    "symbol": "INTC",
@@ -634,43 +486,6 @@
    },
    "pair": "INTC-20261216",
    "plan": "INTC CALL orb (desk trade), > 30-min opening-range high; PM +4.41%, PM high 53.7409, PD high 53.5; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
-  },
-  {
-   "id": "20261216-scalp-AVGO-C:entry",
-   "play_id": "20261216-scalp-AVGO-C",
-   "symbol": "AVGO",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 364.01
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "AVGO-20261216",
-   "track_only": true,
-   "plan": "AVGO CALL pm_break (tracked only, 22C), > 364.01 pre-mkt high; PM +3.30% vs 349.95; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
   },
   {
    "id": "20261216-scalp-AVGO-C-orb:entry",
@@ -753,43 +568,6 @@
    "plan": "AVGO CALL level_reclaim (tracked), zone 348.55-351.35 (prior-day close / gap fill 349.95), stk stop 347.5, target 364.0"
   },
   {
-   "id": "20261216-scalp-SMCI-C:entry",
-   "play_id": "20261216-scalp-SMCI-C",
-   "symbol": "SMCI",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 21.8
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "SMCI-20261216",
-   "track_only": true,
-   "plan": "SMCI CALL pm_break (tracked only, 22C), > 21.8 pre-mkt high; PM +2.74% vs 21.09; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
-  },
-  {
    "id": "20261216-scalp-SMCI-C-orb:entry",
    "play_id": "20261216-scalp-SMCI-C-orb",
    "symbol": "SMCI",
@@ -870,43 +648,6 @@
    "plan": "SMCI CALL level_reclaim (tracked), zone 21.01-21.17 (prior-day close / gap fill 21.09), stk stop 20.95, target 21.79"
   },
   {
-   "id": "20261216-scalp-APP-C:entry",
-   "play_id": "20261216-scalp-APP-C",
-   "symbol": "APP",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 444.56
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "APP-20261216",
-   "track_only": true,
-   "plan": "APP CALL pm_break (tracked only, 22C), > 444.56 pre-mkt high; PM +2.65% vs 432.54; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
-  },
-  {
    "id": "20261216-scalp-APP-C-orb:entry",
    "play_id": "20261216-scalp-APP-C-orb",
    "symbol": "APP",
@@ -985,43 +726,6 @@
    },
    "track_only": true,
    "plan": "APP CALL level_reclaim (tracked), zone 430.81-434.27 (prior-day close / gap fill 432.54), stk stop 429.52, target 444.55"
-  },
-  {
-   "id": "20261216-scalp-ORCL-C:entry",
-   "play_id": "20261216-scalp-ORCL-C",
-   "symbol": "ORCL",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 111.69
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "ORCL-20261216",
-   "track_only": true,
-   "plan": "ORCL CALL pm_break (tracked only, 22C), > 111.69 pre-mkt high; PM +2.63% vs 108.32; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
   },
   {
    "id": "20261216-scalp-ORCL-C-orb:entry",
