@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T15:20:00Z",
- "source": "hourly check 2026-12-16 10:05 ET",
+ "updated_at": "2026-12-16T16:09:00Z",
+ "source": "hourly check 2026-12-16 11:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -57,78 +57,6 @@
    "pair": "SPY-20261216",
    "track_only": true,
    "plan": "SPY CALL pm_break (tracked only, 22C), > 694.47 pre-mkt high; PM +0.56% vs 688.57; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
-  },
-  {
-   "id": "20261216-scalp-SPY-C-orb:entry",
-   "play_id": "20261216-scalp-SPY-C-orb",
-   "symbol": "SPY",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "SPY-20261216",
-   "plan": "SPY CALL orb (desk trade), > 30-min opening-range high; PM +0.56%, PM high 694.46, PD high 701.89; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
-  },
-  {
-   "id": "20261216-scalp-QQQ-C-orb:entry",
-   "play_id": "20261216-scalp-QQQ-C-orb",
-   "symbol": "QQQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "QQQ-20261216",
-   "plan": "QQQ CALL orb (desk trade), > 30-min opening-range high; PM +1.35%, PM high 635.96, PD high 639.23; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
   },
   {
    "id": "20261216-scalp-QQQ-C-reclaim:entry",
@@ -290,42 +218,6 @@
    },
    "track_only": true,
    "plan": "AMD CALL level_reclaim (tracked), zone 424.55-427.95 (prior-day high 426.25), stk stop 423.28, target 448.87"
-  },
-  {
-   "id": "20261216-scalp-ARM-C-orb:entry",
-   "play_id": "20261216-scalp-ARM-C-orb",
-   "symbol": "ARM",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "ARM-20261216",
-   "plan": "ARM CALL orb (desk trade), > 30-min opening-range high; PM +6.11%, PM high 166.15, PD high 162.83; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
   },
   {
    "id": "20261216-scalp-ARM-C-reclaim:entry",
