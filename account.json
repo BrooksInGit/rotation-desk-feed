@@ -1,11 +1,11 @@
 {
- "as_of": "2026-12-16T02:53:16.268595-05:00",
+ "as_of": "2026-12-16T03:53:18.614706-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 22766.85,
- "last_equity": 23270.66,
- "cash": 10203.76,
- "buying_power": 24038.61,
+ "equity": 22766.67,
+ "last_equity": 22798.01,
+ "cash": 10203.58,
+ "buying_power": 24038.25,
  "long_market_value": 17029.09,
  "short_market_value": -4466.0,
  "halted": false,
@@ -1497,6 +1497,10 @@
   {
    "t": "2026-12-14",
    "equity": 23270.66
+  },
+  {
+   "t": "2026-12-15",
+   "equity": 22798.01
   }
  ]
 }
