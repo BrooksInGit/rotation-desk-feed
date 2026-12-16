@@ -95,50 +95,6 @@
    "plan": "SPY CALL orb (desk trade), > 30-min opening-range high; PM +0.56%, PM high 694.46, PD high 701.89; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
   },
   {
-   "id": "20261216-scalp-SPY-C-reclaim:entry",
-   "play_id": "20261216-scalp-SPY-C-reclaim",
-   "symbol": "SPY",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     685.7,
-     691.2
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 683.64,
-   "target_stock": 706.32,
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "SPY CALL level_reclaim (tracked), zone 685.7-691.2 (prior-day low 688.45), stk stop 683.64, target 706.32"
-  },
-  {
    "id": "20261216-scalp-QQQ-C-orb:entry",
    "play_id": "20261216-scalp-QQQ-C-orb",
    "symbol": "QQQ",
