@@ -1,13 +1,13 @@
 {
  "feed": "sip",
- "market_open": false,
+ "market_open": true,
  "options_feed": "opra",
  "scan": {
   "found_today": 0,
   "on": true
  },
  "stream_connected": true,
- "updated_at": "2026-12-16T14:30:23.547583+00:00",
+ "updated_at": "2026-12-16T14:30:56.464293+00:00",
  "watching": 36,
  "watchlist_updated_at": "2026-12-16T13:47:51Z"
 }
