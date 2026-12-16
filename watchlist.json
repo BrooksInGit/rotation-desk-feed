@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T15:13:00Z",
+ "updated_at": "2026-12-16T15:17:00Z",
  "source": "hourly check 2026-12-16 10:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
@@ -1055,46 +1055,6 @@
    "plan": "VZ call (breakout, XLC leader), trigger > 49.56, stk stop 47.15, target 54.38; option stop -45% / x1.8; expiry must be before 01/29 earnings",
    "stock_stop": 47.15,
    "target_stock": 54.38,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
-  {
-   "id": "20261215-swing-AMT-C:entry",
-   "play_id": "20261215-swing-AMT-C",
-   "symbol": "AMT",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-22",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 192.58
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "AMT call (breakout re-arm, XLRE leader), trigger > 192.58 (12/15 high; 7-session base 181.00-192.58), stk stop 180.90, target 215.94; option stop -45% / x1.8; no earnings before 02/14",
-   "stock_stop": 180.9,
-   "target_stock": 215.94,
    "contract_rule": {
     "dte": [
      30,
