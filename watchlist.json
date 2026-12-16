@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T15:17:00Z",
+ "updated_at": "2026-12-16T15:20:00Z",
  "source": "hourly check 2026-12-16 10:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
@@ -522,42 +522,6 @@
    },
    "track_only": true,
    "plan": "AVGO CALL level_reclaim (tracked), zone 348.55-351.35 (prior-day close / gap fill 349.95), stk stop 347.5, target 364.0"
-  },
-  {
-   "id": "20261216-scalp-SMCI-C-orb:entry",
-   "play_id": "20261216-scalp-SMCI-C-orb",
-   "symbol": "SMCI",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "SMCI-20261216",
-   "plan": "SMCI CALL orb (desk trade), > 30-min opening-range high; PM +2.74%, PM high 21.79, PD high 21.82; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
   },
   {
    "id": "20261216-scalp-SMCI-C-reclaim:entry",
