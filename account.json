@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-15T22:53:07.300892-05:00",
+ "as_of": "2026-12-15T23:53:09.471118-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 22744.25,
+ "equity": 22752.95,
  "last_equity": 23270.66,
  "cash": 10203.76,
- "buying_power": 24016.01,
+ "buying_power": 24042.11,
  "long_market_value": 17006.49,
- "short_market_value": -4466.0,
+ "short_market_value": -4457.3,
  "halted": false,
  "instrument": "options",
  "options_trading_level": 3,
@@ -82,13 +82,13 @@
    "qty": "-29",
    "side": "short",
    "avg_entry_price": "153.99",
-   "current_price": "154",
-   "market_value": "-4466",
+   "current_price": "153.7",
+   "market_value": "-4457.3",
    "cost_basis": "-4465.71",
-   "unrealized_pl": "-0.29",
-   "unrealized_plpc": "-0.00006",
-   "unrealized_intraday_pl": "-58",
-   "change_today": "0.01316"
+   "unrealized_pl": "8.41",
+   "unrealized_plpc": "0.00188",
+   "unrealized_intraday_pl": "-49.3",
+   "change_today": "0.01118"
   }
  ],
  "orders": [
