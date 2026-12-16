@@ -1,13 +1,13 @@
 {
- "as_of": "2026-12-15T21:53:05.091582-05:00",
+ "as_of": "2026-12-15T22:53:07.300892-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 22783.69,
+ "equity": 22744.25,
  "last_equity": 23270.66,
  "cash": 10203.76,
- "buying_power": 24134.33,
+ "buying_power": 24016.01,
  "long_market_value": 17006.49,
- "short_market_value": -4426.56,
+ "short_market_value": -4466.0,
  "halted": false,
  "instrument": "options",
  "options_trading_level": 3,
@@ -35,8 +35,8 @@
    "cost_basis": "2884.940001",
    "unrealized_pl": "-11.770001",
    "unrealized_plpc": "-0.00408",
-   "unrealized_intraday_pl": "-1.19",
-   "change_today": "-0.00041"
+   "unrealized_intraday_pl": "4.42",
+   "change_today": "0.00154"
   },
   {
    "symbol": "LYV",
@@ -48,8 +48,8 @@
    "cost_basis": "4109.82",
    "unrealized_pl": "141.9",
    "unrealized_plpc": "0.03453",
-   "unrealized_intraday_pl": "-7.92",
-   "change_today": "-0.00186"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "RCL",
@@ -61,8 +61,8 @@
    "cost_basis": "3270.6",
    "unrealized_pl": "-179.5",
    "unrealized_plpc": "-0.05488",
-   "unrealized_intraday_pl": "-68.9",
-   "change_today": "-0.0218"
+   "unrealized_intraday_pl": "-3.6",
+   "change_today": "-0.00116"
   },
   {
    "symbol": "WELL",
@@ -74,21 +74,21 @@
    "cost_basis": "6979.23",
    "unrealized_pl": "-188.73",
    "unrealized_plpc": "-0.02704",
-   "unrealized_intraday_pl": "-62.91",
-   "change_today": "-0.00918"
+   "unrealized_intraday_pl": "3.24",
+   "change_today": "0.00048"
   },
   {
    "symbol": "XLK",
    "qty": "-29",
    "side": "short",
    "avg_entry_price": "153.99",
-   "current_price": "152.64",
-   "market_value": "-4426.56",
+   "current_price": "154",
+   "market_value": "-4466",
    "cost_basis": "-4465.71",
-   "unrealized_pl": "39.15",
-   "unrealized_plpc": "0.00877",
-   "unrealized_intraday_pl": "15.95",
-   "change_today": "-0.00359"
+   "unrealized_pl": "-0.29",
+   "unrealized_plpc": "-0.00006",
+   "unrealized_intraday_pl": "-58",
+   "change_today": "0.01316"
   }
  ],
  "orders": [
