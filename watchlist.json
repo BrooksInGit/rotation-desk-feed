@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T18:09:00Z",
- "source": "hourly check 2026-12-16 13:05 ET",
+ "updated_at": "2026-12-16T19:09:00Z",
+ "source": "hourly check 2026-12-16 14:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -64,79 +64,6 @@
    },
    "track_only": true,
    "plan": "QQQ CALL level_reclaim (tracked), zone 624.02-629.04 (prior-day close / gap fill 626.53), stk stop 622.15, target 642.82"
-  },
-  {
-   "id": "20261216-scalp-AMD-C:entry",
-   "play_id": "20261216-scalp-AMD-C",
-   "symbol": "AMD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 448.88
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "AMD-20261216",
-   "track_only": true,
-   "plan": "AMD CALL pm_break (tracked only, 22C), > 448.88 pre-mkt high; PM +6.54% vs 415.79; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
-  },
-  {
-   "id": "20261216-scalp-AMD-C-orb:entry",
-   "play_id": "20261216-scalp-AMD-C-orb",
-   "symbol": "AMD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "AMD-20261216",
-   "plan": "AMD CALL orb (desk trade), > 30-min opening-range high; PM +6.54%, PM high 448.8699, PD high 426.25; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
   },
   {
    "id": "20261216-scalp-AMD-C-reclaim:entry",
@@ -225,42 +152,6 @@
    },
    "track_only": true,
    "plan": "ARM CALL level_reclaim (tracked), zone 162.18-163.48 (prior-day high 162.83), stk stop 161.69, target 167.06"
-  },
-  {
-   "id": "20261216-scalp-MU-C-orb:entry",
-   "play_id": "20261216-scalp-MU-C-orb",
-   "symbol": "MU",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-16",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "MU-20261216",
-   "plan": "MU CALL orb (desk trade), > 30-min opening-range high; PM +4.59%, PM high 780.4, PD high 776.59; contract at trigger (0-7 DTE, d 0.4-0.6, ~ATM); stk stop 1% / 2R; opt -28% / x1.8"
   },
   {
    "id": "20261216-scalp-INTC-C-orb:entry",
