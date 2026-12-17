@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T20:14:00Z",
- "source": "hourly check 2026-12-17 15:05 ET",
+ "updated_at": "2026-12-17T21:50:00Z",
+ "source": "evening run 2026-12-17",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -21,78 +21,6 @@
   "instrument": "options"
  },
  "watch": [
-  {
-   "id": "20261210-swing-DUK-C:entry",
-   "play_id": "20261210-swing-DUK-C",
-   "symbol": "DUK",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-17",
-   "module": "swing",
-   "setup": "pullback",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 129.78
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5
-   },
-   "plan": "DUK call (pullback to rising 21-EMA, XLU leader), trigger > 129.78 (prior-day high), stk stop 128.45, target 132.44; option stop -45% / x1.8; expiry must be before 02/09 earnings",
-   "stock_stop": 128.45,
-   "target_stock": 132.44,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
-  {
-   "id": "20261210-swing-KO-C:entry",
-   "play_id": "20261210-swing-KO-C",
-   "symbol": "KO",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-17",
-   "module": "swing",
-   "setup": "pullback",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 95.89
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5
-   },
-   "plan": "KO call (pullback to rising 21-EMA, XLP leader), trigger > 95.89 (prior-day high), stk stop 93.85, target 99.97; option stop -45% / x1.8; expiry must be before 02/09 earnings",
-   "stock_stop": 93.85,
-   "target_stock": 99.97,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
   {
    "id": "20261211-swing-RTX-C:entry",
    "play_id": "20261211-swing-RTX-C",
@@ -148,13 +76,9 @@
     "vwap": "above",
     "max_extension_pct": 0.025,
     "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
+    "skip_first_minutes": 5
    },
-   "plan": "VZ call (breakout, XLC leader), trigger > 49.56, stk stop 47.15, target 54.38; option stop -45% / x1.8; expiry must be before 01/29 earnings",
+   "plan": "VZ call (breakout over 7-session base, XLC; off the 12/17 leaders list, no rs_exempt), trigger > 49.56, stk stop 47.15, target 54.38; option stop -45% / x1.8; expiry must be before 01/29 earnings",
    "stock_stop": 47.15,
    "target_stock": 54.38,
    "contract_rule": {
