@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-17T15:02:12.823465-05:00",
+ "as_of": "2026-12-17T15:12:15.155353-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 22609.18,
+ "equity": 22599.54,
  "last_equity": 22515.93,
- "cash": -14495.49,
- "buying_power": 7756.69,
- "long_market_value": 37104.67,
+ "cash": 7290.27,
+ "buying_power": 29889.81,
+ "long_market_value": 15309.27,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -30,91 +30,52 @@
    "qty": "19",
    "side": "long",
    "avg_entry_price": "192.84",
-   "current_price": "195.63",
-   "market_value": "3716.97",
+   "current_price": "195.42",
+   "market_value": "3712.98",
    "cost_basis": "3663.96",
-   "unrealized_pl": "53.01",
-   "unrealized_plpc": "0.01447",
-   "unrealized_intraday_pl": "0.38",
-   "change_today": "0.0001"
+   "unrealized_pl": "49.02",
+   "unrealized_plpc": "0.01338",
+   "unrealized_intraday_pl": "-3.61",
+   "change_today": "-0.00097"
   },
   {
    "symbol": "CCI",
    "qty": "52",
    "side": "long",
    "avg_entry_price": "88.468269",
-   "current_price": "88.17",
-   "market_value": "4584.84",
+   "current_price": "88.055",
+   "market_value": "4578.86",
    "cost_basis": "4600.349988",
-   "unrealized_pl": "-15.509988",
-   "unrealized_plpc": "-0.00337",
-   "unrealized_intraday_pl": "-15.509988",
-   "change_today": "0.00444"
+   "unrealized_pl": "-21.489988",
+   "unrealized_plpc": "-0.00467",
+   "unrealized_intraday_pl": "-21.489988",
+   "change_today": "0.00313"
   },
   {
    "symbol": "CHKP",
    "qty": "17",
    "side": "long",
    "avg_entry_price": "169.702353",
-   "current_price": "167.465",
-   "market_value": "2846.905",
+   "current_price": "168.26",
+   "market_value": "2860.42",
    "cost_basis": "2884.940001",
-   "unrealized_pl": "-38.035001",
-   "unrealized_plpc": "-0.01318",
-   "unrealized_intraday_pl": "38.505",
-   "change_today": "0.01371"
-  },
-  {
-   "symbol": "IWM261223C00263000",
-   "qty": "1",
-   "side": "long",
-   "avg_entry_price": "2.63",
-   "current_price": "3.57",
-   "market_value": "357",
-   "cost_basis": "263",
-   "unrealized_pl": "94",
-   "unrealized_plpc": "0.35741",
-   "unrealized_intraday_pl": "94",
-   "change_today": "1.60584"
+   "unrealized_pl": "-24.520001",
+   "unrealized_plpc": "-0.0085",
+   "unrealized_intraday_pl": "52.02",
+   "change_today": "0.01852"
   },
   {
    "symbol": "LYV",
    "qty": "22",
    "side": "long",
    "avg_entry_price": "186.81",
-   "current_price": "189.3",
-   "market_value": "4164.6",
+   "current_price": "188.955",
+   "market_value": "4157.01",
    "cost_basis": "4109.82",
-   "unrealized_pl": "54.78",
-   "unrealized_plpc": "0.01333",
-   "unrealized_intraday_pl": "-70.62",
-   "change_today": "-0.01667"
-  },
-  {
-   "symbol": "QQQ",
-   "qty": "16",
-   "side": "long",
-   "avg_entry_price": "658.015625",
-   "current_price": "666.1",
-   "market_value": "10657.6",
-   "cost_basis": "10528.25",
-   "unrealized_pl": "129.35",
-   "unrealized_plpc": "0.01229",
-   "unrealized_intraday_pl": "129.35",
-   "change_today": "0.04251"
-  },
-  {
-   "symbol": "SPY",
-   "qty": "15",
-   "side": "long",
-   "avg_entry_price": "711.1",
-   "current_price": "718.45",
-   "market_value": "10776.75",
-   "cost_basis": "10666.5",
-   "unrealized_pl": "110.25",
-   "unrealized_plpc": "0.01034",
-   "unrealized_intraday_pl": "110.25",
-   "change_today": "0.03203"
+   "unrealized_pl": "47.19",
+   "unrealized_plpc": "0.01148",
+   "unrealized_intraday_pl": "-78.21",
+   "change_today": "-0.01847"
   }
  ],
  "orders": [
@@ -209,12 +170,12 @@
      "limit_price": "671.13",
      "stop_price": null,
      "type": "limit",
-     "status": "new",
+     "status": "canceled",
      "order_class": "bracket",
      "client_order_id": "d3eb77d6-d435-427c-9854-aebe268e1817",
      "submitted_at": "2026-12-17T15:02:26.146316Z",
      "filled_at": null,
-     "canceled_at": null
+     "canceled_at": "2026-12-17T20:05:30.333821Z"
     },
     {
      "symbol": "QQQ",
@@ -225,12 +186,12 @@
      "limit_price": null,
      "stop_price": "651.39",
      "type": "stop",
-     "status": "held",
+     "status": "canceled",
      "order_class": "bracket",
      "client_order_id": "24226bc6-b787-415b-a371-2c897284a960",
      "submitted_at": "2026-12-17T15:02:24.463287Z",
      "filled_at": null,
-     "canceled_at": null
+     "canceled_at": "2026-12-17T20:05:30.327396Z"
     }
    ]
   },
@@ -259,12 +220,12 @@
      "limit_price": "725.25",
      "stop_price": null,
      "type": "limit",
-     "status": "new",
+     "status": "canceled",
      "order_class": "bracket",
      "client_order_id": "88bcc493-2bc6-4e67-933f-73f154012d75",
      "submitted_at": "2026-12-17T15:01:52.596863Z",
      "filled_at": null,
-     "canceled_at": null
+     "canceled_at": "2026-12-17T20:05:30.428966Z"
     },
     {
      "symbol": "SPY",
@@ -275,12 +236,12 @@
      "limit_price": null,
      "stop_price": "703.92",
      "type": "stop",
-     "status": "held",
+     "status": "canceled",
      "order_class": "bracket",
      "client_order_id": "c41d09c9-e545-4226-9a3c-7cc5c0494099",
      "submitted_at": "2026-12-17T15:01:52.24456Z",
      "filled_at": null,
-     "canceled_at": null
+     "canceled_at": "2026-12-17T20:05:30.420625Z"
     }
    ]
   },
