@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-17T21:52:38.955657-05:00",
+ "as_of": "2026-12-17T22:52:41.263797-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
  "equity": 22574.91,
@@ -35,8 +35,8 @@
    "cost_basis": "3663.96",
    "unrealized_pl": "62.51",
    "unrealized_plpc": "0.01706",
-   "unrealized_intraday_pl": "9.88",
-   "change_today": "0.00266"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "CCI",
@@ -48,8 +48,8 @@
    "cost_basis": "4600.349988",
    "unrealized_pl": "-18.629988",
    "unrealized_plpc": "-0.00405",
-   "unrealized_intraday_pl": "17.16",
-   "change_today": "0.00376"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "CHKP",
@@ -61,8 +61,8 @@
    "cost_basis": "2884.940001",
    "unrealized_pl": "-47.130001",
    "unrealized_plpc": "-0.01634",
-   "unrealized_intraday_pl": "29.41",
-   "change_today": "0.01047"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "LYV",
@@ -74,8 +74,8 @@
    "cost_basis": "4109.82",
    "unrealized_pl": "28.82",
    "unrealized_plpc": "0.00701",
-   "unrealized_intraday_pl": "-96.58",
-   "change_today": "-0.0228"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   }
  ],
  "orders": [
