@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-18T09:00:38.260531-05:00",
+ "as_of": "2026-12-18T09:31:40.570273-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 22650.77,
+ "equity": 22728.34,
  "last_equity": 22574.33,
  "cash": 7289.69,
- "buying_power": 29940.46,
- "long_market_value": 15361.08,
+ "buying_power": 30018.03,
+ "long_market_value": 15438.65,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -30,52 +30,52 @@
    "qty": "19",
    "side": "long",
    "avg_entry_price": "192.84",
-   "current_price": "196.13",
-   "market_value": "3726.47",
+   "current_price": "197.46",
+   "market_value": "3751.74",
    "cost_basis": "3663.96",
-   "unrealized_pl": "62.51",
-   "unrealized_plpc": "0.01706",
-   "unrealized_intraday_pl": "0",
-   "change_today": "0"
+   "unrealized_pl": "87.78",
+   "unrealized_plpc": "0.02396",
+   "unrealized_intraday_pl": "25.27",
+   "change_today": "0.00678"
   },
   {
    "symbol": "CCI",
    "qty": "52",
    "side": "long",
    "avg_entry_price": "88.468269",
-   "current_price": "88.11",
-   "market_value": "4581.72",
+   "current_price": "88.58",
+   "market_value": "4606.16",
    "cost_basis": "4600.349988",
-   "unrealized_pl": "-18.629988",
-   "unrealized_plpc": "-0.00405",
-   "unrealized_intraday_pl": "0",
-   "change_today": "0"
+   "unrealized_pl": "5.810012",
+   "unrealized_plpc": "0.00126",
+   "unrealized_intraday_pl": "24.44",
+   "change_today": "0.00533"
   },
   {
    "symbol": "CHKP",
    "qty": "17",
    "side": "long",
    "avg_entry_price": "169.702353",
-   "current_price": "169.55",
-   "market_value": "2882.35",
+   "current_price": "171.745",
+   "market_value": "2919.665",
    "cost_basis": "2884.940001",
-   "unrealized_pl": "-2.590001",
-   "unrealized_plpc": "-0.0009",
-   "unrealized_intraday_pl": "44.54",
-   "change_today": "0.0157"
+   "unrealized_pl": "34.724999",
+   "unrealized_plpc": "0.01204",
+   "unrealized_intraday_pl": "81.855",
+   "change_today": "0.02884"
   },
   {
    "symbol": "LYV",
    "qty": "22",
    "side": "long",
    "avg_entry_price": "186.81",
-   "current_price": "189.57",
-   "market_value": "4170.54",
+   "current_price": "189.14",
+   "market_value": "4161.08",
    "cost_basis": "4109.82",
-   "unrealized_pl": "60.72",
-   "unrealized_plpc": "0.01477",
-   "unrealized_intraday_pl": "31.9",
-   "change_today": "0.00771"
+   "unrealized_pl": "51.26",
+   "unrealized_plpc": "0.01247",
+   "unrealized_intraday_pl": "22.44",
+   "change_today": "0.00542"
   }
  ],
  "orders": [
@@ -1545,10 +1545,6 @@
   }
  ],
  "equity_curve": [
-  {
-   "t": "2026-09-17",
-   "equity": 0.0
-  },
   {
    "t": "2026-09-18",
    "equity": 0.0
