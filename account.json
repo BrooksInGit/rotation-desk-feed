@@ -1,11 +1,11 @@
 {
- "as_of": "2026-12-19T02:53:37.902529-05:00",
+ "as_of": "2026-12-19T03:53:40.464134-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 22864.93,
- "last_equity": 22574.33,
- "cash": 6937.64,
- "buying_power": 29512.57,
+ "equity": 22864.89,
+ "last_equity": 22902.89,
+ "cash": 6937.6,
+ "buying_power": 29512.49,
  "long_market_value": 15927.29,
  "short_market_value": 0.0,
  "halted": false,
@@ -105,7 +105,7 @@
    "order_class": "simple",
    "client_order_id": "rd-20261214-swing-VZ-C",
    "submitted_at": "2026-12-18T16:17:44.30932Z",
-   "filled_at": "2026-12-18T16:17:44.337833969Z",
+   "filled_at": "2026-12-18T16:17:44.337834Z",
    "canceled_at": null
   },
   {
@@ -1829,6 +1829,10 @@
   {
    "t": "2026-12-17",
    "equity": 22574.33
+  },
+  {
+   "t": "2026-12-18",
+   "equity": 22902.89
   }
  ]
 }
