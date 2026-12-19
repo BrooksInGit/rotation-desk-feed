@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-18T19:53:22.103309-05:00",
+ "as_of": "2026-12-18T20:53:24.313688-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 22882.63,
+ "equity": 22817.22,
  "last_equity": 22574.33,
  "cash": 6937.64,
- "buying_power": 29530.27,
- "long_market_value": 15944.99,
+ "buying_power": 29464.86,
+ "long_market_value": 15879.58,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -43,13 +43,13 @@
    "qty": "52",
    "side": "long",
    "avg_entry_price": "88.468269",
-   "current_price": "90.03",
-   "market_value": "4681.56",
+   "current_price": "88.7722",
+   "market_value": "4616.1544",
    "cost_basis": "4600.349988",
-   "unrealized_pl": "81.210012",
-   "unrealized_plpc": "0.01765",
-   "unrealized_intraday_pl": "99.84",
-   "change_today": "0.02179"
+   "unrealized_pl": "15.804412",
+   "unrealized_plpc": "0.00344",
+   "unrealized_intraday_pl": "34.4344",
+   "change_today": "0.00752"
   },
   {
    "symbol": "CHKP",
@@ -87,7 +87,7 @@
    "cost_basis": "352",
    "unrealized_pl": "-62",
    "unrealized_plpc": "-0.17614",
-   "unrealized_intraday_pl": "-62",
+   "unrealized_intraday_pl": "78",
    "change_today": "0.36792"
   }
  ],
