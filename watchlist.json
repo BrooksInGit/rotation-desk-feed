@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T13:50:00Z",
- "source": "pre-market brief 2026-12-21",
+ "updated_at": "2026-12-21T15:12:00Z",
+ "source": "hourly check 2026-12-21 10:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -21,42 +21,6 @@
   "instrument": "options"
  },
  "watch": [
-  {
-   "id": "20261218-swing-AMZN-C:entry",
-   "play_id": "20261218-swing-AMZN-C",
-   "symbol": "AMZN",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 267.01
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5
-   },
-   "plan": "AMZN call (individual leader; breakout over 12-session base high 267.00), trigger > 267.01, stk stop 245.40, target 310.23; option stop -45% / x1.8; expiry by 01/29 (earnings 02/04)",
-   "stock_stop": 245.4,
-   "target_stock": 310.23,
-   "contract_rule": {
-    "dte": [
-     30,
-     37
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
   {
    "id": "20261218-swing-GEN-C:entry",
    "play_id": "20261218-swing-GEN-C",
@@ -162,43 +126,6 @@
    "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 0.95 / tgt 3.11, stk stop 47.15 / tgt 54.38"
   },
   {
-   "id": "20261221-scalp-SPY-C:entry",
-   "play_id": "20261221-scalp-SPY-C",
-   "symbol": "SPY",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-21",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 731.76
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "SPY-20261221",
-   "track_only": true,
-   "plan": "SPY CALL pm_break > 731.76 (tracked only), weekly/0DTE delta 0.4-0.6 picked at trigger; opt stop -28% / x1.8; stk stop 1%, 2R; 15:05 close"
-  },
-  {
    "id": "20261221-scalp-SPY-C-orb:entry",
    "play_id": "20261221-scalp-SPY-C-orb",
    "symbol": "SPY",
@@ -277,43 +204,6 @@
    },
    "track_only": true,
    "plan": "SPY CALL reclaim of prior-day close / gap fill 727.39 zone 724.48-730.3 (tracked only), stk stop 722.31, target 746.28"
-  },
-  {
-   "id": "20261221-scalp-GOOGL-C:entry",
-   "play_id": "20261221-scalp-GOOGL-C",
-   "symbol": "GOOGL",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-21",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 294.16
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "GOOGL-20261221",
-   "track_only": true,
-   "plan": "GOOGL CALL pm_break > 294.16 (tracked only), weekly/0DTE delta 0.4-0.6 picked at trigger; opt stop -28% / x1.8; stk stop 1%, 2R; 15:05 close"
   },
   {
    "id": "20261221-scalp-GOOGL-C-orb:entry",
@@ -467,123 +357,6 @@
    },
    "pair": "ORCL-20261221",
    "plan": "ORCL CALL orb > 30-min OR high (desk trade), weekly/0DTE delta 0.4-0.6 picked at trigger; opt stop -28% / x1.8; stk stop 1%, 2R; 15:05 close"
-  },
-  {
-   "id": "20261221-scalp-ORCL-C-reclaim:entry",
-   "play_id": "20261221-scalp-ORCL-C-reclaim",
-   "symbol": "ORCL",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-21",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     120.98,
-     121.96
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 120.62,
-   "target_stock": 127.83,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "ORCL CALL reclaim of prior-day high 121.47 zone 120.98-121.96 (tracked only), stk stop 120.62, target 127.83"
-  },
-  {
-   "id": "20261221-scalp-META-C:entry",
-   "play_id": "20261221-scalp-META-C",
-   "symbol": "META",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-21",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 733.69
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "META-20261221",
-   "track_only": true,
-   "plan": "META CALL pm_break > 733.69 (tracked only), weekly/0DTE delta 0.4-0.6 picked at trigger; opt stop -28% / x1.8; stk stop 1%, 2R; 15:05 close"
-  },
-  {
-   "id": "20261221-scalp-META-C-orb:entry",
-   "play_id": "20261221-scalp-META-C-orb",
-   "symbol": "META",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-21",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "META-20261221",
-   "plan": "META CALL orb > 30-min OR high (desk trade), weekly/0DTE delta 0.4-0.6 picked at trigger; opt stop -28% / x1.8; stk stop 1%, 2R; 15:05 close"
   },
   {
    "id": "20261221-scalp-META-C-reclaim:entry",
@@ -981,43 +754,6 @@
    "plan": "PANW CALL reclaim of prior-day close / gap fill 487.45 zone 485.5-489.4 (tracked only), stk stop 484.04, target 503.0"
   },
   {
-   "id": "20261221-scalp-RDDT-C:entry",
-   "play_id": "20261221-scalp-RDDT-C",
-   "symbol": "RDDT",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-21",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 111.02
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "RDDT-20261221",
-   "track_only": true,
-   "plan": "RDDT CALL pm_break > 111.02 (tracked only), weekly/0DTE delta 0.4-0.6 picked at trigger; opt stop -28% / x1.8; stk stop 1%, 2R; 15:05 close"
-  },
-  {
    "id": "20261221-scalp-RDDT-C-orb:entry",
    "play_id": "20261221-scalp-RDDT-C-orb",
    "symbol": "RDDT",
@@ -1213,6 +949,126 @@
    },
    "track_only": true,
    "plan": "CRM CALL reclaim of prior-day close / gap fill 157.66 zone 157.03-158.29 (tracked only), stk stop 156.56, target 160.91"
+  },
+  {
+   "play_id": "20261218-swing-AMZN-C",
+   "symbol": "AMZN",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "plan": "AMZN 4 sh @269.32 (Alpaca partial fill; bracket legs canceled), stk stop 245.40 / tgt 310.23",
+   "id": "20261218-swing-AMZN-C:stop",
+   "kind": "stop",
+   "trigger": {
+    "type": "below",
+    "price": 245.4
+   }
+  },
+  {
+   "play_id": "20261218-swing-AMZN-C",
+   "symbol": "AMZN",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "plan": "AMZN 4 sh @269.32 (Alpaca partial fill; bracket legs canceled), stk stop 245.40 / tgt 310.23",
+   "id": "20261218-swing-AMZN-C:target",
+   "kind": "target",
+   "trigger": {
+    "type": "above",
+    "price": 310.23
+   }
+  },
+  {
+   "id": "20261221-scalp-NET-C-reclaim:entry",
+   "play_id": "20261221-scalp-NET-C-reclaim",
+   "symbol": "NET",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-21",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     373.33,
+     376.33
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "stock_stop": 372.21,
+   "target_stock": 387.45,
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0075,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "track_only": true,
+   "plan": "NET CALL level_reclaim zone [373.33, 376.33] (tracked only, intraday find); stk stop 372.21 / tgt 387.45; opt stop -28% / x1.8; 15:05 close",
+   "armed_after": "2026-12-21T15:12:00Z"
+  },
+  {
+   "id": "20261221-scalp-MSFT-C-reclaim:entry",
+   "play_id": "20261221-scalp-MSFT-C-reclaim",
+   "symbol": "MSFT",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-21",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     451.94,
+     455.58
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "stock_stop": 450.58,
+   "target_stock": 464.66,
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0075,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "track_only": true,
+   "plan": "MSFT CALL level_reclaim zone [451.94, 455.58] (tracked only, intraday find); stk stop 450.58 / tgt 464.66; opt stop -28% / x1.8; 15:05 close",
+   "armed_after": "2026-12-21T15:12:00Z"
   }
  ],
  "scan": {
