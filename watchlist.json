@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T15:12:00Z",
- "source": "hourly check 2026-12-21 10:05",
+ "updated_at": "2026-12-21T16:12:00Z",
+ "source": "hourly check 2026-12-21 11:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -160,50 +160,6 @@
    },
    "pair": "SPY-20261221",
    "plan": "SPY CALL orb > 30-min OR high (desk trade), weekly/0DTE delta 0.4-0.6 picked at trigger; opt stop -28% / x1.8; stk stop 1%, 2R; 15:05 close"
-  },
-  {
-   "id": "20261221-scalp-SPY-C-reclaim:entry",
-   "play_id": "20261221-scalp-SPY-C-reclaim",
-   "symbol": "SPY",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-21",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     724.48,
-     730.3
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 722.31,
-   "target_stock": 746.28,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "SPY CALL reclaim of prior-day close / gap fill 727.39 zone 724.48-730.3 (tracked only), stk stop 722.31, target 746.28"
   },
   {
    "id": "20261221-scalp-GOOGL-C-orb:entry",
@@ -752,42 +708,6 @@
    },
    "track_only": true,
    "plan": "PANW CALL reclaim of prior-day close / gap fill 487.45 zone 485.5-489.4 (tracked only), stk stop 484.04, target 503.0"
-  },
-  {
-   "id": "20261221-scalp-RDDT-C-orb:entry",
-   "play_id": "20261221-scalp-RDDT-C-orb",
-   "symbol": "RDDT",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-21",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "RDDT-20261221",
-   "plan": "RDDT CALL orb > 30-min OR high (desk trade), weekly/0DTE delta 0.4-0.6 picked at trigger; opt stop -28% / x1.8; stk stop 1%, 2R; 15:05 close"
   },
   {
    "id": "20261221-scalp-RDDT-C-reclaim:entry",
