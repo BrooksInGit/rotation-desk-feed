@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T15:16:00Z",
- "source": "hourly check 2026-12-22 10:05 ET",
+ "updated_at": "2026-12-22T16:15:00Z",
+ "source": "hourly check 2026-12-22 11:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -21,50 +21,6 @@
   "instrument": "options"
  },
  "watch": [
-  {
-   "id": "20261222-scalp-QQQ-P-reclaim:entry",
-   "play_id": "20261222-scalp-QQQ-P-reclaim",
-   "symbol": "QQQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-22",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     669.56,
-     674.94
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 676.96,
-   "target_stock": 654.76,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "QQQ PUT reject of 20-session shelf 672.25 zone 669.56-674.94 (tracked only), stk stop 676.96, target 654.76"
-  },
   {
    "id": "20261222-scalp-MU-P-orb:entry",
    "play_id": "20261222-scalp-MU-P-orb",
@@ -416,42 +372,6 @@
    "plan": "INTC PUT reject of 20-session shelf 57.16 zone 56.93-57.39 (tracked only), stk stop 57.56, target 55.67"
   },
   {
-   "id": "20261222-scalp-IONQ-P-orb:entry",
-   "play_id": "20261222-scalp-IONQ-P-orb",
-   "symbol": "IONQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-22",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "IONQ-20261222",
-   "plan": "IONQ PUT orb < 30-min OR low (desk trade), weekly/0DTE delta 0.4-0.6 picked at trigger; opt stop -28% / x1.8; stk stop 1%, 2R; 15:05 close"
-  },
-  {
    "id": "20261222-scalp-SMCI-P:entry",
    "play_id": "20261222-scalp-SMCI-P",
    "symbol": "SMCI",
@@ -791,6 +711,51 @@
    },
    "track_only": true,
    "plan": "ORCL PUT reject of prior-day low/close 120.58-120.98 zone 120.10-121.06 (tracked only, intraday find), stk stop 121.42, target 116.42"
+  },
+  {
+   "id": "20261222-scalp-NET-P-reclaim:entry",
+   "play_id": "20261222-scalp-NET-P-reclaim",
+   "symbol": "NET",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-22",
+   "armed_after": "2026-12-22T16:15:00Z",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     396.41,
+     399.59
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "stock_stop": 400.79,
+   "target_stock": 383.66,
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "below",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0075,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "track_only": true,
+   "plan": "NET PUT reject of prior-day close/high 398.00 zone 396.41-399.59 (tracked only, intraday find), stk stop 400.79, target 383.66"
   }
  ],
  "scan": {
