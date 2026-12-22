@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T16:15:00Z",
- "source": "hourly check 2026-12-22 11:05 ET",
+ "updated_at": "2026-12-22T17:12:00Z",
+ "source": "hourly check 2026-12-22 12:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -56,50 +56,6 @@
    },
    "pair": "MU-20261222",
    "plan": "MU PUT orb < 30-min OR low (desk trade), weekly/0DTE delta 0.4-0.6 picked at trigger; opt stop -28% / x1.8; stk stop 1%, 2R; 15:05 close"
-  },
-  {
-   "id": "20261222-scalp-MU-P-reclaim:entry",
-   "play_id": "20261222-scalp-MU-P-reclaim",
-   "symbol": "MU",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-22",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     755.53,
-     761.59
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 763.87,
-   "target_stock": 738.85,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "MU PUT reject of 20-session shelf 758.56 zone 755.53-761.59 (tracked only), stk stop 763.87, target 738.85"
   },
   {
    "id": "20261222-scalp-NVDA-P:entry",
@@ -211,50 +167,6 @@
    "plan": "ARM PUT orb < 30-min OR low (desk trade), weekly/0DTE delta 0.4-0.6 picked at trigger; opt stop -28% / x1.8; stk stop 1%, 2R; 15:05 close"
   },
   {
-   "id": "20261222-scalp-AMD-P-reclaim:entry",
-   "play_id": "20261222-scalp-AMD-P-reclaim",
-   "symbol": "AMD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-22",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     490.03,
-     493.97
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 495.45,
-   "target_stock": 473.41,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "AMD PUT reject of 20-session shelf 492.0 zone 490.03-493.97 (tracked only), stk stop 495.45, target 473.41"
-  },
-  {
    "id": "20261222-scalp-TSM-P:entry",
    "play_id": "20261222-scalp-TSM-P",
    "symbol": "TSM",
@@ -290,86 +202,6 @@
    "pair": "TSM-20261222",
    "track_only": true,
    "plan": "TSM PUT pm_break < 340.38 (tracked only), weekly/0DTE delta 0.4-0.6 picked at trigger; opt stop -28% / x1.8; stk stop 1%, 2R; 15:05 close"
-  },
-  {
-   "id": "20261222-scalp-TSM-P-orb:entry",
-   "play_id": "20261222-scalp-TSM-P-orb",
-   "symbol": "TSM",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-22",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "TSM-20261222",
-   "plan": "TSM PUT orb < 30-min OR low (desk trade), weekly/0DTE delta 0.4-0.6 picked at trigger; opt stop -28% / x1.8; stk stop 1%, 2R; 15:05 close"
-  },
-  {
-   "id": "20261222-scalp-INTC-P-reclaim:entry",
-   "play_id": "20261222-scalp-INTC-P-reclaim",
-   "symbol": "INTC",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-22",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     56.93,
-     57.39
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 57.56,
-   "target_stock": 55.67,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "INTC PUT reject of 20-session shelf 57.16 zone 56.93-57.39 (tracked only), stk stop 57.56, target 55.67"
   },
   {
    "id": "20261222-scalp-SMCI-P:entry",
@@ -443,50 +275,6 @@
    },
    "pair": "SMCI-20261222",
    "plan": "SMCI PUT orb < 30-min OR low (desk trade), weekly/0DTE delta 0.4-0.6 picked at trigger; opt stop -28% / x1.8; stk stop 1%, 2R; 15:05 close"
-  },
-  {
-   "id": "20261222-scalp-SMCI-P-reclaim:entry",
-   "play_id": "20261222-scalp-SMCI-P-reclaim",
-   "symbol": "SMCI",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-22",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     25.33,
-     25.53
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 25.61,
-   "target_stock": 24.77,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "SMCI PUT reject of 20-session shelf 25.43 zone 25.33-25.53 (tracked only), stk stop 25.61, target 24.77"
   },
   {
    "id": "20261218-swing-GEN-C:entry",
@@ -621,141 +409,6 @@
     "type": "above",
     "price": 310.23
    }
-  },
-  {
-   "id": "20261222-scalp-AVGO-P-reclaim:entry",
-   "play_id": "20261222-scalp-AVGO-P-reclaim",
-   "symbol": "AVGO",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-22",
-   "armed_after": "2026-12-22T15:12:00Z",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     388.27,
-     391.39
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 392.56,
-   "target_stock": 379.9,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "AVGO PUT reject of prior-day low 389.83 zone 388.27-391.39 (tracked only, intraday find), stk stop 392.56, target 379.90"
-  },
-  {
-   "id": "20261222-scalp-ORCL-P-reclaim:entry",
-   "play_id": "20261222-scalp-ORCL-P-reclaim",
-   "symbol": "ORCL",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-22",
-   "armed_after": "2026-12-22T15:12:00Z",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     120.1,
-     121.06
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 121.42,
-   "target_stock": 116.42,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "ORCL PUT reject of prior-day low/close 120.58-120.98 zone 120.10-121.06 (tracked only, intraday find), stk stop 121.42, target 116.42"
-  },
-  {
-   "id": "20261222-scalp-NET-P-reclaim:entry",
-   "play_id": "20261222-scalp-NET-P-reclaim",
-   "symbol": "NET",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-22",
-   "armed_after": "2026-12-22T16:15:00Z",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     396.41,
-     399.59
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "stock_stop": 400.79,
-   "target_stock": 383.66,
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "plan": "NET PUT reject of prior-day close/high 398.00 zone 396.41-399.59 (tracked only, intraday find), stk stop 400.79, target 383.66"
   }
  ],
  "scan": {
