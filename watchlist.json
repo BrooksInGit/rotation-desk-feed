@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T15:10:00Z",
+ "updated_at": "2026-12-23T15:12:00Z",
  "source": "hourly check 2026-12-23 10:05",
  "slippage_frac": 0.25,
  "exit_rules": {
@@ -632,51 +632,6 @@
     ],
     "max_spread_pct": 0.08
    }
-  },
-  {
-   "id": "20261223-scalp-DIS-C-reclaim:entry",
-   "play_id": "20261223-scalp-DIS-C-reclaim",
-   "symbol": "DIS",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-23",
-   "armed_after": "2026-12-23T15:10:00Z",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     131.92,
-     132.98
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "stock_stop": 131.52,
-   "target_stock": 135.9,
-   "plan": "DIS CALL level_reclaim (tracked, intraday) zone 131.92-132.98 (132.45 prior-day high), stk stop 131.52, target 135.90"
   },
   {
    "id": "20261223-scalp-MSTR-P-reclaim:entry",
