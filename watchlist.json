@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T15:12:00Z",
- "source": "hourly check 2026-12-23 10:05",
+ "updated_at": "2026-12-23T16:12:00Z",
+ "source": "hourly check 2026-12-23 11:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -217,50 +217,6 @@
    },
    "pair": "INTC-20261223",
    "plan": "INTC PUT orb (desk) 30-min OR low; likely 56.0P weekly; opt stop -28% / x1.8, stk 1% / 2R, 15:05 close"
-  },
-  {
-   "id": "20261223-scalp-INTC-P-reclaim:entry",
-   "play_id": "20261223-scalp-INTC-P-reclaim",
-   "symbol": "INTC",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-23",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     56.12,
-     56.58
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "stock_stop": 56.75,
-   "target_stock": 54.86,
-   "plan": "INTC PUT level_reclaim (tracked) zone 56.12-56.58 (56.35), stk stop 56.75, target 54.86"
   },
   {
    "id": "20261223-scalp-AMD-P-pmb:entry",
