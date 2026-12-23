@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T16:12:00Z",
- "source": "hourly check 2026-12-23 11:05",
+ "updated_at": "2026-12-23T17:10:00Z",
+ "source": "hourly check 2026-12-23 12:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -467,46 +467,6 @@
    "trigger": {
     "type": "above",
     "price": 310.23
-   }
-  },
-  {
-   "id": "20261222-swing-TENB-C:entry",
-   "play_id": "20261222-swing-TENB-C",
-   "symbol": "TENB",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-30",
-   "module": "swing",
-   "setup": "pullback",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 55.63
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "TENB call (CIBR leader; pullback), trigger > 55.63, stk stop 53.85, target 59.19; option stop -45% / x1.8; dte 30-34 (Earnings 2027-02-03 pm (RH tentative))",
-   "stock_stop": 53.85,
-   "target_stock": 59.19,
-   "contract_rule": {
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "dte": [
-     30,
-     34
-    ],
-    "max_spread_pct": 0.08
    }
   },
   {
