@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T13:58:00Z",
- "source": "pre-market brief 2026-12-23",
+ "updated_at": "2026-12-23T15:10:00Z",
+ "source": "hourly check 2026-12-23 10:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -139,79 +139,6 @@
    "plan": "TSM PUT level_reclaim (tracked) zone 339.22-341.94 (340.58), stk stop 342.97, target 331.72"
   },
   {
-   "id": "20261223-scalp-SPCX-C-pmb:entry",
-   "play_id": "20261223-scalp-SPCX-C-pmb",
-   "symbol": "SPCX",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-23",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 153.48
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "SPCX-20261223",
-   "track_only": true,
-   "plan": "SPCX CALL pm_break (tracked) > 153.48; likely 152.5C weekly; stops/targets per exit_rules; +1.54% pm"
-  },
-  {
-   "id": "20261223-scalp-SPCX-C:entry",
-   "play_id": "20261223-scalp-SPCX-C",
-   "symbol": "SPCX",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-23",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "SPCX-20261223",
-   "plan": "SPCX CALL orb (desk) 30-min OR high; likely 152.5C weekly; opt stop -28% / x1.8, stk 1% / 2R, 15:05 close"
-  },
-  {
    "id": "20261223-scalp-SPCX-C-reclaim:entry",
    "play_id": "20261223-scalp-SPCX-C-reclaim",
    "symbol": "SPCX",
@@ -254,43 +181,6 @@
    "stock_stop": 150.25,
    "target_stock": 155.23,
    "plan": "SPCX CALL level_reclaim (tracked) zone 150.7-151.91 (151.3), stk stop 150.25, target 155.23"
-  },
-  {
-   "id": "20261223-scalp-INTC-P-pmb:entry",
-   "play_id": "20261223-scalp-INTC-P-pmb",
-   "symbol": "INTC",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-23",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "put",
-   "trigger": {
-    "type": "below",
-    "price": 55.85
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "INTC-20261223",
-   "track_only": true,
-   "plan": "INTC PUT pm_break (tracked) < 55.85; likely 56.0P weekly; stops/targets per exit_rules; -1.79% pm"
   },
   {
    "id": "20261223-scalp-INTC-P:entry",
@@ -742,6 +632,96 @@
     ],
     "max_spread_pct": 0.08
    }
+  },
+  {
+   "id": "20261223-scalp-DIS-C-reclaim:entry",
+   "play_id": "20261223-scalp-DIS-C-reclaim",
+   "symbol": "DIS",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-23",
+   "armed_after": "2026-12-23T15:10:00Z",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "call",
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     131.92,
+     132.98
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0075,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "track_only": true,
+   "stock_stop": 131.52,
+   "target_stock": 135.9,
+   "plan": "DIS CALL level_reclaim (tracked, intraday) zone 131.92-132.98 (132.45 prior-day high), stk stop 131.52, target 135.90"
+  },
+  {
+   "id": "20261223-scalp-MSTR-P-reclaim:entry",
+   "play_id": "20261223-scalp-MSTR-P-reclaim",
+   "symbol": "MSTR",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-23",
+   "armed_after": "2026-12-23T15:10:00Z",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     61.26,
+     61.76
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "below",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0075,
+    "max_vwap_dist_pct": 0.005
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "track_only": true,
+   "stock_stop": 61.95,
+   "target_stock": 58.46,
+   "plan": "MSTR PUT level_reclaim (tracked, intraday) zone 61.26-61.76 (61.51 gap fill), stk stop 61.95, target 58.46"
   }
  ],
  "scan": {
