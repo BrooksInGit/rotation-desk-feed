@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-22T21:52:59.825260-05:00",
+ "as_of": "2026-12-22T22:53:02.207203-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 23045.58,
+ "equity": 23046.7,
  "last_equity": 23018.47,
  "cash": 5748.26,
- "buying_power": 28415.84,
- "long_market_value": 17297.32,
+ "buying_power": 28416.96,
+ "long_market_value": 17298.44,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -35,21 +35,21 @@
    "cost_basis": "3663.96",
    "unrealized_pl": "148.58",
    "unrealized_plpc": "0.04055",
-   "unrealized_intraday_pl": "30.21",
-   "change_today": "0.00799"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "AMZN",
    "qty": "4",
    "side": "long",
    "avg_entry_price": "269.32",
-   "current_price": "272.37",
-   "market_value": "1089.48",
+   "current_price": "272.6512",
+   "market_value": "1090.6048",
    "cost_basis": "1077.28",
-   "unrealized_pl": "12.2",
-   "unrealized_plpc": "0.01132",
-   "unrealized_intraday_pl": "11",
-   "change_today": "0.0102"
+   "unrealized_pl": "13.3248",
+   "unrealized_plpc": "0.01237",
+   "unrealized_intraday_pl": "-0.7152",
+   "change_today": "-0.00066"
   },
   {
    "symbol": "CCI",
@@ -61,8 +61,8 @@
    "cost_basis": "4600.349988",
    "unrealized_pl": "99.410012",
    "unrealized_plpc": "0.02161",
-   "unrealized_intraday_pl": "21.84",
-   "change_today": "0.00467"
+   "unrealized_intraday_pl": "0.52",
+   "change_today": "0.00011"
   },
   {
    "symbol": "CHKP",
@@ -74,8 +74,8 @@
    "cost_basis": "2884.940001",
    "unrealized_pl": "156.019999",
    "unrealized_plpc": "0.05408",
-   "unrealized_intraday_pl": "20.23",
-   "change_today": "0.0067"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "LYV",
@@ -87,8 +87,8 @@
    "cost_basis": "4109.82",
    "unrealized_pl": "166.76",
    "unrealized_plpc": "0.04058",
-   "unrealized_intraday_pl": "77.88",
-   "change_today": "0.01855"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "VZ270129C00049000",
