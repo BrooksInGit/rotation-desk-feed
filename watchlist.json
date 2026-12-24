@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T18:12:00Z",
- "source": "hourly check 2026-12-24 13:05 ET",
+ "updated_at": "2026-12-24T21:45:00Z",
+ "source": "evening run 2026-12-24",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -72,10 +72,10 @@
    "kind": "option_stop",
    "trigger": {
     "type": "below",
-    "price": 0.95
+    "price": 1.76
    },
    "option_symbol": "VZ270129C00049000",
-   "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 0.95 / tgt 3.11, stk stop 47.15 / tgt 54.38"
+   "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 1.76 (breakeven, raised 12/24 at +54%) / tgt 3.11, stk stop 47.15 / tgt 54.38"
   },
   {
    "play_id": "20261214-swing-VZ-C",
@@ -91,7 +91,7 @@
     "price": 3.11
    },
    "option_symbol": "VZ270129C00049000",
-   "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 0.95 / tgt 3.11, stk stop 47.15 / tgt 54.38"
+   "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 1.76 (breakeven, raised 12/24 at +54%) / tgt 3.11, stk stop 47.15 / tgt 54.38"
   },
   {
    "play_id": "20261214-swing-VZ-C",
@@ -107,7 +107,7 @@
     "price": 47.15
    },
    "option_symbol": "VZ270129C00049000",
-   "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 0.95 / tgt 3.11, stk stop 47.15 / tgt 54.38"
+   "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 1.76 (breakeven, raised 12/24 at +54%) / tgt 3.11, stk stop 47.15 / tgt 54.38"
   },
   {
    "play_id": "20261214-swing-VZ-C",
@@ -123,7 +123,7 @@
     "price": 54.38
    },
    "option_symbol": "VZ270129C00049000",
-   "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 0.95 / tgt 3.11, stk stop 47.15 / tgt 54.38"
+   "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 1.76 (breakeven, raised 12/24 at +54%) / tgt 3.11, stk stop 47.15 / tgt 54.38"
   },
   {
    "play_id": "20261218-swing-AMZN-C",
@@ -191,6 +191,126 @@
     "dte": [
      30,
      45
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "id": "20261224-swing-OKTA-C:entry",
+   "play_id": "20261224-swing-OKTA-C",
+   "symbol": "OKTA",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-31",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 233.82
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "OKTA call (CIBR leader; breakout from 5-session flag 216.91-233.82 under the 6-month high 244.99), trigger > 233.82, stk stop 216.80, target 267.86; option stop -45% / x1.8; dte 30-60 (no earnings before 02/24)",
+   "stock_stop": 216.8,
+   "target_stock": 267.86,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "id": "20261224-swing-S-C:entry",
+   "play_id": "20261224-swing-S-C",
+   "symbol": "S",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-31",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 35.01
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "S call (CIBR leader; breakout from 5-session flag 32.81-35.005 at the 6-month high, volume drying 20M->5M), trigger > 35.01, stk stop 32.70, target 39.63; option stop -45% / x1.8; dte 30-60 (no earnings before 02/24)",
+   "stock_stop": 32.7,
+   "target_stock": 39.63,
+   "contract_rule": {
+    "dte": [
+     30,
+     60
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "id": "20261224-swing-LOW-P:entry",
+   "play_id": "20261224-swing-LOW-P",
+   "symbol": "LOW",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-31",
+   "module": "swing",
+   "setup": "failed_rally",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 217.85
+   },
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "below",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "LOW put (XHB laggard; failed_rally: +3.4% rally on lighter volume into the 50-day 219.45 / falling 21-EMA 222.65), trigger < 217.85, stk stop 223.77, target 206.01; option stop -45% / x1.8; dte 30-55 (earnings 02/24)",
+   "stock_stop": 223.77,
+   "target_stock": 206.01,
+   "contract_rule": {
+    "dte": [
+     30,
+     55
+    ],
+    "delta": [
+     0.4,
+     0.7
     ],
     "max_spread_pct": 0.08
    }
