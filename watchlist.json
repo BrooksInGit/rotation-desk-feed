@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T16:10:00Z",
- "source": "hourly check 2026-12-24 11:05 ET",
+ "updated_at": "2026-12-24T17:10:00Z",
+ "source": "hourly check 2026-12-24 12:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -270,94 +270,6 @@
    "plan": "HOOD CALL orb (tracked today: 1 PM early close) 30-min OR high; likely 79C weekly; opt stop -28% / x1.8, stk 1% / 2R"
   },
   {
-   "id": "20261224-scalp-MSTR-C-reclaim:entry",
-   "play_id": "20261224-scalp-MSTR-C-reclaim",
-   "symbol": "MSTR",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-24",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     61.48,
-     61.98
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "stock_stop": 61.3,
-   "target_stock": 64.32,
-   "plan": "MSTR CALL level_reclaim (tracked) zone 61.48-61.98 (61.73), stk stop 61.3, target 64.32"
-  },
-  {
-   "id": "20261224-scalp-COIN-C-reclaim:entry",
-   "play_id": "20261224-scalp-COIN-C-reclaim",
-   "symbol": "COIN",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-24",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     98.08,
-     98.86
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "stock_stop": 97.79,
-   "target_stock": 102.07,
-   "plan": "COIN CALL level_reclaim (tracked) zone 98.08-98.86 (98.47), stk stop 97.79, target 102.07"
-  },
-  {
    "id": "20261224-scalp-ORCL-C-pmb:entry",
    "play_id": "20261224-scalp-ORCL-C-pmb",
    "symbol": "ORCL",
@@ -430,50 +342,6 @@
    "pair": "ORCL-20261224",
    "track_only": true,
    "plan": "ORCL CALL orb (tracked today: 1 PM early close) 30-min OR high; likely 120C weekly; opt stop -28% / x1.8, stk 1% / 2R"
-  },
-  {
-   "id": "20261224-scalp-ORCL-C-reclaim:entry",
-   "play_id": "20261224-scalp-ORCL-C-reclaim",
-   "symbol": "ORCL",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-24",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     118.2,
-     119.14
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "stock_stop": 117.85,
-   "target_stock": 121.45,
-   "plan": "ORCL CALL level_reclaim (tracked) zone 118.2-119.14 (118.67), stk stop 117.85, target 121.45"
   }
  ],
  "scan": {
