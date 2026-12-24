@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-24T00:53:20.622796-05:00",
+ "as_of": "2026-12-24T01:53:23.034617-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 23275.96,
+ "equity": 23275.65,
  "last_equity": 23014.83,
  "cash": 5748.19,
- "buying_power": 28588.15,
- "long_market_value": 17527.77,
+ "buying_power": 28587.84,
+ "long_market_value": 17527.46,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -43,13 +43,13 @@
    "qty": "4",
    "side": "long",
    "avg_entry_price": "269.32",
-   "current_price": "274.0884",
-   "market_value": "1096.3536",
+   "current_price": "274.01",
+   "market_value": "1096.04",
    "cost_basis": "1077.28",
-   "unrealized_pl": "19.0736",
-   "unrealized_plpc": "0.01771",
-   "unrealized_intraday_pl": "3.3936",
-   "change_today": "0.0031"
+   "unrealized_pl": "18.76",
+   "unrealized_plpc": "0.01741",
+   "unrealized_intraday_pl": "3.08",
+   "change_today": "0.00282"
   },
   {
    "symbol": "CCI",
@@ -100,8 +100,8 @@
    "cost_basis": "352",
    "unrealized_pl": "84",
    "unrealized_plpc": "0.23864",
-   "unrealized_intraday_pl": "90",
-   "change_today": "0.26012"
+   "unrealized_intraday_pl": "-68",
+   "change_today": "-0.13492"
   }
  ],
  "orders": [
