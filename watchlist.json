@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T13:49:46Z",
- "source": "pre-market brief 2026-12-24",
+ "updated_at": "2026-12-24T15:12:00Z",
+ "source": "hourly check 2026-12-24 10:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -270,124 +270,6 @@
    "plan": "HOOD CALL orb (tracked today: 1 PM early close) 30-min OR high; likely 79C weekly; opt stop -28% / x1.8, stk 1% / 2R"
   },
   {
-   "id": "20261224-scalp-HOOD-C-reclaim:entry",
-   "play_id": "20261224-scalp-HOOD-C-reclaim",
-   "symbol": "HOOD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-24",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "call",
-   "trigger": {
-    "type": "reclaim_above",
-    "zone": [
-     76.05,
-     76.67
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "track_only": true,
-   "stock_stop": 75.82,
-   "target_stock": 79.38,
-   "plan": "HOOD CALL level_reclaim (tracked) zone 76.05-76.67 (76.36), stk stop 75.82, target 79.38"
-  },
-  {
-   "id": "20261224-scalp-MSTR-C-pmb:entry",
-   "play_id": "20261224-scalp-MSTR-C-pmb",
-   "symbol": "MSTR",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-24",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 64.33
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "MSTR-20261224",
-   "track_only": true,
-   "plan": "MSTR CALL pm_break (tracked) > 64.33; likely 64C weekly; stops/targets per exit_rules; +4.57% pm"
-  },
-  {
-   "id": "20261224-scalp-MSTR-C:entry",
-   "play_id": "20261224-scalp-MSTR-C",
-   "symbol": "MSTR",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-24",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "MSTR-20261224",
-   "track_only": true,
-   "plan": "MSTR CALL orb (tracked today: 1 PM early close) 30-min OR high; likely 64C weekly; opt stop -28% / x1.8, stk 1% / 2R"
-  },
-  {
    "id": "20261224-scalp-MSTR-C-reclaim:entry",
    "play_id": "20261224-scalp-MSTR-C-reclaim",
    "symbol": "MSTR",
@@ -467,43 +349,6 @@
    "pair": "COIN-20261224",
    "track_only": true,
    "plan": "COIN CALL pm_break (tracked) > 102.08; likely 102C weekly; stops/targets per exit_rules; +3.91% pm"
-  },
-  {
-   "id": "20261224-scalp-COIN-C:entry",
-   "play_id": "20261224-scalp-COIN-C",
-   "symbol": "COIN",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-24",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "COIN-20261224",
-   "track_only": true,
-   "plan": "COIN CALL orb (tracked today: 1 PM early close) 30-min OR high; likely 102C weekly; opt stop -28% / x1.8, stk 1% / 2R"
   },
   {
    "id": "20261224-scalp-COIN-C-reclaim:entry",
