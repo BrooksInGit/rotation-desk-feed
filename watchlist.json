@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T15:12:00Z",
- "source": "hourly check 2026-12-24 10:05 ET",
+ "updated_at": "2026-12-24T16:10:00Z",
+ "source": "hourly check 2026-12-24 11:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -312,43 +312,6 @@
    "stock_stop": 61.3,
    "target_stock": 64.32,
    "plan": "MSTR CALL level_reclaim (tracked) zone 61.48-61.98 (61.73), stk stop 61.3, target 64.32"
-  },
-  {
-   "id": "20261224-scalp-COIN-C-pmb:entry",
-   "play_id": "20261224-scalp-COIN-C-pmb",
-   "symbol": "COIN",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-24",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 102.08
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "COIN-20261224",
-   "track_only": true,
-   "plan": "COIN CALL pm_break (tracked) > 102.08; likely 102C weekly; stops/targets per exit_rules; +3.91% pm"
   },
   {
    "id": "20261224-scalp-COIN-C-reclaim:entry",
