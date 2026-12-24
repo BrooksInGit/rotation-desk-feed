@@ -47,6 +47,17 @@ def session_open(d: date) -> datetime:
     return datetime.combine(d, RTH_OPEN, ET)
 
 
+def time_exit_at(t: datetime, session_close: datetime | None = None) -> datetime:
+    """When open scalps are closed: 15:05 ET, or 55 minutes before an earlier close (12:05 on a 13:00 half-day)."""
+    t = to_et(t)
+    normal = t.replace(hour=15, minute=5, second=0, microsecond=0)
+    if session_close is not None:
+        sc = to_et(session_close)
+        if sc.date() == t.date():
+            return min(normal, sc - timedelta(minutes=55))
+    return normal
+
+
 def session_fraction(t: datetime) -> float:
     mins = (t.astimezone(ET) - session_open(t.astimezone(ET).date())).total_seconds() / 60
     return min(max(mins, 1.0), 390.0) / 390.0
@@ -261,7 +272,8 @@ class Check:
 
 def confirm_entry(item: Item, direction: str, level: float, price: float, at: datetime,
                   stats: SessionStats, avg_daily_volume: float | None, spy_change: float | None,
-                  rvol_profile: dict | None = None, underlying_change: float | None = None) -> list[Check]:
+                  rvol_profile: dict | None = None, underlying_change: float | None = None,
+                  session_close: datetime | None = None) -> list[Check]:
     conf = item.raw.get("confirmation") or {}
     checks: list[Check] = []
     ext = abs(price - level) / level
@@ -303,6 +315,13 @@ def confirm_entry(item: Item, direction: str, level: float, price: float, at: da
                 blocked = False
                 note += f"; RS exemption: {item.symbol} {underlying_change*100:+.2f}% with the trade"
         checks.append(Check("market", not blocked, note))
+    # Scalps take no new entries in the last hour (executor scalp_last_entry 15:00; earlier on half-days).
+    # Before 2026-12-24 an armed tracked scalp could still confirm after the cutoff (ANT 12/23 15:12, then a
+    # time exit 6 seconds later), which put meaningless trades in the research sample.
+    if item.raw.get("module") == "scalp":
+        last = time_exit_at(at, session_close) - timedelta(minutes=5)
+        if at >= last:
+            checks.append(Check("late", False, f"scalp entries stop at {last:%H:%M} ET"))
     open_skip = int(conf.get("skip_first_minutes", 15))
     if open_skip and at < session_open(at.date()) + timedelta(minutes=open_skip):
         checks.append(Check("open", False, f"inside the first {open_skip} minutes"))

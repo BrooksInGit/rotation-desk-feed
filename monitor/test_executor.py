@@ -24,6 +24,9 @@ class FakeAlpaca:
         if path == "/v2/orders" and method == "POST":
             self.posted.append(kw["json"])
             return {"id": f"o{len(self.posted)}"}
+        if method == "DELETE" and path.startswith("/v2/orders/"):
+            self.deleted = getattr(self, "deleted", []) + [path.rsplit("/", 1)[1]]
+            return {}
         if path == "/v2/orders:by_client_order_id":
             if not self.entry_order:
                 raise RuntimeError("404")
@@ -39,6 +42,7 @@ def make(fake, instrument="options"):
     ex._req = fake
     ex.p["instrument"] = instrument
     ex.p["max_positions"] = 999
+    ex.p["scalp_last_entry"] = "24:00"  # tests must not depend on the time of day they run
 
     class Loop:
         def call_soon_threadsafe(self, fn):
@@ -124,11 +128,44 @@ def test_exit_closes_option_position():
 
 def test_exit_ignores_share_plays_and_missing_orders():
     f = FakeAlpaca(entry_order={"symbol": "LYV", "status": "filled", "filled_avg_price": "186.81"})
-    make(f)._exit_option("20261130-swing-LYV-C", "LYV", {"kind": "stop"})
+    assert make(f)._exit_option("20261130-swing-LYV-C", "LYV", {"kind": "stop"}) is False
     assert not f.posted
     f = FakeAlpaca()  # no desk order
     make(f)._exit_option("x", "LYV", {"kind": "stop"})
     assert not f.posted
+
+
+LEGS = [{"id": "leg-stop", "type": "stop", "status": "held"}, {"id": "leg-tgt", "type": "limit", "status": "new"}]
+
+
+def test_share_exit_without_bracket_legs_closes():
+    # AMZN 12/21: partial fill, bracket legs cancelled with the parent -> nothing protected the 4 shares
+    f = FakeAlpaca(positions=[{"symbol": "AMZN", "qty": "4"}],
+                   entry_order={"symbol": "AMZN", "status": "canceled", "filled_qty": "4", "legs": []})
+    make(f)._exit_shares("20261218-swing-AMZN-C", "AMZN", {"kind": "stop", "id": "20261218-swing-AMZN-C:stop"})
+    assert f.posted == [{"symbol": "AMZN", "qty": "4", "side": "sell", "type": "market", "time_in_force": "day",
+                         "client_order_id": "rdx-20261218-swing-AMZN-C"}]
+
+
+def test_share_exit_leaves_auto_exits_to_live_bracket():
+    f = FakeAlpaca(positions=[{"symbol": "LYV", "qty": "22"}],
+                   entry_order={"symbol": "LYV", "status": "filled", "filled_qty": "22", "legs": LEGS})
+    make(f)._exit_shares("p", "LYV", {"kind": "stop", "id": "p:auto:stop"})
+    assert not f.posted
+
+
+def test_share_exit_on_desk_level_cancels_legs_then_closes():
+    f = FakeAlpaca(positions=[{"symbol": "LYV", "qty": "22"}],
+                   entry_order={"symbol": "LYV", "status": "filled", "filled_qty": "22", "legs": LEGS})
+    make(f)._exit_shares("p", "LYV", {"kind": "stop", "id": "p:stop"})
+    assert f.deleted == ["leg-stop", "leg-tgt"] and f.posted[0]["side"] == "sell" and f.posted[0]["qty"] == "22"
+
+
+def test_share_exit_covers_short():
+    f = FakeAlpaca(positions=[{"symbol": "KRE", "qty": "-72"}],
+                   entry_order={"symbol": "KRE", "status": "filled", "filled_qty": "72", "legs": []})
+    make(f)._exit_shares("p", "KRE", {"kind": "target", "id": "p:target"})
+    assert f.posted[0]["side"] == "buy" and f.posted[0]["qty"] == "72"
 
 
 def test_on_exit_dedupes():

@@ -315,6 +315,7 @@ class Monitor:
         self.spy_change: float | None = None
         self.locks: dict[str, asyncio.Lock] = {}
         self.market_open = False
+        self.session_close: datetime | None = None   # today's close from the Alpaca clock (13:00 ET on half-days)
         self.stream_ok = False
         self.stream_down_since: float | None = None
         self.stream_alerted = False
@@ -491,7 +492,8 @@ class Monitor:
                 pc = await asyncio.to_thread(self.rest.prev_close, item.symbol, at.date())
                 und = (price / pc - 1) if pc else None
                 checks = core.confirm_entry(item, direction, level, price, at, stats, avg, self.spy_change,
-                                            rvol_profile=prof, underlying_change=und)
+                                            rvol_profile=prof, underlying_change=und,
+                                            session_close=self.session_close)
                 confirmed = all(c.ok for c in checks)
                 opt_sym, quote, note = await self.option_for(item, direction, at.date())
                 ev = core.build_event(item, kind="entry", at=at, level=level, price=price, source=source,
@@ -610,6 +612,8 @@ class Monitor:
                 c = await asyncio.to_thread(self.rest.clock)
                 was = self.market_open
                 self.market_open = bool(c.get("is_open"))
+                if self.market_open and c.get("next_close"):
+                    self.session_close = core.to_et(c["next_close"])
                 if self.market_open != was:
                     log.info("market %s", "open" if self.market_open else "closed")
             except Exception as e:
@@ -782,11 +786,13 @@ class Monitor:
             await self.sync_subscriptions()
 
     async def time_exit_loop(self) -> None:
-        """At 15:05 ET close every open scalp leg the monitor holds (manual 5: scalps are flat by 15:05)."""
+        """At 15:05 ET close every open scalp leg the monitor holds (manual 5: scalps are flat by 15:05).
+        On early-close days (13:00 ET) the time exit moves to 55 minutes before the close (12:05 ET): before
+        2026-12-24 it never fired on half-days, so scalps were left for the desk to score after the close."""
         while True:
             try:
                 now = datetime.now(ET)
-                if self.market_open and now.strftime("%H:%M") >= "15:05":
+                if self.market_open and now >= core.time_exit_at(now, self.session_close):
                     open_legs = {}
                     for x in self.auto_items:
                         if x.raw.get("module") == "scalp" and x.id not in self.fired:

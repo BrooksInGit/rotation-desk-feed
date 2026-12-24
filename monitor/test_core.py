@@ -326,6 +326,27 @@ def test_monitor_scan_once_arms_and_survives_restart():
 
 
 
+def test_time_exit_and_late_scalps():
+    # normal day 15:05; 13:00 half-day (12/24) -> 12:05
+    t = datetime(2026, 12, 24, 11, 0, tzinfo=ET)
+    assert c.time_exit_at(t).strftime("%H:%M") == "15:05"
+    assert c.time_exit_at(t, datetime(2026, 12, 24, 13, 0, tzinfo=ET)).strftime("%H:%M") == "12:05"
+    assert c.time_exit_at(t, datetime(2026, 12, 26, 16, 0, tzinfo=ET)).strftime("%H:%M") == "15:05"  # stale close
+    bars = [bar(9, 30 + i, 100, 100.5, 99.5, 100, v=10000, vw=100) for i in range(60)]
+    stats = c.session_stats(bars, D)
+    scalp = Item({"symbol": "ANT", "kind": "entry", "module": "scalp", "trigger": {"type": "above", "price": 100.2},
+                  "confirmation": {"vwap": "above"}})
+    late = {x.name: x.ok for x in c.confirm_entry(scalp, "above", 100.2, 100.3, datetime(2026, 12, 23, 15, 12, tzinfo=ET), stats, 2e6, 0.001)}
+    assert late.get("late") is False  # ANT 12/23 15:12 must not confirm
+    ok = {x.name: x.ok for x in c.confirm_entry(scalp, "above", 100.2, 100.3, datetime(2026, 12, 23, 14, 59, tzinfo=ET), stats, 2e6, 0.001)}
+    assert "late" not in ok
+    half = {x.name: x.ok for x in c.confirm_entry(scalp, "above", 100.2, 100.3, datetime(2026, 12, 24, 12, 1, tzinfo=ET), stats, 2e6, 0.001,
+                                                   session_close=datetime(2026, 12, 24, 13, 0, tzinfo=ET))}
+    assert half.get("late") is False
+    swing = Item(dict(scalp.raw, module="swing"))
+    assert "late" not in {x.name for x in c.confirm_entry(swing, "above", 100.2, 100.3, datetime(2026, 12, 23, 15, 30, tzinfo=ET), stats, 2e6, 0.001)}
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T21:45:00Z",
- "source": "evening run 2026-12-24",
+ "updated_at": "2026-12-24T22:20:00Z",
+ "source": "live update 2026-12-24 (James: time-stop rule, manual 25)",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -314,6 +314,69 @@
     ],
     "max_spread_pct": 0.08
    }
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "id": "20261130-swing-LYV-C:stop",
+   "play_id": "20261130-swing-LYV-C",
+   "symbol": "LYV",
+   "kind": "stop",
+   "trigger": {
+    "type": "below",
+    "price": 186.81
+   },
+   "plan": "LYV 22 sh @186.81 (Alpaca), time stop (manual 25): session 18, +0.95R -> stock stop raised to breakeven 186.81 (bracket stop 175.60 stays); exit at session 20 (12/29 close) if still open"
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "id": "20261130-swing-LYV-C-no_rvol:stop",
+   "play_id": "20261130-swing-LYV-C-no_rvol",
+   "symbol": "LYV",
+   "kind": "stop",
+   "track_only": true,
+   "trigger": {
+    "type": "below",
+    "price": 185.3
+   },
+   "plan": "tracked LYV no_rvol 25 sh @185.30, time stop (manual 25): stop raised to breakeven 185.30"
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "setup": "breakdown",
+   "direction": "put",
+   "id": "20261203-swing-KRE-P-no_rvol:stop",
+   "play_id": "20261203-swing-KRE-P-no_rvol",
+   "symbol": "KRE",
+   "kind": "stop",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 65.99
+   },
+   "plan": "tracked KRE no_rvol short 72 @65.99, time stop (manual 25): stop lowered to breakeven 65.99 (target 59.10 kept)"
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "setup": "breakdown",
+   "direction": "put",
+   "id": "20261203-swing-KRE-P-no_rvol:target",
+   "play_id": "20261203-swing-KRE-P-no_rvol",
+   "symbol": "KRE",
+   "kind": "target",
+   "track_only": true,
+   "trigger": {
+    "type": "below",
+    "price": 59.1
+   },
+   "plan": "tracked KRE no_rvol short 72 @65.99, target 59.10"
   }
  ],
  "scan": {

@@ -396,14 +396,16 @@ class Executor:
 
     async def on_exit(self, raw: dict, ev: dict) -> None:
         """A monitor exit event fired for a desk play: if the play holds an option position, sell it to close.
-        (Share plays are closed by their Alpaca bracket; nothing to do here.)"""
+        Share plays are normally closed by their Alpaca bracket. _exit_shares covers the two cases the bracket
+        cannot: a share position with no live bracket legs, and an exit level the desk moved after entry."""
         if not self.enabled:
             return
         pid = raw.get("play_id")
         if not pid or pid in self.closing:
             return
         try:
-            await asyncio.to_thread(self._exit_option, pid, raw.get("symbol"), ev)
+            if not await asyncio.to_thread(self._exit_option, pid, raw.get("symbol"), ev):
+                await asyncio.to_thread(self._exit_shares, pid, raw.get("symbol"), ev)
         except Exception as e:
             log.exception("option exit failed")
             self.record({"kind": "order", "status": "error", "reason": f"option exit: {str(e)[:250]}", "play_id": pid,
@@ -411,17 +413,20 @@ class Executor:
                          "account": "alpaca-paper"})
             await self.tg_send(f"PAPER OPTION EXIT FAILED {raw.get('symbol')}: {str(e)[:200]}")
 
-    def _exit_option(self, pid: str, sym: str, ev: dict) -> None:
+    def _exit_option(self, pid: str, sym: str, ev: dict) -> bool:
+        """Sell to close the play's option position. Returns True when the play is an option play (handled here)."""
         try:
             entry = self._req("GET", "/v2/orders:by_client_order_id", params={"client_order_id": f"rd-{pid}"[:48]})
         except RuntimeError:
-            return  # no desk order for this play
+            return True  # no desk order for this play: nothing to close either way
         osym = entry.get("symbol")
-        if not is_option_symbol(osym) or entry.get("status") not in ("filled", "partially_filled"):
-            return
+        if not is_option_symbol(osym):
+            return False
+        if entry.get("status") not in ("filled", "partially_filled"):
+            return True
         pos = next((p for p in self.positions() if p["symbol"] == osym), None)
         if not pos or int(float(pos.get("qty") or 0)) <= 0:
-            return
+            return True
         self.closing.add(pid)
         q = int(float(pos["qty"]))
         body = {"symbol": osym, "qty": str(q), "side": "sell", "type": "market", "time_in_force": "day",
@@ -435,6 +440,50 @@ class Executor:
         info = {"entry": float(entry.get("filled_avg_price") or pos.get("avg_entry_price") or 0), "qty": q,
                 "osym": osym, "reason": reason}
         self.loop.call_soon_threadsafe(lambda: asyncio.ensure_future(self.watch_close(o["id"], pid, sym, info)))
+        return True
+
+    def _exit_shares(self, pid: str, sym: str, ev: dict) -> None:
+        """Close a desk share position on a monitor exit event, when Alpaca's bracket will not do it:
+        - the bracket legs are gone (2026-12-21 AMZN: partial fill, legs cancelled with the parent: 4 shares with
+          no stop), or
+        - the event comes from a level the desk published after entry (time-stop / breakeven raises), which the
+          entry bracket does not know about.
+        Exits the monitor armed at entry (ids with ":auto:") are left to the bracket while its legs are live."""
+        try:
+            entry = self._req("GET", "/v2/orders:by_client_order_id",
+                              params={"client_order_id": f"rd-{pid}"[:48], "nested": "true"})
+        except RuntimeError:
+            return
+        if entry.get("symbol") != sym or entry.get("status") not in ("filled", "partially_filled", "canceled"):
+            return
+        if float(entry.get("filled_qty") or 0) <= 0:
+            return
+        pos = next((p for p in self.positions() if p["symbol"] == sym), None)
+        if not pos or abs(float(pos.get("qty") or 0)) <= 0:
+            return
+        live_legs = [l for l in (entry.get("legs") or [])
+                     if l.get("status") in ("new", "accepted", "held", "pending_new", "partially_filled")]
+        desk_level = ":auto:" not in str(ev.get("id", ""))
+        if live_legs and not desk_level:
+            return  # the bracket holds this exit
+        self.closing.add(pid)
+        for l in live_legs:
+            try:
+                self._req("DELETE", f"/v2/orders/{l['id']}")
+            except Exception as e:
+                log.warning("cancel leg %s: %s", l.get("id"), e)
+        q = abs(int(float(pos["qty"])))
+        long = float(pos["qty"]) > 0
+        body = {"symbol": sym, "qty": str(q), "side": "sell" if long else "buy", "type": "market",
+                "time_in_force": "day", "client_order_id": f"rdx-{pid}"[:48]}
+        o = self._req("POST", "/v2/orders", json=body)
+        reason = ev.get("kind")
+        self.record({"kind": "order", "status": "submitted", "play_id": pid, "symbol": sym, "order_id": o.get("id"),
+                     "side": body["side"], "qty": q, "instrument": "shares", "reason": reason,
+                     "why": "no live bracket legs" if not live_legs else "desk-published exit level",
+                     "exit_event": ev.get("id"), "time": datetime.now().astimezone().isoformat(),
+                     "account": "alpaca-paper"})
+        log.info("paper share close %s %d (%s)", sym, q, reason)
 
     async def watch_close(self, order_id: str, pid: str, sym: str, info: dict) -> None:
         for _ in range(60):
