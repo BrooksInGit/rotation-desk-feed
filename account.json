@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-24T08:45:43.513777-05:00",
+ "as_of": "2026-12-24T09:31:45.782626-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 23268.94,
+ "equity": 23292.86,
  "last_equity": 23329.69,
  "cash": 5748.19,
- "buying_power": 28581.13,
- "long_market_value": 17520.75,
+ "buying_power": 28641.05,
+ "long_market_value": 17544.67,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -30,78 +30,78 @@
    "qty": "19",
    "side": "long",
    "avg_entry_price": "192.84",
-   "current_price": "201.18",
-   "market_value": "3822.42",
+   "current_price": "201.84",
+   "market_value": "3834.96",
    "cost_basis": "3663.96",
-   "unrealized_pl": "158.46",
-   "unrealized_plpc": "0.04325",
-   "unrealized_intraday_pl": "0",
-   "change_today": "0"
+   "unrealized_pl": "171",
+   "unrealized_plpc": "0.04667",
+   "unrealized_intraday_pl": "12.54",
+   "change_today": "0.00328"
   },
   {
    "symbol": "AMZN",
    "qty": "4",
    "side": "long",
    "avg_entry_price": "269.32",
-   "current_price": "274.7127",
-   "market_value": "1098.8508",
+   "current_price": "275.33",
+   "market_value": "1101.32",
    "cost_basis": "1077.28",
-   "unrealized_pl": "21.5708",
-   "unrealized_plpc": "0.02002",
-   "unrealized_intraday_pl": "5.8908",
-   "change_today": "0.00539"
+   "unrealized_pl": "24.04",
+   "unrealized_plpc": "0.02232",
+   "unrealized_intraday_pl": "8.36",
+   "change_today": "0.00765"
   },
   {
    "symbol": "CCI",
    "qty": "52",
    "side": "long",
    "avg_entry_price": "88.468269",
-   "current_price": "90.51",
-   "market_value": "4706.52",
+   "current_price": "90.695",
+   "market_value": "4716.14",
    "cost_basis": "4600.349988",
-   "unrealized_pl": "106.170012",
-   "unrealized_plpc": "0.02308",
-   "unrealized_intraday_pl": "0",
-   "change_today": "0"
+   "unrealized_pl": "115.790012",
+   "unrealized_plpc": "0.02517",
+   "unrealized_intraday_pl": "9.62",
+   "change_today": "0.00204"
   },
   {
    "symbol": "CHKP",
    "qty": "17",
    "side": "long",
    "avg_entry_price": "169.702353",
-   "current_price": "185.14",
-   "market_value": "3147.38",
+   "current_price": "186.86",
+   "market_value": "3176.62",
    "cost_basis": "2884.940001",
-   "unrealized_pl": "262.439999",
-   "unrealized_plpc": "0.09097",
-   "unrealized_intraday_pl": "1.36",
-   "change_today": "0.00043"
+   "unrealized_pl": "291.679999",
+   "unrealized_plpc": "0.1011",
+   "unrealized_intraday_pl": "30.6",
+   "change_today": "0.00973"
   },
   {
    "symbol": "LYV",
    "qty": "22",
    "side": "long",
    "avg_entry_price": "186.81",
-   "current_price": "195.89",
-   "market_value": "4309.58",
+   "current_price": "196.165",
+   "market_value": "4315.63",
    "cost_basis": "4109.82",
-   "unrealized_pl": "199.76",
-   "unrealized_plpc": "0.04861",
-   "unrealized_intraday_pl": "0",
-   "change_today": "0"
+   "unrealized_pl": "205.81",
+   "unrealized_plpc": "0.05008",
+   "unrealized_intraday_pl": "6.05",
+   "change_today": "0.0014"
   },
   {
    "symbol": "VZ270129C00049000",
    "qty": "2",
    "side": "long",
    "avg_entry_price": "1.76",
-   "current_price": "2.18",
-   "market_value": "436",
+   "current_price": "2",
+   "market_value": "400",
    "cost_basis": "352",
-   "unrealized_pl": "84",
-   "unrealized_plpc": "0.23864",
-   "unrealized_intraday_pl": "-68",
-   "change_today": "-0.13492"
+   "unrealized_pl": "48",
+   "unrealized_plpc": "0.13636",
+   "unrealized_intraday_pl": "-104",
+   "change_today": "-0.20635"
   }
  ],
  "orders": [
@@ -1553,10 +1553,6 @@
   }
  ],
  "equity_curve": [
-  {
-   "t": "2026-09-23",
-   "equity": 0.0
-  },
   {
    "t": "2026-09-24",
    "equity": 0.0
