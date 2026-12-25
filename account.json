@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25T00:50:50.700665-05:00",
+ "as_of": "2026-12-25T01:50:53.138304-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
  "equity": 23492.98,
@@ -87,8 +87,8 @@
    "cost_basis": "352",
    "unrealized_pl": "138",
    "unrealized_plpc": "0.39205",
-   "unrealized_intraday_pl": "-14",
-   "change_today": "-0.02778"
+   "unrealized_intraday_pl": "-60",
+   "change_today": "-0.10909"
   }
  ],
  "orders": [
