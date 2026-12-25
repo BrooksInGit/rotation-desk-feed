@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-24T21:50:42.474071-05:00",
+ "as_of": "2026-12-24T22:50:45.220289-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 23491.74,
+ "equity": 23492.98,
  "last_equity": 23329.69,
  "cash": 8901.35,
- "buying_power": 31903.09,
- "long_market_value": 14590.39,
+ "buying_power": 31904.33,
+ "long_market_value": 14591.63,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -35,21 +35,21 @@
    "cost_basis": "3663.96",
    "unrealized_pl": "217.55",
    "unrealized_plpc": "0.05938",
-   "unrealized_intraday_pl": "59.09",
-   "change_today": "0.01546"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "AMZN",
    "qty": "4",
    "side": "long",
    "avg_entry_price": "269.32",
-   "current_price": "273.9",
-   "market_value": "1095.6",
+   "current_price": "274.21",
+   "market_value": "1096.84",
    "cost_basis": "1077.28",
-   "unrealized_pl": "18.32",
-   "unrealized_plpc": "0.01701",
-   "unrealized_intraday_pl": "2.64",
-   "change_today": "0.00242"
+   "unrealized_pl": "19.56",
+   "unrealized_plpc": "0.01816",
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "CCI",
@@ -61,8 +61,8 @@
    "cost_basis": "4600.349988",
    "unrealized_pl": "177.930012",
    "unrealized_plpc": "0.03868",
-   "unrealized_intraday_pl": "71.76",
-   "change_today": "0.01525"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "LYV",
@@ -74,8 +74,8 @@
    "cost_basis": "4109.82",
    "unrealized_pl": "235.18",
    "unrealized_plpc": "0.05722",
-   "unrealized_intraday_pl": "35.42",
-   "change_today": "0.00822"
+   "unrealized_intraday_pl": "0",
+   "change_today": "0"
   },
   {
    "symbol": "VZ270129C00049000",
