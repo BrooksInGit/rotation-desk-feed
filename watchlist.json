@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T22:20:00Z",
- "source": "live update 2026-12-24 (James: time-stop rule, manual 25)",
+ "updated_at": "2026-12-28T13:58:00Z",
+ "source": "pre-market brief 2026-12-28",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -377,6 +377,1186 @@
     "price": 59.1
    },
    "plan": "tracked KRE no_rvol short 72 @65.99, target 59.10"
+  },
+  {
+   "id": "20261228-scalp-SPY-P:entry",
+   "play_id": "20261228-scalp-SPY-P",
+   "symbol": "SPY",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "put",
+   "trigger": {
+    "type": "orb_low",
+    "minutes": 30
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "SPY-20261228",
+   "plan": "ORB SPY PUT scalp (pm -0.55%), weekly ~$735P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-SPY-P-pmb:entry",
+   "play_id": "20261228-scalp-SPY-P-pmb",
+   "symbol": "SPY",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 735.08
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "SPY-20261228",
+   "track_only": true,
+   "plan": "tracked pm_break < 735.08: SPY PUT scalp (pm -0.55%), weekly ~$735P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-SPY-P-reclaim:entry",
+   "play_id": "20261228-scalp-SPY-P-reclaim",
+   "symbol": "SPY",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     737.18,
+     743.1
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 1.0,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0075,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 745.33,
+   "target_stock": 720.88,
+   "track_only": true,
+   "plan": "tracked level_reclaim put: fail at 740.14 (shelf 12-03h+4) zone 737.18-743.1, stk stop 745.33, tgt 720.88"
+  },
+  {
+   "id": "20261228-scalp-QQQ-P:entry",
+   "play_id": "20261228-scalp-QQQ-P",
+   "symbol": "QQQ",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "put",
+   "trigger": {
+    "type": "orb_low",
+    "minutes": 30
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "QQQ-20261228",
+   "plan": "ORB QQQ PUT scalp (pm -0.74%), weekly ~$675P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-QQQ-P-pmb:entry",
+   "play_id": "20261228-scalp-QQQ-P-pmb",
+   "symbol": "QQQ",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 672.75
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "QQQ-20261228",
+   "track_only": true,
+   "plan": "tracked pm_break < 672.75: QQQ PUT scalp (pm -0.74%), weekly ~$675P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-QQQ-P-reclaim:entry",
+   "play_id": "20261228-scalp-QQQ-P-reclaim",
+   "symbol": "QQQ",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     676.54,
+     681.98
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 1.0,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0075,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 684.03,
+   "target_stock": 661.56,
+   "track_only": true,
+   "plan": "tracked level_reclaim put: fail at 679.26 (shelf 12-24o+4) zone 676.54-681.98, stk stop 684.03, tgt 661.56"
+  },
+  {
+   "id": "20261228-scalp-SMCI-P:entry",
+   "play_id": "20261228-scalp-SMCI-P",
+   "symbol": "SMCI",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "put",
+   "trigger": {
+    "type": "orb_low",
+    "minutes": 30
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "SMCI-20261228",
+   "plan": "ORB SMCI PUT scalp (pm -5.53%), weekly ~$26.0P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-SMCI-P-pmb:entry",
+   "play_id": "20261228-scalp-SMCI-P-pmb",
+   "symbol": "SMCI",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 25.83
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "SMCI-20261228",
+   "track_only": true,
+   "plan": "tracked pm_break < 25.83: SMCI PUT scalp (pm -5.53%), weekly ~$26.0P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-SMCI-P-reclaim:entry",
+   "play_id": "20261228-scalp-SMCI-P-reclaim",
+   "symbol": "SMCI",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     26.64,
+     26.86
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 1.0,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0075,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 26.94,
+   "target_stock": 25.84,
+   "track_only": true,
+   "plan": "tracked level_reclaim put: fail at 26.75 (shelf 12-03h+1) zone 26.64-26.86, stk stop 26.94, tgt 25.84"
+  },
+  {
+   "id": "20261228-scalp-MSTR-P:entry",
+   "play_id": "20261228-scalp-MSTR-P",
+   "symbol": "MSTR",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "put",
+   "trigger": {
+    "type": "orb_low",
+    "minutes": 30
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "MSTR-20261228",
+   "plan": "ORB MSTR PUT scalp (pm -3.63%), weekly ~$64P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-MSTR-P-pmb:entry",
+   "play_id": "20261228-scalp-MSTR-P-pmb",
+   "symbol": "MSTR",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 62.51
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "MSTR-20261228",
+   "track_only": true,
+   "plan": "tracked pm_break < 62.51: MSTR PUT scalp (pm -3.63%), weekly ~$64P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-MSTR-P-reclaim:entry",
+   "play_id": "20261228-scalp-MSTR-P-reclaim",
+   "symbol": "MSTR",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     63.61,
+     64.13
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 1.0,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0075,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 64.32,
+   "target_stock": 62.52,
+   "track_only": true,
+   "plan": "tracked level_reclaim put: fail at 63.87 (shelf 12-11o+2) zone 63.61-64.13, stk stop 64.32, tgt 62.52"
+  },
+  {
+   "id": "20261228-scalp-MU-P:entry",
+   "play_id": "20261228-scalp-MU-P",
+   "symbol": "MU",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "put",
+   "trigger": {
+    "type": "orb_low",
+    "minutes": 30
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "MU-20261228",
+   "plan": "ORB MU PUT scalp (pm -3.29%), weekly ~$735P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-MU-P-pmb:entry",
+   "play_id": "20261228-scalp-MU-P-pmb",
+   "symbol": "MU",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 728.14
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "MU-20261228",
+   "track_only": true,
+   "plan": "tracked pm_break < 728.14: MU PUT scalp (pm -3.29%), weekly ~$735P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-MU-P-reclaim:entry",
+   "play_id": "20261228-scalp-MU-P-reclaim",
+   "symbol": "MU",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     736.4,
+     742.32
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 1.0,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0075,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 744.55,
+   "target_stock": 720.1,
+   "track_only": true,
+   "plan": "tracked level_reclaim put: fail at 739.36 (shelf 12-03o+4) zone 736.4-742.32, stk stop 744.55, tgt 720.1"
+  },
+  {
+   "id": "20261228-scalp-IONQ-P:entry",
+   "play_id": "20261228-scalp-IONQ-P",
+   "symbol": "IONQ",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "put",
+   "trigger": {
+    "type": "orb_low",
+    "minutes": 30
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "IONQ-20261228",
+   "plan": "ORB IONQ PUT scalp (pm -3.77%), weekly ~$30.0P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-IONQ-P-pmb:entry",
+   "play_id": "20261228-scalp-IONQ-P-pmb",
+   "symbol": "IONQ",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 29.43
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "IONQ-20261228",
+   "track_only": true,
+   "plan": "tracked pm_break < 29.43: IONQ PUT scalp (pm -3.77%), weekly ~$30.0P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-IONQ-P-reclaim:entry",
+   "play_id": "20261228-scalp-IONQ-P-reclaim",
+   "symbol": "IONQ",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     29.91,
+     30.15
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 1.0,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0075,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 30.24,
+   "target_stock": 29.25,
+   "track_only": true,
+   "plan": "tracked level_reclaim put: fail at 30.03 (shelf 12-10l+4) zone 29.91-30.15, stk stop 30.24, tgt 29.25"
+  },
+  {
+   "id": "20261228-scalp-HOOD-P:entry",
+   "play_id": "20261228-scalp-HOOD-P",
+   "symbol": "HOOD",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "put",
+   "trigger": {
+    "type": "orb_low",
+    "minutes": 30
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "HOOD-20261228",
+   "plan": "ORB HOOD PUT scalp (pm -3.03%), weekly ~$74P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-HOOD-P-pmb:entry",
+   "play_id": "20261228-scalp-HOOD-P-pmb",
+   "symbol": "HOOD",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 73.5
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "HOOD-20261228",
+   "track_only": true,
+   "plan": "tracked pm_break < 73.5: HOOD PUT scalp (pm -3.03%), weekly ~$74P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-HOOD-P-reclaim:entry",
+   "play_id": "20261228-scalp-HOOD-P-reclaim",
+   "symbol": "HOOD",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     75.05,
+     75.65
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 1.0,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0075,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 75.88,
+   "target_stock": 73.51,
+   "track_only": true,
+   "plan": "tracked level_reclaim put: fail at 75.35 (shelf 12-10h+2) zone 75.05-75.65, stk stop 75.88, tgt 73.51"
+  },
+  {
+   "id": "20261228-scalp-ARM-P:entry",
+   "play_id": "20261228-scalp-ARM-P",
+   "symbol": "ARM",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "put",
+   "trigger": {
+    "type": "orb_low",
+    "minutes": 30
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "ARM-20261228",
+   "plan": "ORB ARM PUT scalp (pm -3.45%), weekly ~$178P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-ARM-P-pmb:entry",
+   "play_id": "20261228-scalp-ARM-P-pmb",
+   "symbol": "ARM",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 176.19
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "ARM-20261228",
+   "track_only": true,
+   "plan": "tracked pm_break < 176.19: ARM PUT scalp (pm -3.45%), weekly ~$178P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-ARM-P-reclaim:entry",
+   "play_id": "20261228-scalp-ARM-P-reclaim",
+   "symbol": "ARM",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     181.04,
+     182.5
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 1.0,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0075,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 183.05,
+   "target_stock": 176.2,
+   "track_only": true,
+   "plan": "tracked level_reclaim put: fail at 181.77 (shelf 12-17l+2) zone 181.04-182.5, stk stop 183.05, tgt 176.2"
+  },
+  {
+   "id": "20261228-scalp-COIN-P:entry",
+   "play_id": "20261228-scalp-COIN-P",
+   "symbol": "COIN",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "put",
+   "trigger": {
+    "type": "orb_low",
+    "minutes": 30
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "COIN-20261228",
+   "plan": "ORB COIN PUT scalp (pm -3.31%), weekly ~$98P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-COIN-P-pmb:entry",
+   "play_id": "20261228-scalp-COIN-P-pmb",
+   "symbol": "COIN",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 96.68
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "COIN-20261228",
+   "track_only": true,
+   "plan": "tracked pm_break < 96.68: COIN PUT scalp (pm -3.31%), weekly ~$98P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-COIN-P-reclaim:entry",
+   "play_id": "20261228-scalp-COIN-P-reclaim",
+   "symbol": "COIN",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     98.48,
+     99.28
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 1.0,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0075,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 99.58,
+   "target_stock": 96.69,
+   "track_only": true,
+   "plan": "tracked level_reclaim put: fail at 98.88 (shelf 12-10l+6) zone 98.48-99.28, stk stop 99.58, tgt 96.69"
+  },
+  {
+   "id": "20261228-scalp-ORCL-P:entry",
+   "play_id": "20261228-scalp-ORCL-P",
+   "symbol": "ORCL",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "orb",
+   "direction": "put",
+   "trigger": {
+    "type": "orb_low",
+    "minutes": 30
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "ORCL-20261228",
+   "plan": "ORB ORCL PUT scalp (pm -2.82%), weekly ~$117P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-ORCL-P-pmb:entry",
+   "play_id": "20261228-scalp-ORCL-P-pmb",
+   "symbol": "ORCL",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "pm_break",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 115.47
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 0.8,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "pair": "ORCL-20261228",
+   "track_only": true,
+   "plan": "tracked pm_break < 115.47: ORCL PUT scalp (pm -2.82%), weekly ~$117P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
+  },
+  {
+   "id": "20261228-scalp-ORCL-P-reclaim:entry",
+   "play_id": "20261228-scalp-ORCL-P-reclaim",
+   "symbol": "ORCL",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-28",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     118.26,
+     119.2
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 1.0,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0075,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 119.56,
+   "target_stock": 115.48,
+   "track_only": true,
+   "plan": "tracked level_reclaim put: fail at 118.73 (shelf 12-18l+3) zone 118.26-119.2, stk stop 119.56, tgt 115.48"
   }
  ],
  "scan": {
