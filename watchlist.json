@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T16:12:00Z",
- "source": "hourly check 2026-12-28 11:05 ET",
+ "updated_at": "2026-12-28T17:10:00Z",
+ "source": "hourly check 2026-12-28 12:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -524,42 +524,6 @@
    "plan": "tracked pm_break < 25.83: SMCI PUT scalp (pm -5.53%), weekly ~$26.0P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
   },
   {
-   "id": "20261228-scalp-MSTR-P:entry",
-   "play_id": "20261228-scalp-MSTR-P",
-   "symbol": "MSTR",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 0.8,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "MSTR-20261228",
-   "plan": "ORB MSTR PUT scalp (pm -3.63%), weekly ~$64P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
    "id": "20261228-scalp-MU-P:entry",
    "play_id": "20261228-scalp-MU-P",
    "symbol": "MU",
@@ -639,42 +603,6 @@
    "target_stock": 29.25,
    "track_only": true,
    "plan": "tracked level_reclaim put: fail at 30.03 (shelf 12-10l+4) zone 29.91-30.15, stk stop 30.24, tgt 29.25"
-  },
-  {
-   "id": "20261228-scalp-HOOD-P:entry",
-   "play_id": "20261228-scalp-HOOD-P",
-   "symbol": "HOOD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 0.8,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "HOOD-20261228",
-   "plan": "ORB HOOD PUT scalp (pm -3.03%), weekly ~$74P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
   },
   {
    "id": "20261228-scalp-HOOD-P-pmb:entry",
