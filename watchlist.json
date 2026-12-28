@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T20:10:00Z",
- "source": "hourly check 2026-12-28 15:05 ET",
+ "updated_at": "2026-12-28T21:50:00Z",
+ "source": "evening run 2026-12-28",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -21,46 +21,6 @@
   "instrument": "options"
  },
  "watch": [
-  {
-   "id": "20261218-swing-GEN-C:entry",
-   "play_id": "20261218-swing-GEN-C",
-   "symbol": "GEN",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 33.08
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "GEN call (CIBR leader; breakout over 12-session base high 33.07), trigger > 33.08, stk stop 29.95, target 39.34; option stop -45% / x1.8; expiry by 01/29 (earnings 02/04)",
-   "stock_stop": 29.95,
-   "target_stock": 39.34,
-   "contract_rule": {
-    "dte": [
-     30,
-     37
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
   {
    "play_id": "20261214-swing-VZ-C",
    "symbol": "VZ",
@@ -288,7 +248,7 @@
     "type": "below",
     "price": 186.81
    },
-   "plan": "LYV 22 sh @186.81 (Alpaca), time stop (manual 25): session 18, +0.95R -> stock stop raised to breakeven 186.81 (bracket stop 175.60 stays); exit at session 20 (12/29 close) if still open"
+   "plan": "LYV 22 sh @186.81 (Alpaca), time stop (manual 25A): session 19/20, +0.77R; stock stop at breakeven 186.81 (bracket stop 175.60 stays until 25B deploys); exit at the 12/29 close if still open"
   },
   {
    "status": "active",
@@ -337,469 +297,6 @@
     "price": 59.1
    },
    "plan": "tracked KRE no_rvol short 72 @65.99, target 59.10"
-  },
-  {
-   "id": "20261228-scalp-SPY-P:entry",
-   "play_id": "20261228-scalp-SPY-P",
-   "symbol": "SPY",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 0.8,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "SPY-20261228",
-   "plan": "ORB SPY PUT scalp (pm -0.55%), weekly ~$735P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261228-scalp-QQQ-P:entry",
-   "play_id": "20261228-scalp-QQQ-P",
-   "symbol": "QQQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 0.8,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "QQQ-20261228",
-   "plan": "ORB QQQ PUT scalp (pm -0.74%), weekly ~$675P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261228-scalp-SMCI-P:entry",
-   "play_id": "20261228-scalp-SMCI-P",
-   "symbol": "SMCI",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 0.8,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "SMCI-20261228",
-   "plan": "ORB SMCI PUT scalp (pm -5.53%), weekly ~$26.0P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261228-scalp-SMCI-P-pmb:entry",
-   "play_id": "20261228-scalp-SMCI-P-pmb",
-   "symbol": "SMCI",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "put",
-   "trigger": {
-    "type": "below",
-    "price": 25.83
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 0.8,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "SMCI-20261228",
-   "track_only": true,
-   "plan": "tracked pm_break < 25.83: SMCI PUT scalp (pm -5.53%), weekly ~$26.0P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261228-scalp-MU-P:entry",
-   "play_id": "20261228-scalp-MU-P",
-   "symbol": "MU",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 0.8,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "MU-20261228",
-   "plan": "ORB MU PUT scalp (pm -3.29%), weekly ~$735P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261228-scalp-IONQ-P-reclaim:entry",
-   "play_id": "20261228-scalp-IONQ-P-reclaim",
-   "symbol": "IONQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     29.91,
-     30.15
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0075,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 30.24,
-   "target_stock": 29.25,
-   "track_only": true,
-   "plan": "tracked level_reclaim put: fail at 30.03 (shelf 12-10l+4) zone 29.91-30.15, stk stop 30.24, tgt 29.25"
-  },
-  {
-   "id": "20261228-scalp-HOOD-P-pmb:entry",
-   "play_id": "20261228-scalp-HOOD-P-pmb",
-   "symbol": "HOOD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "put",
-   "trigger": {
-    "type": "below",
-    "price": 73.5
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 0.8,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "HOOD-20261228",
-   "track_only": true,
-   "plan": "tracked pm_break < 73.5: HOOD PUT scalp (pm -3.03%), weekly ~$74P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261228-scalp-ARM-P:entry",
-   "play_id": "20261228-scalp-ARM-P",
-   "symbol": "ARM",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "put",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 0.8,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "ARM-20261228",
-   "plan": "ORB ARM PUT scalp (pm -3.45%), weekly ~$178P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261228-scalp-ARM-P-pmb:entry",
-   "play_id": "20261228-scalp-ARM-P-pmb",
-   "symbol": "ARM",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "put",
-   "trigger": {
-    "type": "below",
-    "price": 176.19
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 0.8,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "ARM-20261228",
-   "track_only": true,
-   "plan": "tracked pm_break < 176.19: ARM PUT scalp (pm -3.45%), weekly ~$178P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261228-scalp-ARM-P-reclaim:entry",
-   "play_id": "20261228-scalp-ARM-P-reclaim",
-   "symbol": "ARM",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     181.04,
-     182.5
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0075,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 183.05,
-   "target_stock": 176.2,
-   "track_only": true,
-   "plan": "tracked level_reclaim put: fail at 181.77 (shelf 12-17l+2) zone 181.04-182.5, stk stop 183.05, tgt 176.2"
-  },
-  {
-   "id": "20261228-scalp-COIN-P-pmb:entry",
-   "play_id": "20261228-scalp-COIN-P-pmb",
-   "symbol": "COIN",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "put",
-   "trigger": {
-    "type": "below",
-    "price": 96.68
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 0.8,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "COIN-20261228",
-   "track_only": true,
-   "plan": "tracked pm_break < 96.68: COIN PUT scalp (pm -3.31%), weekly ~$98P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261228-scalp-ORCL-P-reclaim:entry",
-   "play_id": "20261228-scalp-ORCL-P-reclaim",
-   "symbol": "ORCL",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-28",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     118.26,
-     119.2
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0075,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 119.56,
-   "target_stock": 115.48,
-   "track_only": true,
-   "plan": "tracked level_reclaim put: fail at 118.73 (shelf 12-18l+3) zone 118.26-119.2, stk stop 119.56, tgt 115.48"
   },
   {
    "play_id": "20261224-swing-S-C-no_rvol",
@@ -868,6 +365,150 @@
     "type": "above",
     "price": 39.63
    }
+  },
+  {
+   "id": "20261228-swing-PANW-C:entry",
+   "play_id": "20261228-swing-PANW-C",
+   "symbol": "PANW",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2027-01-05",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 506.92
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "PANW call (CIBR leader, individual leader; breakout over 6-session flag high 506.91 = 6-month high), trigger > 506.92, stk stop 478.33, target 564.10; option stop -45% / x1.8; dte 30-40 (earnings 02/16)",
+   "stock_stop": 478.33,
+   "target_stock": 564.1,
+   "contract_rule": {
+    "dte": [
+     30,
+     40
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "id": "20261228-swing-GEN-C:entry",
+   "play_id": "20261228-swing-GEN-C",
+   "symbol": "GEN",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2027-01-05",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 33.08
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "GEN call (CIBR leader; re-list: breakout over the 33.07 6-month high from a 5-session flag 31.86-32.99), trigger > 33.08, stk stop 31.79, target 35.66; option stop -45% / x1.8; expiry by 02/03 (earnings 02/04)",
+   "stock_stop": 31.79,
+   "target_stock": 35.66,
+   "contract_rule": {
+    "dte": [
+     30,
+     36
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "id": "20261222-swing-CHTR-C-no_rvol:stop",
+   "play_id": "20261222-swing-CHTR-C-no_rvol",
+   "symbol": "CHTR",
+   "kind": "stop",
+   "status": "active",
+   "module": "swing",
+   "setup": "pullback",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "below",
+    "price": 171.35
+   },
+   "plan": "tracked CHTR no_rvol 32 sh @178.51, stk stop 171.35 / tgt 192.68"
+  },
+  {
+   "id": "20261222-swing-CHTR-C-no_rvol:target",
+   "play_id": "20261222-swing-CHTR-C-no_rvol",
+   "symbol": "CHTR",
+   "kind": "target",
+   "status": "active",
+   "module": "swing",
+   "setup": "pullback",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 192.68
+   },
+   "plan": "tracked CHTR no_rvol 32 sh @178.51, stk stop 171.35 / tgt 192.68"
+  },
+  {
+   "id": "20261222-swing-TENB-C-no_rvol:stop",
+   "play_id": "20261222-swing-TENB-C-no_rvol",
+   "symbol": "TENB",
+   "kind": "stop",
+   "status": "active",
+   "module": "swing",
+   "setup": "pullback",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "below",
+    "price": 53.85
+   },
+   "plan": "tracked TENB no_rvol 129 sh @55.64, stk stop 53.85 / tgt 59.19"
+  },
+  {
+   "id": "20261222-swing-TENB-C-no_rvol:target",
+   "play_id": "20261222-swing-TENB-C-no_rvol",
+   "symbol": "TENB",
+   "kind": "target",
+   "status": "active",
+   "module": "swing",
+   "setup": "pullback",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 59.19
+   },
+   "plan": "tracked TENB no_rvol 129 sh @55.64, stk stop 53.85 / tgt 59.19"
   }
  ],
  "scan": {
