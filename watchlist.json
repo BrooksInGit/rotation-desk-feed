@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T17:10:00Z",
- "source": "hourly check 2026-12-28 12:05 ET",
+ "updated_at": "2026-12-28T18:10:00Z",
+ "source": "hourly check 2026-12-28 13:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -223,46 +223,6 @@
    "plan": "OKTA call (CIBR leader; breakout from 5-session flag 216.91-233.82 under the 6-month high 244.99), trigger > 233.82, stk stop 216.80, target 267.86; option stop -45% / x1.8; dte 30-60 (no earnings before 02/24)",
    "stock_stop": 216.8,
    "target_stock": 267.86,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
-  {
-   "id": "20261224-swing-S-C:entry",
-   "play_id": "20261224-swing-S-C",
-   "symbol": "S",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-31",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 35.01
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "S call (CIBR leader; breakout from 5-session flag 32.81-35.005 at the 6-month high, volume drying 20M->5M), trigger > 35.01, stk stop 32.70, target 39.63; option stop -45% / x1.8; dte 30-60 (no earnings before 02/24)",
-   "stock_stop": 32.7,
-   "target_stock": 39.63,
    "contract_rule": {
     "dte": [
      30,
@@ -840,6 +800,74 @@
    "target_stock": 115.48,
    "track_only": true,
    "plan": "tracked level_reclaim put: fail at 118.73 (shelf 12-18l+3) zone 118.26-119.2, stk stop 119.56, tgt 115.48"
+  },
+  {
+   "play_id": "20261224-swing-S-C-no_rvol",
+   "symbol": "S",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "track_only": true,
+   "option_symbol": "S270219C00035000",
+   "plan": "tracked S no_rvol 1x S 02/19 $35C @2.96, opt stop 1.63 / tgt 5.33; shares 101 @35.02, stk stop 32.70 / tgt 39.63",
+   "id": "20261224-swing-S-C-no_rvol:option_stop",
+   "kind": "option_stop",
+   "trigger": {
+    "type": "below",
+    "price": 1.63
+   }
+  },
+  {
+   "play_id": "20261224-swing-S-C-no_rvol",
+   "symbol": "S",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "track_only": true,
+   "option_symbol": "S270219C00035000",
+   "plan": "tracked S no_rvol 1x S 02/19 $35C @2.96, opt stop 1.63 / tgt 5.33; shares 101 @35.02, stk stop 32.70 / tgt 39.63",
+   "id": "20261224-swing-S-C-no_rvol:option_target",
+   "kind": "option_target",
+   "trigger": {
+    "type": "above",
+    "price": 5.33
+   }
+  },
+  {
+   "play_id": "20261224-swing-S-C-no_rvol",
+   "symbol": "S",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "track_only": true,
+   "option_symbol": "S270219C00035000",
+   "plan": "tracked S no_rvol 1x S 02/19 $35C @2.96, opt stop 1.63 / tgt 5.33; shares 101 @35.02, stk stop 32.70 / tgt 39.63",
+   "id": "20261224-swing-S-C-no_rvol:stop",
+   "kind": "stop",
+   "trigger": {
+    "type": "below",
+    "price": 32.7
+   }
+  },
+  {
+   "play_id": "20261224-swing-S-C-no_rvol",
+   "symbol": "S",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "track_only": true,
+   "option_symbol": "S270219C00035000",
+   "plan": "tracked S no_rvol 1x S 02/19 $35C @2.96, opt stop 1.63 / tgt 5.33; shares 101 @35.02, stk stop 32.70 / tgt 39.63",
+   "id": "20261224-swing-S-C-no_rvol:target",
+   "kind": "target",
+   "trigger": {
+    "type": "above",
+    "price": 39.63
+   }
   }
  ],
  "scan": {
