@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T15:12:00Z",
- "source": "hourly check 2026-12-29 10:05",
+ "updated_at": "2026-12-29T16:12:00Z",
+ "source": "hourly check 2026-12-29 11:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -327,46 +327,6 @@
    }
   },
   {
-   "id": "20261228-swing-GEN-C:entry",
-   "play_id": "20261228-swing-GEN-C",
-   "symbol": "GEN",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2027-01-05",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 33.08
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "GEN call (CIBR leader; re-list: breakout over the 33.07 6-month high from a 5-session flag 31.86-32.99), trigger > 33.08, stk stop 31.79, target 35.66; option stop -45% / x1.8; expiry by 02/03 (earnings 02/04)",
-   "stock_stop": 31.79,
-   "target_stock": 35.66,
-   "contract_rule": {
-    "dte": [
-     30,
-     36
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
-  {
    "id": "20261222-swing-CHTR-C-no_rvol:stop",
    "play_id": "20261222-swing-CHTR-C-no_rvol",
    "symbol": "CHTR",
@@ -598,51 +558,6 @@
    "plan": "tracked pm_break < 57.31: INTC PUT scalp (pm -1.63%), weekly ~$57P via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
   },
   {
-   "id": "20261229-scalp-INTC-P-reclaim:entry",
-   "play_id": "20261229-scalp-INTC-P-reclaim",
-   "symbol": "INTC",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-29",
-   "module": "scalp",
-   "setup": "level_reclaim",
-   "direction": "put",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     57.95,
-     58.41
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 1.0,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0075,
-    "vwap": "below"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "stock_stop": 58.59,
-   "target_stock": 56.67,
-   "track_only": true,
-   "plan": "tracked level_reclaim put: fail at 58.18 (shelf 12-24h/12-21o) zone 57.95-58.41, stk stop 58.59, tgt 56.67"
-  },
-  {
    "id": "20261229-scalp-MU-P-reclaim:entry",
    "play_id": "20261229-scalp-MU-P-reclaim",
    "symbol": "MU",
@@ -733,6 +648,47 @@
    "track_only": true,
    "plan": "tracked level_reclaim put (intraday find): fail at 112.08 (gap fill) zone 111.63-112.53, stk stop 112.87, tgt 108.80",
    "armed_after": "2026-12-29T15:10:00Z"
+  },
+  {
+   "id": "20261229-swing-AKAM-C:entry",
+   "play_id": "20261229-swing-AKAM-C",
+   "symbol": "AKAM",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2027-01-06",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 121.45
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "AKAM swing breakout > 121.45 (5-session flag high); contract by rule dte 30-51 (earnings 02/18), share fallback; stk stop 115.55 / target 133.25; risk 1% of equity",
+   "stock_stop": 115.55,
+   "target_stock": 133.25,
+   "contract_rule": {
+    "dte": [
+     30,
+     51
+    ],
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "max_spread_pct": 0.08
+   },
+   "armed_after": "2026-12-29T16:12:00Z"
   }
  ],
  "scan": {
