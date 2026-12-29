@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T14:00:00Z",
- "source": "pre-market brief 2026-12-29",
+ "updated_at": "2026-12-29T15:12:00Z",
+ "source": "hourly check 2026-12-29 10:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -151,46 +151,6 @@
     "dte": [
      30,
      45
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
-  {
-   "id": "20261224-swing-OKTA-C:entry",
-   "play_id": "20261224-swing-OKTA-C",
-   "symbol": "OKTA",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-31",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 233.82
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "OKTA call (CIBR leader; breakout from 5-session flag 216.91-233.82 under the 6-month high 244.99), trigger > 233.82, stk stop 216.80, target 267.86; option stop -45% / x1.8; dte 30-60 (no earnings before 02/24)",
-   "stock_stop": 216.8,
-   "target_stock": 267.86,
-   "contract_rule": {
-    "dte": [
-     30,
-     60
-    ],
-    "delta": [
-     0.4,
-     0.7
     ],
     "max_spread_pct": 0.08
    }
@@ -367,46 +327,6 @@
    }
   },
   {
-   "id": "20261228-swing-PANW-C:entry",
-   "play_id": "20261228-swing-PANW-C",
-   "symbol": "PANW",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2027-01-05",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 506.92
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "PANW call (CIBR leader, individual leader; breakout over 6-session flag high 506.91 = 6-month high), trigger > 506.92, stk stop 478.33, target 564.10; option stop -45% / x1.8; dte 30-40 (earnings 02/16)",
-   "stock_stop": 478.33,
-   "target_stock": 564.1,
-   "contract_rule": {
-    "dte": [
-     30,
-     40
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
-  {
    "id": "20261228-swing-GEN-C:entry",
    "play_id": "20261228-swing-GEN-C",
    "symbol": "GEN",
@@ -477,111 +397,6 @@
     "price": 192.68
    },
    "plan": "tracked CHTR no_rvol 32 sh @178.51, stk stop 171.35 / tgt 192.68"
-  },
-  {
-   "id": "20261222-swing-TENB-C-no_rvol:stop",
-   "play_id": "20261222-swing-TENB-C-no_rvol",
-   "symbol": "TENB",
-   "kind": "stop",
-   "status": "active",
-   "module": "swing",
-   "setup": "pullback",
-   "direction": "call",
-   "track_only": true,
-   "trigger": {
-    "type": "below",
-    "price": 53.85
-   },
-   "plan": "tracked TENB no_rvol 129 sh @55.64, stk stop 53.85 / tgt 59.19"
-  },
-  {
-   "id": "20261222-swing-TENB-C-no_rvol:target",
-   "play_id": "20261222-swing-TENB-C-no_rvol",
-   "symbol": "TENB",
-   "kind": "target",
-   "status": "active",
-   "module": "swing",
-   "setup": "pullback",
-   "direction": "call",
-   "track_only": true,
-   "trigger": {
-    "type": "above",
-    "price": 59.19
-   },
-   "plan": "tracked TENB no_rvol 129 sh @55.64, stk stop 53.85 / tgt 59.19"
-  },
-  {
-   "id": "20261229-scalp-IONQ-C:entry",
-   "play_id": "20261229-scalp-IONQ-C",
-   "symbol": "IONQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-29",
-   "module": "scalp",
-   "setup": "orb",
-   "direction": "call",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 0.8,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "IONQ-20261229",
-   "plan": "ORB IONQ CALL scalp (pm +7.37%), weekly ~$32C via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261229-scalp-IONQ-C-pmb:entry",
-   "play_id": "20261229-scalp-IONQ-C-pmb",
-   "symbol": "IONQ",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-29",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 31.81
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 0.8,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "IONQ-20261229",
-   "track_only": true,
-   "plan": "tracked pm_break > 31.81: IONQ CALL scalp (pm +7.37%), weekly ~$32C via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
   },
   {
    "id": "20261229-scalp-IONQ-C-reclaim:entry",
@@ -663,43 +478,6 @@
    },
    "pair": "CRWD-20261229",
    "plan": "ORB CRWD CALL scalp (pm +1.65%), weekly ~$265C via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
-  },
-  {
-   "id": "20261229-scalp-CRWD-C-pmb:entry",
-   "play_id": "20261229-scalp-CRWD-C-pmb",
-   "symbol": "CRWD",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-29",
-   "module": "scalp",
-   "setup": "pm_break",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 264.98
-   },
-   "confirmation": {
-    "max_extension_pct": 0.01,
-    "max_vwap_dist_pct": 0.005,
-    "rvol_min": 0.8,
-    "skip_first_minutes": 5,
-    "spy_block_pct": 0.0,
-    "vwap": "above"
-   },
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "pair": "CRWD-20261229",
-   "track_only": true,
-   "plan": "tracked pm_break > 264.98: CRWD CALL scalp (pm +1.65%), weekly ~$265C via contract_rule; option stop -28% / x1.8, stk stop 1%, 2R, 15:05 close"
   },
   {
    "id": "20261229-scalp-CRWD-C-reclaim:entry",
@@ -863,6 +641,98 @@
    "target_stock": 56.67,
    "track_only": true,
    "plan": "tracked level_reclaim put: fail at 58.18 (shelf 12-24h/12-21o) zone 57.95-58.41, stk stop 58.59, tgt 56.67"
+  },
+  {
+   "id": "20261229-scalp-MU-P-reclaim:entry",
+   "play_id": "20261229-scalp-MU-P-reclaim",
+   "symbol": "MU",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-29",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     749.87,
+     755.89
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 1.0,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0075,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 758.16,
+   "target_stock": 729.0,
+   "track_only": true,
+   "plan": "tracked level_reclaim put (intraday find): fail at 752.88 (12/28 high) zone 749.87-755.89, stk stop 758.16, tgt 729.00",
+   "armed_after": "2026-12-29T15:10:00Z"
+  },
+  {
+   "id": "20261229-scalp-RDDT-P-reclaim:entry",
+   "play_id": "20261229-scalp-RDDT-P-reclaim",
+   "symbol": "RDDT",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-29",
+   "module": "scalp",
+   "setup": "level_reclaim",
+   "direction": "put",
+   "trigger": {
+    "type": "reclaim_below",
+    "zone": [
+     111.63,
+     112.53
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "max_extension_pct": 0.01,
+    "max_vwap_dist_pct": 0.005,
+    "rvol_min": 1.0,
+    "skip_first_minutes": 5,
+    "spy_block_pct": 0.0075,
+    "vwap": "below"
+   },
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "stock_stop": 112.87,
+   "target_stock": 108.8,
+   "track_only": true,
+   "plan": "tracked level_reclaim put (intraday find): fail at 112.08 (gap fill) zone 111.63-112.53, stk stop 112.87, tgt 108.80",
+   "armed_after": "2026-12-29T15:10:00Z"
   }
  ],
  "scan": {
