@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T18:10:00Z",
- "source": "hourly check 2026-12-29 13:05",
+ "updated_at": "2026-12-29T19:10:00Z",
+ "source": "hourly check 2026-12-29 14:05",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -576,47 +576,6 @@
    "track_only": true,
    "plan": "tracked level_reclaim put (intraday find): fail at 112.08 (gap fill) zone 111.63-112.53, stk stop 112.87, tgt 108.80",
    "armed_after": "2026-12-29T15:10:00Z"
-  },
-  {
-   "id": "20261229-swing-AKAM-C:entry",
-   "play_id": "20261229-swing-AKAM-C",
-   "symbol": "AKAM",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2027-01-06",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "trigger": {
-    "type": "above",
-    "price": 121.45
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "AKAM swing breakout > 121.45 (5-session flag high); contract by rule dte 30-51 (earnings 02/18), share fallback; stk stop 115.55 / target 133.25; risk 1% of equity",
-   "stock_stop": 115.55,
-   "target_stock": 133.25,
-   "contract_rule": {
-    "dte": [
-     30,
-     51
-    ],
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "max_spread_pct": 0.08
-   },
-   "armed_after": "2026-12-29T16:12:00Z"
   }
  ],
  "scan": {
