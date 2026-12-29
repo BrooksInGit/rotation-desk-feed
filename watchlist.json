@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T20:10:00Z",
- "source": "hourly check 2026-12-29 15:05",
+ "updated_at": "2026-12-29T21:45:00Z",
+ "source": "evening scan 2026-12-29",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -206,25 +206,9 @@
    "kind": "stop",
    "trigger": {
     "type": "below",
-    "price": 186.81
+    "price": 194.38
    },
-   "plan": "LYV 22 sh @186.81 (Alpaca), time stop (manual 25A): session 19/20, +0.77R; stock stop at breakeven 186.81 (bracket stop 175.60 stays until 25B deploys); exit at the 12/29 close if still open"
-  },
-  {
-   "status": "active",
-   "module": "swing",
-   "setup": "breakout",
-   "direction": "call",
-   "id": "20261130-swing-LYV-C-no_rvol:stop",
-   "play_id": "20261130-swing-LYV-C-no_rvol",
-   "symbol": "LYV",
-   "kind": "stop",
-   "track_only": true,
-   "trigger": {
-    "type": "below",
-    "price": 185.3
-   },
-   "plan": "tracked LYV no_rvol 25 sh @185.30, time stop (manual 25): stop raised to breakeven 185.30"
+   "plan": "LYV 22 sh @186.81 (Alpaca): manual 25A time stop at session 20 (12/29, +0.68R) - exit at the 12/29 close 194.38; stop/target straddle the close so the next trade exits (needs executor fix 25B; Alpaca bracket stop is still 175.60)"
   },
   {
    "status": "active",
@@ -357,6 +341,197 @@
     "price": 192.68
    },
    "plan": "tracked CHTR no_rvol 32 sh @178.51, stk stop 171.35 / tgt 192.68"
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "id": "20261130-swing-LYV-C:target",
+   "play_id": "20261130-swing-LYV-C",
+   "symbol": "LYV",
+   "kind": "target",
+   "trigger": {
+    "type": "above",
+    "price": 194.39
+   },
+   "plan": "LYV 22 sh @186.81 (Alpaca): manual 25A time-stop exit at the 12/29 close (other side of the straddle; replaces the 204.28 target)"
+  },
+  {
+   "id": "20261228-swing-GEN-C-no_rvol:stop",
+   "play_id": "20261228-swing-GEN-C-no_rvol",
+   "symbol": "GEN",
+   "kind": "stop",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "below",
+    "price": 31.79
+   },
+   "plan": "tracked GEN no_rvol 180 sh @33.09, stk stop 31.79 / tgt 35.66"
+  },
+  {
+   "id": "20261228-swing-GEN-C-no_rvol:target",
+   "play_id": "20261228-swing-GEN-C-no_rvol",
+   "symbol": "GEN",
+   "kind": "target",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 35.66
+   },
+   "plan": "tracked GEN no_rvol 180 sh @33.09, stk stop 31.79 / tgt 35.66"
+  },
+  {
+   "id": "20261229-swing-AKAM-C-no_rvol:stop",
+   "play_id": "20261229-swing-AKAM-C-no_rvol",
+   "symbol": "AKAM",
+   "kind": "stop",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "below",
+    "price": 115.55
+   },
+   "plan": "tracked AKAM no_rvol 39 sh @121.48, stk stop 115.55 / tgt 133.25"
+  },
+  {
+   "id": "20261229-swing-AKAM-C-no_rvol:target",
+   "play_id": "20261229-swing-AKAM-C-no_rvol",
+   "symbol": "AKAM",
+   "kind": "target",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 133.25
+   },
+   "plan": "tracked AKAM no_rvol 39 sh @121.48, stk stop 115.55 / tgt 133.25"
+  },
+  {
+   "id": "20261229-swing-NET-C:entry",
+   "play_id": "20261229-swing-NET-C",
+   "symbol": "NET",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2027-01-06",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 403.27
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "NET call (CIBR leader; breakout of 6-session flag 377.85-400.31, today hi 403.26), trigger > 403.27, stk stop 377.84, target 454.13; option stop -45% / x1.8; dte 30-34 (earnings 2027-02-09 pm tentative)",
+   "stock_stop": 377.84,
+   "target_stock": 454.13,
+   "contract_rule": {
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "dte": [
+     30,
+     34
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "id": "20261229-swing-AVGO-C:entry",
+   "play_id": "20261229-swing-AVGO-C",
+   "symbol": "AVGO",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2027-01-06",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 405.66
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5
+   },
+   "plan": "AVGO call (individual leader, RS near 63d high; breakout of 6-session flag 378.66-404.65, today hi 405.65), trigger > 405.66, stk stop 378.65, target 459.68; option stop -45% / x1.8; dte 30-60 (no earnings before 03/01 on RH calendar)",
+   "stock_stop": 378.65,
+   "target_stock": 459.68,
+   "contract_rule": {
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "dte": [
+     30,
+     60
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "id": "20261229-swing-PLTR-C:entry",
+   "play_id": "20261229-swing-PLTR-C",
+   "symbol": "PLTR",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2027-01-06",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 210.98
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5
+   },
+   "plan": "PLTR call (individual leader, RS near 63d high; 6-session flag 202.00-210.97 under the 212.94 6-month high), trigger > 210.98, stk stop 201.99, target 228.96; option stop -45% / x1.8; dte 30-31 (earnings 2027-02-01 pm tentative; later triggers fall back to shares)",
+   "stock_stop": 201.99,
+   "target_stock": 228.96,
+   "contract_rule": {
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "dte": [
+     30,
+     31
+    ],
+    "max_spread_pct": 0.08
+   }
   }
  ],
  "scan": {
