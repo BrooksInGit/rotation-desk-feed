@@ -1,1844 +1,1844 @@
 {
-  "updated_at": "2026-12-30T19:10:00Z",
-  "source": "hourly check 2026-12-30 14:05 ET",
-  "slippage_frac": 0.25,
-  "exit_rules": {
-    "scalp": {
-      "option_stop_pct": 0.28,
-      "option_target_mult": 1.8,
-      "stock_stop_pct": 0.01,
-      "stock_target_r": 2.0
-    },
-    "swing": {
-      "option_stop_pct": 0.45,
-      "option_target_mult": 1.8,
-      "stock_stop_pct": 0.03,
-      "stock_target_r": 2.0
-    }
+ "updated_at": "2026-12-30T20:10:00Z",
+ "source": "hourly check 2026-12-30 15:05 ET",
+ "slippage_frac": 0.25,
+ "exit_rules": {
+  "scalp": {
+   "option_stop_pct": 0.28,
+   "option_target_mult": 1.8,
+   "stock_stop_pct": 0.01,
+   "stock_target_r": 2.0
   },
-  "execution": {
-    "max_positions": 999,
-    "instrument": "options"
-  },
-  "watch": [
-    {
-      "play_id": "20261214-swing-VZ-C",
-      "symbol": "VZ",
-      "status": "active",
-      "module": "swing",
-      "setup": "breakout",
-      "direction": "call",
-      "id": "20261214-swing-VZ-C:option_stop",
-      "kind": "option_stop",
-      "trigger": {
-        "type": "below",
-        "price": 1.76
-      },
-      "option_symbol": "VZ270129C00049000",
-      "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 1.76 (breakeven, raised 12/24 at +54%) / tgt 3.11, stk stop 47.15 / tgt 54.38"
-    },
-    {
-      "play_id": "20261214-swing-VZ-C",
-      "symbol": "VZ",
-      "status": "active",
-      "module": "swing",
-      "setup": "breakout",
-      "direction": "call",
-      "id": "20261214-swing-VZ-C:option_target",
-      "kind": "option_target",
-      "trigger": {
-        "type": "above",
-        "price": 3.11
-      },
-      "option_symbol": "VZ270129C00049000",
-      "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 1.76 (breakeven, raised 12/24 at +54%) / tgt 3.11, stk stop 47.15 / tgt 54.38"
-    },
-    {
-      "play_id": "20261214-swing-VZ-C",
-      "symbol": "VZ",
-      "status": "active",
-      "module": "swing",
-      "setup": "breakout",
-      "direction": "call",
-      "id": "20261214-swing-VZ-C:stop",
-      "kind": "stop",
-      "trigger": {
-        "type": "below",
-        "price": 47.15
-      },
-      "option_symbol": "VZ270129C00049000",
-      "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 1.76 (breakeven, raised 12/24 at +54%) / tgt 3.11, stk stop 47.15 / tgt 54.38"
-    },
-    {
-      "play_id": "20261214-swing-VZ-C",
-      "symbol": "VZ",
-      "status": "active",
-      "module": "swing",
-      "setup": "breakout",
-      "direction": "call",
-      "id": "20261214-swing-VZ-C:target",
-      "kind": "target",
-      "trigger": {
-        "type": "above",
-        "price": 54.38
-      },
-      "option_symbol": "VZ270129C00049000",
-      "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 1.76 (breakeven, raised 12/24 at +54%) / tgt 3.11, stk stop 47.15 / tgt 54.38"
-    },
-    {
-      "play_id": "20261218-swing-AMZN-C",
-      "symbol": "AMZN",
-      "status": "active",
-      "module": "swing",
-      "setup": "breakout",
-      "direction": "call",
-      "plan": "AMZN 4 sh @269.32 (Alpaca partial fill; bracket legs canceled), stk stop 245.40 / tgt 310.23",
-      "id": "20261218-swing-AMZN-C:stop",
-      "kind": "stop",
-      "trigger": {
-        "type": "below",
-        "price": 245.4
-      }
-    },
-    {
-      "play_id": "20261218-swing-AMZN-C",
-      "symbol": "AMZN",
-      "status": "active",
-      "module": "swing",
-      "setup": "breakout",
-      "direction": "call",
-      "plan": "AMZN 4 sh @269.32 (Alpaca partial fill; bracket legs canceled), stk stop 245.40 / tgt 310.23",
-      "id": "20261218-swing-AMZN-C:target",
-      "kind": "target",
-      "trigger": {
-        "type": "above",
-        "price": 310.23
-      }
-    },
-    {
-      "id": "20261222-swing-BLDR-P:entry",
-      "play_id": "20261222-swing-BLDR-P",
-      "symbol": "BLDR",
-      "kind": "entry",
-      "status": "active",
-      "expires": "2026-12-30",
-      "module": "swing",
-      "setup": "breakdown",
-      "direction": "put",
-      "trigger": {
-        "type": "below",
-        "price": 45.44
-      },
-      "confirmation": {
-        "rvol_min": 0.8,
-        "vwap": "below",
-        "max_extension_pct": 0.025,
-        "spy_block_pct": 0.0075,
-        "skip_first_minutes": 5,
-        "rs_exempt": {
-          "min_move_pct": 0.01,
-          "hard_block_pct": 0.015
-        }
-      },
-      "plan": "BLDR put (XHB laggard; breakdown), trigger < 45.44, stk stop 48.15, target 40.02; option stop -45% / x1.8; dte 30-45 (Earnings 2027-02-16 am (RH tentative))",
-      "stock_stop": 48.15,
-      "target_stock": 40.02,
-      "contract_rule": {
-        "delta": [
-          0.4,
-          0.7
-        ],
-        "dte": [
-          30,
-          45
-        ],
-        "max_spread_pct": 0.08
-      }
-    },
-    {
-      "status": "active",
-      "module": "swing",
-      "setup": "breakout",
-      "direction": "call",
-      "id": "20261130-swing-LYV-C:stop",
-      "play_id": "20261130-swing-LYV-C",
-      "symbol": "LYV",
-      "kind": "stop",
-      "trigger": {
-        "type": "below",
-        "price": 194.38
-      },
-      "plan": "LYV 22 sh @186.81 (Alpaca): manual 25A time stop at session 20 (12/29, +0.68R) - exit at the 12/29 close 194.38; stop/target straddle the close so the next trade exits (needs executor fix 25B; Alpaca bracket stop is still 175.60)"
-    },
-    {
-      "status": "active",
-      "module": "swing",
-      "setup": "breakdown",
-      "direction": "put",
-      "id": "20261203-swing-KRE-P-no_rvol:stop",
-      "play_id": "20261203-swing-KRE-P-no_rvol",
-      "symbol": "KRE",
-      "kind": "stop",
-      "track_only": true,
-      "trigger": {
-        "type": "above",
-        "price": 65.99
-      },
-      "plan": "tracked KRE no_rvol short 72 @65.99, time stop (manual 25): stop lowered to breakeven 65.99 (target 59.10 kept)"
-    },
-    {
-      "status": "active",
-      "module": "swing",
-      "setup": "breakdown",
-      "direction": "put",
-      "id": "20261203-swing-KRE-P-no_rvol:target",
-      "play_id": "20261203-swing-KRE-P-no_rvol",
-      "symbol": "KRE",
-      "kind": "target",
-      "track_only": true,
-      "trigger": {
-        "type": "below",
-        "price": 59.1
-      },
-      "plan": "tracked KRE no_rvol short 72 @65.99, target 59.10"
-    },
-    {
-      "id": "20261222-swing-CHTR-C-no_rvol:stop",
-      "play_id": "20261222-swing-CHTR-C-no_rvol",
-      "symbol": "CHTR",
-      "kind": "stop",
-      "status": "active",
-      "module": "swing",
-      "setup": "pullback",
-      "direction": "call",
-      "track_only": true,
-      "trigger": {
-        "type": "below",
-        "price": 171.35
-      },
-      "plan": "tracked CHTR no_rvol 32 sh @178.51, stk stop 171.35 / tgt 192.68"
-    },
-    {
-      "id": "20261222-swing-CHTR-C-no_rvol:target",
-      "play_id": "20261222-swing-CHTR-C-no_rvol",
-      "symbol": "CHTR",
-      "kind": "target",
-      "status": "active",
-      "module": "swing",
-      "setup": "pullback",
-      "direction": "call",
-      "track_only": true,
-      "trigger": {
-        "type": "above",
-        "price": 192.68
-      },
-      "plan": "tracked CHTR no_rvol 32 sh @178.51, stk stop 171.35 / tgt 192.68"
-    },
-    {
-      "status": "active",
-      "module": "swing",
-      "setup": "breakout",
-      "direction": "call",
-      "id": "20261130-swing-LYV-C:target",
-      "play_id": "20261130-swing-LYV-C",
-      "symbol": "LYV",
-      "kind": "target",
-      "trigger": {
-        "type": "above",
-        "price": 194.39
-      },
-      "plan": "LYV 22 sh @186.81 (Alpaca): manual 25A time-stop exit at the 12/29 close (other side of the straddle; replaces the 204.28 target)"
-    },
-    {
-      "id": "20261228-swing-GEN-C-no_rvol:stop",
-      "play_id": "20261228-swing-GEN-C-no_rvol",
-      "symbol": "GEN",
-      "kind": "stop",
-      "status": "active",
-      "module": "swing",
-      "setup": "breakout",
-      "direction": "call",
-      "track_only": true,
-      "trigger": {
-        "type": "below",
-        "price": 31.79
-      },
-      "plan": "tracked GEN no_rvol 180 sh @33.09, stk stop 31.79 / tgt 35.66"
-    },
-    {
-      "id": "20261228-swing-GEN-C-no_rvol:target",
-      "play_id": "20261228-swing-GEN-C-no_rvol",
-      "symbol": "GEN",
-      "kind": "target",
-      "status": "active",
-      "module": "swing",
-      "setup": "breakout",
-      "direction": "call",
-      "track_only": true,
-      "trigger": {
-        "type": "above",
-        "price": 35.66
-      },
-      "plan": "tracked GEN no_rvol 180 sh @33.09, stk stop 31.79 / tgt 35.66"
-    },
-    {
-      "id": "20261229-swing-AKAM-C-no_rvol:stop",
-      "play_id": "20261229-swing-AKAM-C-no_rvol",
-      "symbol": "AKAM",
-      "kind": "stop",
-      "status": "active",
-      "module": "swing",
-      "setup": "breakout",
-      "direction": "call",
-      "track_only": true,
-      "trigger": {
-        "type": "below",
-        "price": 115.55
-      },
-      "plan": "tracked AKAM no_rvol 39 sh @121.48, stk stop 115.55 / tgt 133.25"
-    },
-    {
-      "id": "20261229-swing-AKAM-C-no_rvol:target",
-      "play_id": "20261229-swing-AKAM-C-no_rvol",
-      "symbol": "AKAM",
-      "kind": "target",
-      "status": "active",
-      "module": "swing",
-      "setup": "breakout",
-      "direction": "call",
-      "track_only": true,
-      "trigger": {
-        "type": "above",
-        "price": 133.25
-      },
-      "plan": "tracked AKAM no_rvol 39 sh @121.48, stk stop 115.55 / tgt 133.25"
-    },
-    {
-      "id": "20261229-swing-AVGO-C:entry",
-      "play_id": "20261229-swing-AVGO-C",
-      "symbol": "AVGO",
-      "kind": "entry",
-      "status": "active",
-      "expires": "2027-01-06",
-      "module": "swing",
-      "setup": "breakout",
-      "direction": "call",
-      "trigger": {
-        "type": "above",
-        "price": 405.66
-      },
-      "confirmation": {
-        "rvol_min": 0.8,
-        "vwap": "above",
-        "max_extension_pct": 0.025,
-        "spy_block_pct": 0.0075,
-        "skip_first_minutes": 5
-      },
-      "plan": "AVGO call (individual leader, RS near 63d high; breakout of 6-session flag 378.66-404.65, today hi 405.65), trigger > 405.66, stk stop 378.65, target 459.68; option stop -45% / x1.8; dte 30-60 (no earnings before 03/01 on RH calendar)",
-      "stock_stop": 378.65,
-      "target_stock": 459.68,
-      "contract_rule": {
-        "delta": [
-          0.4,
-          0.7
-        ],
-        "dte": [
-          30,
-          60
-        ],
-        "max_spread_pct": 0.08
-      }
-    },
-    {
-      "symbol": "MSTR",
-      "status": "active",
-      "expires": "2026-12-30",
-      "module": "scalp",
-      "direction": "call",
-      "contract_rule": {
-        "dte": [
-          0,
-          7
-        ],
-        "delta": [
-          0.4,
-          0.6
-        ],
-        "max_spread_pct": 0.05
-      },
-      "id": "20261230-scalp-MSTR-C-orb:entry",
-      "play_id": "20261230-scalp-MSTR-C-orb",
-      "kind": "entry",
-      "setup": "orb",
-      "trigger": {
-        "type": "orb_high",
-        "minutes": 30
-      },
-      "confirmation": {
-        "rvol_min": 0.8,
-        "vwap": "above",
-        "max_extension_pct": 0.01,
-        "spy_block_pct": 0.0,
-        "skip_first_minutes": 5,
-        "max_vwap_dist_pct": 0.005
-      },
-      "pair": "MSTR-20261230",
-      "plan": "desk orb MSTR CALL (PM +1.7%), > 30-min opening-range high; likely 12/31 $64C; stk stop 1% / 2R; opt -28% / x1.8"
-    }
-  ],
-  "scan": {
-    "symbols": [
-      {
-        "symbol": "SPY",
-        "index": true
-      },
-      {
-        "symbol": "QQQ",
-        "index": true
-      },
-      {
-        "symbol": "ARKK",
-        "etf": true
-      },
-      {
-        "symbol": "TSLA",
-        "group": "ARKK",
-        "lane": true
-      },
-      {
-        "symbol": "COIN",
-        "group": "ARKK",
-        "lane": true
-      },
-      {
-        "symbol": "HOOD",
-        "group": "ARKK",
-        "lane": true
-      },
-      {
-        "symbol": "PLTR",
-        "group": "ARKK",
-        "lane": true
-      },
-      {
-        "symbol": "SHOP",
-        "group": "ARKK",
-        "lane": true
-      },
-      {
-        "symbol": "RBLX",
-        "group": "ARKK"
-      },
-      {
-        "symbol": "CRSP",
-        "group": "ARKK"
-      },
-      {
-        "symbol": "TEM",
-        "group": "ARKK"
-      },
-      {
-        "symbol": "AMD",
-        "group": "ARKK",
-        "lane": true
-      },
-      {
-        "symbol": "BEAM",
-        "group": "ARKK"
-      },
-      {
-        "symbol": "PATH",
-        "group": "ARKK"
-      },
-      {
-        "symbol": "DKNG",
-        "group": "ARKK"
-      },
-      {
-        "symbol": "TWLO",
-        "group": "ARKK"
-      },
-      {
-        "symbol": "CIBR",
-        "etf": true
-      },
-      {
-        "symbol": "PANW",
-        "group": "CIBR",
-        "lane": true
-      },
-      {
-        "symbol": "CRWD",
-        "group": "CIBR",
-        "lane": true
-      },
-      {
-        "symbol": "FTNT",
-        "group": "CIBR"
-      },
-      {
-        "symbol": "ZS",
-        "group": "CIBR"
-      },
-      {
-        "symbol": "NET",
-        "group": "CIBR"
-      },
-      {
-        "symbol": "OKTA",
-        "group": "CIBR"
-      },
-      {
-        "symbol": "CYBR",
-        "group": "CIBR"
-      },
-      {
-        "symbol": "S",
-        "group": "CIBR"
-      },
-      {
-        "symbol": "CHKP",
-        "group": "CIBR"
-      },
-      {
-        "symbol": "QLYS",
-        "group": "CIBR"
-      },
-      {
-        "symbol": "TENB",
-        "group": "CIBR"
-      },
-      {
-        "symbol": "RPD",
-        "group": "CIBR"
-      },
-      {
-        "symbol": "AKAM",
-        "group": "CIBR"
-      },
-      {
-        "symbol": "GEN",
-        "group": "CIBR"
-      },
-      {
-        "symbol": "VRNS",
-        "group": "CIBR"
-      },
-      {
-        "symbol": "GDX",
-        "etf": true
-      },
-      {
-        "symbol": "NEM",
-        "group": "GDX"
-      },
-      {
-        "symbol": "AEM",
-        "group": "GDX"
-      },
-      {
-        "symbol": "B",
-        "group": "GDX"
-      },
-      {
-        "symbol": "WPM",
-        "group": "GDX"
-      },
-      {
-        "symbol": "FNV",
-        "group": "GDX"
-      },
-      {
-        "symbol": "KGC",
-        "group": "GDX"
-      },
-      {
-        "symbol": "AU",
-        "group": "GDX"
-      },
-      {
-        "symbol": "GFI",
-        "group": "GDX"
-      },
-      {
-        "symbol": "AGI",
-        "group": "GDX"
-      },
-      {
-        "symbol": "PAAS",
-        "group": "GDX"
-      },
-      {
-        "symbol": "RGLD",
-        "group": "GDX"
-      },
-      {
-        "symbol": "CDE",
-        "group": "GDX"
-      },
-      {
-        "symbol": "HL",
-        "group": "GDX"
-      },
-      {
-        "symbol": "EGO",
-        "group": "GDX"
-      },
-      {
-        "symbol": "IAG",
-        "group": "GDX"
-      },
-      {
-        "symbol": "IGV",
-        "etf": true
-      },
-      {
-        "symbol": "MSFT",
-        "group": "IGV",
-        "lane": true
-      },
-      {
-        "symbol": "ORCL",
-        "group": "IGV",
-        "lane": true
-      },
-      {
-        "symbol": "CRM",
-        "group": "IGV",
-        "lane": true
-      },
-      {
-        "symbol": "NOW",
-        "group": "IGV"
-      },
-      {
-        "symbol": "ADBE",
-        "group": "IGV"
-      },
-      {
-        "symbol": "INTU",
-        "group": "IGV"
-      },
-      {
-        "symbol": "SNOW",
-        "group": "IGV",
-        "lane": true
-      },
-      {
-        "symbol": "DDOG",
-        "group": "IGV"
-      },
-      {
-        "symbol": "WDAY",
-        "group": "IGV"
-      },
-      {
-        "symbol": "TEAM",
-        "group": "IGV"
-      },
-      {
-        "symbol": "HUBS",
-        "group": "IGV"
-      },
-      {
-        "symbol": "APP",
-        "group": "IGV",
-        "lane": true
-      },
-      {
-        "symbol": "ITA",
-        "etf": true
-      },
-      {
-        "symbol": "GE",
-        "group": "ITA"
-      },
-      {
-        "symbol": "RTX",
-        "group": "ITA"
-      },
-      {
-        "symbol": "BA",
-        "group": "ITA",
-        "lane": true
-      },
-      {
-        "symbol": "LMT",
-        "group": "ITA"
-      },
-      {
-        "symbol": "GD",
-        "group": "ITA"
-      },
-      {
-        "symbol": "NOC",
-        "group": "ITA"
-      },
-      {
-        "symbol": "HWM",
-        "group": "ITA"
-      },
-      {
-        "symbol": "TDG",
-        "group": "ITA"
-      },
-      {
-        "symbol": "LHX",
-        "group": "ITA"
-      },
-      {
-        "symbol": "AXON",
-        "group": "ITA"
-      },
-      {
-        "symbol": "HII",
-        "group": "ITA"
-      },
-      {
-        "symbol": "TXT",
-        "group": "ITA"
-      },
-      {
-        "symbol": "CW",
-        "group": "ITA"
-      },
-      {
-        "symbol": "HEI",
-        "group": "ITA"
-      },
-      {
-        "symbol": "LDOS",
-        "group": "ITA"
-      },
-      {
-        "symbol": "IYT",
-        "etf": true
-      },
-      {
-        "symbol": "UNP",
-        "group": "IYT"
-      },
-      {
-        "symbol": "CSX",
-        "group": "IYT"
-      },
-      {
-        "symbol": "NSC",
-        "group": "IYT"
-      },
-      {
-        "symbol": "UPS",
-        "group": "IYT"
-      },
-      {
-        "symbol": "FDX",
-        "group": "IYT"
-      },
-      {
-        "symbol": "ODFL",
-        "group": "IYT"
-      },
-      {
-        "symbol": "JBHT",
-        "group": "IYT"
-      },
-      {
-        "symbol": "DAL",
-        "group": "IYT"
-      },
-      {
-        "symbol": "UAL",
-        "group": "IYT"
-      },
-      {
-        "symbol": "LUV",
-        "group": "IYT"
-      },
-      {
-        "symbol": "CHRW",
-        "group": "IYT"
-      },
-      {
-        "symbol": "XPO",
-        "group": "IYT"
-      },
-      {
-        "symbol": "SAIA",
-        "group": "IYT"
-      },
-      {
-        "symbol": "KNX",
-        "group": "IYT"
-      },
-      {
-        "symbol": "EXPD",
-        "group": "IYT"
-      },
-      {
-        "symbol": "KRE",
-        "etf": true
-      },
-      {
-        "symbol": "ZION",
-        "group": "KRE"
-      },
-      {
-        "symbol": "CFG",
-        "group": "KRE"
-      },
-      {
-        "symbol": "HBAN",
-        "group": "KRE"
-      },
-      {
-        "symbol": "RF",
-        "group": "KRE"
-      },
-      {
-        "symbol": "KEY",
-        "group": "KRE"
-      },
-      {
-        "symbol": "TFC",
-        "group": "KRE"
-      },
-      {
-        "symbol": "FITB",
-        "group": "KRE"
-      },
-      {
-        "symbol": "MTB",
-        "group": "KRE"
-      },
-      {
-        "symbol": "EWBC",
-        "group": "KRE"
-      },
-      {
-        "symbol": "WAL",
-        "group": "KRE"
-      },
-      {
-        "symbol": "FHN",
-        "group": "KRE"
-      },
-      {
-        "symbol": "PNFP",
-        "group": "KRE"
-      },
-      {
-        "symbol": "COLB",
-        "group": "KRE"
-      },
-      {
-        "symbol": "PAVE",
-        "etf": true
-      },
-      {
-        "symbol": "PWR",
-        "group": "PAVE"
-      },
-      {
-        "symbol": "ETN",
-        "group": "PAVE"
-      },
-      {
-        "symbol": "VMC",
-        "group": "PAVE"
-      },
-      {
-        "symbol": "MLM",
-        "group": "PAVE"
-      },
-      {
-        "symbol": "URI",
-        "group": "PAVE"
-      },
-      {
-        "symbol": "PH",
-        "group": "PAVE"
-      },
-      {
-        "symbol": "TT",
-        "group": "PAVE"
-      },
-      {
-        "symbol": "NUE",
-        "group": "PAVE"
-      },
-      {
-        "symbol": "STLD",
-        "group": "PAVE"
-      },
-      {
-        "symbol": "EMR",
-        "group": "PAVE"
-      },
-      {
-        "symbol": "DE",
-        "group": "PAVE"
-      },
-      {
-        "symbol": "FAST",
-        "group": "PAVE"
-      },
-      {
-        "symbol": "SRE",
-        "group": "PAVE"
-      },
-      {
-        "symbol": "SMH",
-        "etf": true
-      },
-      {
-        "symbol": "NVDA",
-        "group": "SMH",
-        "lane": true
-      },
-      {
-        "symbol": "TSM",
-        "group": "SMH"
-      },
-      {
-        "symbol": "AVGO",
-        "group": "SMH",
-        "lane": true
-      },
-      {
-        "symbol": "ASML",
-        "group": "SMH"
-      },
-      {
-        "symbol": "MU",
-        "group": "SMH",
-        "lane": true
-      },
-      {
-        "symbol": "QCOM",
-        "group": "SMH"
-      },
-      {
-        "symbol": "AMAT",
-        "group": "SMH"
-      },
-      {
-        "symbol": "LRCX",
-        "group": "SMH"
-      },
-      {
-        "symbol": "KLAC",
-        "group": "SMH"
-      },
-      {
-        "symbol": "INTC",
-        "group": "SMH",
-        "lane": true
-      },
-      {
-        "symbol": "MRVL",
-        "group": "SMH"
-      },
-      {
-        "symbol": "ARM",
-        "group": "SMH",
-        "lane": true
-      },
-      {
-        "symbol": "ON",
-        "group": "SMH"
-      },
-      {
-        "symbol": "MCHP",
-        "group": "SMH"
-      },
-      {
-        "symbol": "TAN",
-        "etf": true
-      },
-      {
-        "symbol": "FSLR",
-        "group": "TAN"
-      },
-      {
-        "symbol": "ENPH",
-        "group": "TAN"
-      },
-      {
-        "symbol": "NXT",
-        "group": "TAN"
-      },
-      {
-        "symbol": "RUN",
-        "group": "TAN"
-      },
-      {
-        "symbol": "SEDG",
-        "group": "TAN"
-      },
-      {
-        "symbol": "ARRY",
-        "group": "TAN"
-      },
-      {
-        "symbol": "CSIQ",
-        "group": "TAN"
-      },
-      {
-        "symbol": "SHLS",
-        "group": "TAN"
-      },
-      {
-        "symbol": "JKS",
-        "group": "TAN"
-      },
-      {
-        "symbol": "XBI",
-        "etf": true
-      },
-      {
-        "symbol": "EXEL",
-        "group": "XBI"
-      },
-      {
-        "symbol": "INCY",
-        "group": "XBI"
-      },
-      {
-        "symbol": "NBIX",
-        "group": "XBI"
-      },
-      {
-        "symbol": "SRPT",
-        "group": "XBI"
-      },
-      {
-        "symbol": "IONS",
-        "group": "XBI"
-      },
-      {
-        "symbol": "BMRN",
-        "group": "XBI"
-      },
-      {
-        "symbol": "ALNY",
-        "group": "XBI"
-      },
-      {
-        "symbol": "UTHR",
-        "group": "XBI"
-      },
-      {
-        "symbol": "INSM",
-        "group": "XBI"
-      },
-      {
-        "symbol": "ROIV",
-        "group": "XBI"
-      },
-      {
-        "symbol": "VKTX",
-        "group": "XBI"
-      },
-      {
-        "symbol": "NTLA",
-        "group": "XBI"
-      },
-      {
-        "symbol": "ACAD",
-        "group": "XBI"
-      },
-      {
-        "symbol": "XHB",
-        "etf": true
-      },
-      {
-        "symbol": "DHI",
-        "group": "XHB"
-      },
-      {
-        "symbol": "LEN",
-        "group": "XHB"
-      },
-      {
-        "symbol": "PHM",
-        "group": "XHB"
-      },
-      {
-        "symbol": "NVR",
-        "group": "XHB"
-      },
-      {
-        "symbol": "TOL",
-        "group": "XHB"
-      },
-      {
-        "symbol": "KBH",
-        "group": "XHB"
-      },
-      {
-        "symbol": "MTH",
-        "group": "XHB"
-      },
-      {
-        "symbol": "BLDR",
-        "group": "XHB"
-      },
-      {
-        "symbol": "HD",
-        "group": "XHB"
-      },
-      {
-        "symbol": "LOW",
-        "group": "XHB"
-      },
-      {
-        "symbol": "MAS",
-        "group": "XHB"
-      },
-      {
-        "symbol": "OC",
-        "group": "XHB"
-      },
-      {
-        "symbol": "SHW",
-        "group": "XHB"
-      },
-      {
-        "symbol": "TREX",
-        "group": "XHB"
-      },
-      {
-        "symbol": "LII",
-        "group": "XHB"
-      },
-      {
-        "symbol": "XLC",
-        "etf": true
-      },
-      {
-        "symbol": "META",
-        "group": "XLC",
-        "lane": true
-      },
-      {
-        "symbol": "GOOGL",
-        "group": "XLC",
-        "lane": true
-      },
-      {
-        "symbol": "NFLX",
-        "group": "XLC",
-        "lane": true
-      },
-      {
-        "symbol": "TMUS",
-        "group": "XLC"
-      },
-      {
-        "symbol": "DIS",
-        "group": "XLC"
-      },
-      {
-        "symbol": "VZ",
-        "group": "XLC"
-      },
-      {
-        "symbol": "T",
-        "group": "XLC"
-      },
-      {
-        "symbol": "CMCSA",
-        "group": "XLC"
-      },
-      {
-        "symbol": "CHTR",
-        "group": "XLC"
-      },
-      {
-        "symbol": "EA",
-        "group": "XLC"
-      },
-      {
-        "symbol": "TTWO",
-        "group": "XLC"
-      },
-      {
-        "symbol": "WBD",
-        "group": "XLC"
-      },
-      {
-        "symbol": "LYV",
-        "group": "XLC"
-      },
-      {
-        "symbol": "OMC",
-        "group": "XLC"
-      },
-      {
-        "symbol": "RDDT",
-        "group": "XLC",
-        "lane": true
-      },
-      {
-        "symbol": "XLE",
-        "etf": true
-      },
-      {
-        "symbol": "XOM",
-        "group": "XLE"
-      },
-      {
-        "symbol": "CVX",
-        "group": "XLE"
-      },
-      {
-        "symbol": "COP",
-        "group": "XLE"
-      },
-      {
-        "symbol": "EOG",
-        "group": "XLE"
-      },
-      {
-        "symbol": "SLB",
-        "group": "XLE"
-      },
-      {
-        "symbol": "OXY",
-        "group": "XLE"
-      },
-      {
-        "symbol": "MPC",
-        "group": "XLE"
-      },
-      {
-        "symbol": "PSX",
-        "group": "XLE"
-      },
-      {
-        "symbol": "VLO",
-        "group": "XLE"
-      },
-      {
-        "symbol": "WMB",
-        "group": "XLE"
-      },
-      {
-        "symbol": "OKE",
-        "group": "XLE"
-      },
-      {
-        "symbol": "KMI",
-        "group": "XLE"
-      },
-      {
-        "symbol": "HAL",
-        "group": "XLE"
-      },
-      {
-        "symbol": "DVN",
-        "group": "XLE"
-      },
-      {
-        "symbol": "FANG",
-        "group": "XLE"
-      },
-      {
-        "symbol": "XLF",
-        "etf": true
-      },
-      {
-        "symbol": "JPM",
-        "group": "XLF"
-      },
-      {
-        "symbol": "V",
-        "group": "XLF"
-      },
-      {
-        "symbol": "MA",
-        "group": "XLF"
-      },
-      {
-        "symbol": "BAC",
-        "group": "XLF"
-      },
-      {
-        "symbol": "WFC",
-        "group": "XLF"
-      },
-      {
-        "symbol": "GS",
-        "group": "XLF"
-      },
-      {
-        "symbol": "MS",
-        "group": "XLF"
-      },
-      {
-        "symbol": "AXP",
-        "group": "XLF"
-      },
-      {
-        "symbol": "C",
-        "group": "XLF"
-      },
-      {
-        "symbol": "SCHW",
-        "group": "XLF"
-      },
-      {
-        "symbol": "BLK",
-        "group": "XLF"
-      },
-      {
-        "symbol": "PGR",
-        "group": "XLF"
-      },
-      {
-        "symbol": "COF",
-        "group": "XLF"
-      },
-      {
-        "symbol": "SPGI",
-        "group": "XLF"
-      },
-      {
-        "symbol": "XLK",
-        "etf": true
-      },
-      {
-        "symbol": "AAPL",
-        "group": "XLK",
-        "lane": true
-      },
-      {
-        "symbol": "CSCO",
-        "group": "XLK"
-      },
-      {
-        "symbol": "IBM",
-        "group": "XLK"
-      },
-      {
-        "symbol": "TXN",
-        "group": "XLK"
-      },
-      {
-        "symbol": "XLP",
-        "etf": true
-      },
-      {
-        "symbol": "PG",
-        "group": "XLP"
-      },
-      {
-        "symbol": "COST",
-        "group": "XLP"
-      },
-      {
-        "symbol": "WMT",
-        "group": "XLP"
-      },
-      {
-        "symbol": "KO",
-        "group": "XLP"
-      },
-      {
-        "symbol": "PEP",
-        "group": "XLP"
-      },
-      {
-        "symbol": "PM",
-        "group": "XLP"
-      },
-      {
-        "symbol": "MO",
-        "group": "XLP"
-      },
-      {
-        "symbol": "MDLZ",
-        "group": "XLP"
-      },
-      {
-        "symbol": "CL",
-        "group": "XLP"
-      },
-      {
-        "symbol": "KMB",
-        "group": "XLP"
-      },
-      {
-        "symbol": "KDP",
-        "group": "XLP"
-      },
-      {
-        "symbol": "GIS",
-        "group": "XLP"
-      },
-      {
-        "symbol": "KR",
-        "group": "XLP"
-      },
-      {
-        "symbol": "TGT",
-        "group": "XLP"
-      },
-      {
-        "symbol": "MNST",
-        "group": "XLP"
-      },
-      {
-        "symbol": "XLRE",
-        "etf": true
-      },
-      {
-        "symbol": "PLD",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "AMT",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "WELL",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "EQIX",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "SPG",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "O",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "PSA",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "DLR",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "CCI",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "VICI",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "EXR",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "AVB",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "EQR",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "CBRE",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "IRM",
-        "group": "XLRE"
-      },
-      {
-        "symbol": "XLU",
-        "etf": true
-      },
-      {
-        "symbol": "NEE",
-        "group": "XLU"
-      },
-      {
-        "symbol": "SO",
-        "group": "XLU"
-      },
-      {
-        "symbol": "DUK",
-        "group": "XLU"
-      },
-      {
-        "symbol": "CEG",
-        "group": "XLU"
-      },
-      {
-        "symbol": "VST",
-        "group": "XLU"
-      },
-      {
-        "symbol": "AEP",
-        "group": "XLU"
-      },
-      {
-        "symbol": "D",
-        "group": "XLU"
-      },
-      {
-        "symbol": "EXC",
-        "group": "XLU"
-      },
-      {
-        "symbol": "XEL",
-        "group": "XLU"
-      },
-      {
-        "symbol": "PCG",
-        "group": "XLU"
-      },
-      {
-        "symbol": "PEG",
-        "group": "XLU"
-      },
-      {
-        "symbol": "ED",
-        "group": "XLU"
-      },
-      {
-        "symbol": "ETR",
-        "group": "XLU"
-      },
-      {
-        "symbol": "WEC",
-        "group": "XLU"
-      },
-      {
-        "symbol": "XLV",
-        "etf": true
-      },
-      {
-        "symbol": "LLY",
-        "group": "XLV"
-      },
-      {
-        "symbol": "UNH",
-        "group": "XLV"
-      },
-      {
-        "symbol": "JNJ",
-        "group": "XLV"
-      },
-      {
-        "symbol": "ABBV",
-        "group": "XLV"
-      },
-      {
-        "symbol": "MRK",
-        "group": "XLV"
-      },
-      {
-        "symbol": "TMO",
-        "group": "XLV"
-      },
-      {
-        "symbol": "ABT",
-        "group": "XLV"
-      },
-      {
-        "symbol": "ISRG",
-        "group": "XLV"
-      },
-      {
-        "symbol": "AMGN",
-        "group": "XLV"
-      },
-      {
-        "symbol": "BSX",
-        "group": "XLV"
-      },
-      {
-        "symbol": "DHR",
-        "group": "XLV"
-      },
-      {
-        "symbol": "GILD",
-        "group": "XLV"
-      },
-      {
-        "symbol": "VRTX",
-        "group": "XLV"
-      },
-      {
-        "symbol": "SYK",
-        "group": "XLV"
-      },
-      {
-        "symbol": "HCA",
-        "group": "XLV"
-      },
-      {
-        "symbol": "XLY",
-        "etf": true
-      },
-      {
-        "symbol": "AMZN",
-        "group": "XLY",
-        "lane": true
-      },
-      {
-        "symbol": "MCD",
-        "group": "XLY"
-      },
-      {
-        "symbol": "BKNG",
-        "group": "XLY"
-      },
-      {
-        "symbol": "TJX",
-        "group": "XLY"
-      },
-      {
-        "symbol": "SBUX",
-        "group": "XLY"
-      },
-      {
-        "symbol": "NKE",
-        "group": "XLY"
-      },
-      {
-        "symbol": "ORLY",
-        "group": "XLY"
-      },
-      {
-        "symbol": "CMG",
-        "group": "XLY"
-      },
-      {
-        "symbol": "ABNB",
-        "group": "XLY"
-      },
-      {
-        "symbol": "RCL",
-        "group": "XLY"
-      },
-      {
-        "symbol": "GM",
-        "group": "XLY"
-      },
-      {
-        "symbol": "MAR",
-        "group": "XLY"
-      },
-      {
-        "symbol": "XME",
-        "etf": true
-      },
-      {
-        "symbol": "FCX",
-        "group": "XME"
-      },
-      {
-        "symbol": "CLF",
-        "group": "XME"
-      },
-      {
-        "symbol": "AA",
-        "group": "XME"
-      },
-      {
-        "symbol": "MP",
-        "group": "XME"
-      },
-      {
-        "symbol": "CENX",
-        "group": "XME"
-      },
-      {
-        "symbol": "CMC",
-        "group": "XME"
-      },
-      {
-        "symbol": "RS",
-        "group": "XME"
-      },
-      {
-        "symbol": "ATI",
-        "group": "XME"
-      },
-      {
-        "symbol": "HCC",
-        "group": "XME"
-      },
-      {
-        "symbol": "UEC",
-        "group": "XME"
-      },
-      {
-        "symbol": "XOP",
-        "etf": true
-      },
-      {
-        "symbol": "APA",
-        "group": "XOP"
-      },
-      {
-        "symbol": "OVV",
-        "group": "XOP"
-      },
-      {
-        "symbol": "AR",
-        "group": "XOP"
-      },
-      {
-        "symbol": "RRC",
-        "group": "XOP"
-      },
-      {
-        "symbol": "EQT",
-        "group": "XOP"
-      },
-      {
-        "symbol": "CTRA",
-        "group": "XOP"
-      },
-      {
-        "symbol": "MTDR",
-        "group": "XOP"
-      },
-      {
-        "symbol": "PR",
-        "group": "XOP"
-      },
-      {
-        "symbol": "CHRD",
-        "group": "XOP"
-      },
-      {
-        "symbol": "SM",
-        "group": "XOP"
-      },
-      {
-        "symbol": "CNX",
-        "group": "XOP"
-      },
-      {
-        "symbol": "MUR",
-        "group": "XOP"
-      },
-      {
-        "symbol": "NOG",
-        "group": "XOP"
-      },
-      {
-        "symbol": "XRT",
-        "etf": true
-      },
-      {
-        "symbol": "ROST",
-        "group": "XRT"
-      },
-      {
-        "symbol": "BURL",
-        "group": "XRT"
-      },
-      {
-        "symbol": "ULTA",
-        "group": "XRT"
-      },
-      {
-        "symbol": "DKS",
-        "group": "XRT"
-      },
-      {
-        "symbol": "BBY",
-        "group": "XRT"
-      },
-      {
-        "symbol": "CVNA",
-        "group": "XRT"
-      },
-      {
-        "symbol": "CHWY",
-        "group": "XRT"
-      },
-      {
-        "symbol": "ANF",
-        "group": "XRT"
-      },
-      {
-        "symbol": "GAP",
-        "group": "XRT"
-      },
-      {
-        "symbol": "EBAY",
-        "group": "XRT"
-      },
-      {
-        "symbol": "TSCO",
-        "group": "XRT"
-      },
-      {
-        "symbol": "DG",
-        "group": "XRT"
-      },
-      {
-        "symbol": "CELH"
-      },
-      {
-        "symbol": "NAVN"
-      },
-      {
-        "symbol": "MSTR",
-        "lane": true
-      },
-      {
-        "symbol": "SMCI",
-        "lane": true
-      },
-      {
-        "symbol": "UBER",
-        "lane": true
-      },
-      {
-        "symbol": "IONQ",
-        "lane": true
-      },
-      {
-        "symbol": "SOFI",
-        "lane": true
-      },
-      {
-        "symbol": "ANT"
-      },
-      {
-        "symbol": "CRWV"
-      },
-      {
-        "symbol": "RKLB"
-      },
-      {
-        "symbol": "SPCX"
-      }
-    ],
-    "exclude": [
-      "CYBR",
-      "VRNS",
-      "EA",
-      "WBD",
-      "AVB",
-      "CTRA",
-      "EQR"
-    ],
-    "params": {
-      "rvol_min": 0.8,
-      "base_minutes": 30,
-      "max_base_depth_pct": 1.5,
-      "min_move_pct": 1,
-      "max_new_per_scan": 2,
-      "max_new_per_day": 6,
-      "cutoff": "14:30",
-      "execute": false,
-      "telegram": false
-    }
+  "swing": {
+   "option_stop_pct": 0.45,
+   "option_target_mult": 1.8,
+   "stock_stop_pct": 0.03,
+   "stock_target_r": 2.0
   }
+ },
+ "execution": {
+  "max_positions": 999,
+  "instrument": "options"
+ },
+ "watch": [
+  {
+   "play_id": "20261214-swing-VZ-C",
+   "symbol": "VZ",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "id": "20261214-swing-VZ-C:option_stop",
+   "kind": "option_stop",
+   "trigger": {
+    "type": "below",
+    "price": 1.76
+   },
+   "option_symbol": "VZ270129C00049000",
+   "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 1.76 (breakeven, raised 12/24 at +54%) / tgt 3.11, stk stop 47.15 / tgt 54.38"
+  },
+  {
+   "play_id": "20261214-swing-VZ-C",
+   "symbol": "VZ",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "id": "20261214-swing-VZ-C:option_target",
+   "kind": "option_target",
+   "trigger": {
+    "type": "above",
+    "price": 3.11
+   },
+   "option_symbol": "VZ270129C00049000",
+   "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 1.76 (breakeven, raised 12/24 at +54%) / tgt 3.11, stk stop 47.15 / tgt 54.38"
+  },
+  {
+   "play_id": "20261214-swing-VZ-C",
+   "symbol": "VZ",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "id": "20261214-swing-VZ-C:stop",
+   "kind": "stop",
+   "trigger": {
+    "type": "below",
+    "price": 47.15
+   },
+   "option_symbol": "VZ270129C00049000",
+   "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 1.76 (breakeven, raised 12/24 at +54%) / tgt 3.11, stk stop 47.15 / tgt 54.38"
+  },
+  {
+   "play_id": "20261214-swing-VZ-C",
+   "symbol": "VZ",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "id": "20261214-swing-VZ-C:target",
+   "kind": "target",
+   "trigger": {
+    "type": "above",
+    "price": 54.38
+   },
+   "option_symbol": "VZ270129C00049000",
+   "plan": "VZ 01/29 $49C x2 @1.76 (Alpaca), opt stop 1.76 (breakeven, raised 12/24 at +54%) / tgt 3.11, stk stop 47.15 / tgt 54.38"
+  },
+  {
+   "play_id": "20261218-swing-AMZN-C",
+   "symbol": "AMZN",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "plan": "AMZN 4 sh @269.32 (Alpaca partial fill; bracket legs canceled), stk stop 245.40 / tgt 310.23",
+   "id": "20261218-swing-AMZN-C:stop",
+   "kind": "stop",
+   "trigger": {
+    "type": "below",
+    "price": 245.4
+   }
+  },
+  {
+   "play_id": "20261218-swing-AMZN-C",
+   "symbol": "AMZN",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "plan": "AMZN 4 sh @269.32 (Alpaca partial fill; bracket legs canceled), stk stop 245.40 / tgt 310.23",
+   "id": "20261218-swing-AMZN-C:target",
+   "kind": "target",
+   "trigger": {
+    "type": "above",
+    "price": 310.23
+   }
+  },
+  {
+   "id": "20261222-swing-BLDR-P:entry",
+   "play_id": "20261222-swing-BLDR-P",
+   "symbol": "BLDR",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2026-12-30",
+   "module": "swing",
+   "setup": "breakdown",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 45.44
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "below",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "BLDR put (XHB laggard; breakdown), trigger < 45.44, stk stop 48.15, target 40.02; option stop -45% / x1.8; dte 30-45 (Earnings 2027-02-16 am (RH tentative))",
+   "stock_stop": 48.15,
+   "target_stock": 40.02,
+   "contract_rule": {
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "dte": [
+     30,
+     45
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "id": "20261130-swing-LYV-C:stop",
+   "play_id": "20261130-swing-LYV-C",
+   "symbol": "LYV",
+   "kind": "stop",
+   "trigger": {
+    "type": "below",
+    "price": 194.38
+   },
+   "plan": "LYV 22 sh @186.81 (Alpaca): manual 25A time stop at session 20 (12/29, +0.68R) - exit at the 12/29 close 194.38; stop/target straddle the close so the next trade exits (needs executor fix 25B; Alpaca bracket stop is still 175.60)"
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "setup": "breakdown",
+   "direction": "put",
+   "id": "20261203-swing-KRE-P-no_rvol:stop",
+   "play_id": "20261203-swing-KRE-P-no_rvol",
+   "symbol": "KRE",
+   "kind": "stop",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 65.99
+   },
+   "plan": "tracked KRE no_rvol short 72 @65.99, time stop (manual 25): stop lowered to breakeven 65.99 (target 59.10 kept)"
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "setup": "breakdown",
+   "direction": "put",
+   "id": "20261203-swing-KRE-P-no_rvol:target",
+   "play_id": "20261203-swing-KRE-P-no_rvol",
+   "symbol": "KRE",
+   "kind": "target",
+   "track_only": true,
+   "trigger": {
+    "type": "below",
+    "price": 59.1
+   },
+   "plan": "tracked KRE no_rvol short 72 @65.99, target 59.10"
+  },
+  {
+   "id": "20261222-swing-CHTR-C-no_rvol:stop",
+   "play_id": "20261222-swing-CHTR-C-no_rvol",
+   "symbol": "CHTR",
+   "kind": "stop",
+   "status": "active",
+   "module": "swing",
+   "setup": "pullback",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "below",
+    "price": 171.35
+   },
+   "plan": "tracked CHTR no_rvol 32 sh @178.51, stk stop 171.35 / tgt 192.68"
+  },
+  {
+   "id": "20261222-swing-CHTR-C-no_rvol:target",
+   "play_id": "20261222-swing-CHTR-C-no_rvol",
+   "symbol": "CHTR",
+   "kind": "target",
+   "status": "active",
+   "module": "swing",
+   "setup": "pullback",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 192.68
+   },
+   "plan": "tracked CHTR no_rvol 32 sh @178.51, stk stop 171.35 / tgt 192.68"
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "id": "20261130-swing-LYV-C:target",
+   "play_id": "20261130-swing-LYV-C",
+   "symbol": "LYV",
+   "kind": "target",
+   "trigger": {
+    "type": "above",
+    "price": 194.39
+   },
+   "plan": "LYV 22 sh @186.81 (Alpaca): manual 25A time-stop exit at the 12/29 close (other side of the straddle; replaces the 204.28 target)"
+  },
+  {
+   "id": "20261228-swing-GEN-C-no_rvol:stop",
+   "play_id": "20261228-swing-GEN-C-no_rvol",
+   "symbol": "GEN",
+   "kind": "stop",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "below",
+    "price": 31.79
+   },
+   "plan": "tracked GEN no_rvol 180 sh @33.09, stk stop 31.79 / tgt 35.66"
+  },
+  {
+   "id": "20261228-swing-GEN-C-no_rvol:target",
+   "play_id": "20261228-swing-GEN-C-no_rvol",
+   "symbol": "GEN",
+   "kind": "target",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 35.66
+   },
+   "plan": "tracked GEN no_rvol 180 sh @33.09, stk stop 31.79 / tgt 35.66"
+  },
+  {
+   "id": "20261229-swing-AKAM-C-no_rvol:stop",
+   "play_id": "20261229-swing-AKAM-C-no_rvol",
+   "symbol": "AKAM",
+   "kind": "stop",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "below",
+    "price": 115.55
+   },
+   "plan": "tracked AKAM no_rvol 39 sh @121.48, stk stop 115.55 / tgt 133.25"
+  },
+  {
+   "id": "20261229-swing-AKAM-C-no_rvol:target",
+   "play_id": "20261229-swing-AKAM-C-no_rvol",
+   "symbol": "AKAM",
+   "kind": "target",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 133.25
+   },
+   "plan": "tracked AKAM no_rvol 39 sh @121.48, stk stop 115.55 / tgt 133.25"
+  },
+  {
+   "id": "20261229-swing-AVGO-C:entry",
+   "play_id": "20261229-swing-AVGO-C",
+   "symbol": "AVGO",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2027-01-06",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 405.66
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5
+   },
+   "plan": "AVGO call (individual leader, RS near 63d high; breakout of 6-session flag 378.66-404.65, today hi 405.65), trigger > 405.66, stk stop 378.65, target 459.68; option stop -45% / x1.8; dte 30-60 (no earnings before 03/01 on RH calendar)",
+   "stock_stop": 378.65,
+   "target_stock": 459.68,
+   "contract_rule": {
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "dte": [
+     30,
+     60
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "symbol": "MSTR",
+   "status": "active",
+   "expires": "2026-12-30",
+   "module": "scalp",
+   "direction": "call",
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "id": "20261230-scalp-MSTR-C-orb:entry",
+   "play_id": "20261230-scalp-MSTR-C-orb",
+   "kind": "entry",
+   "setup": "orb",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "pair": "MSTR-20261230",
+   "plan": "desk orb MSTR CALL (PM +1.7%), > 30-min opening-range high; likely 12/31 $64C; stk stop 1% / 2R; opt -28% / x1.8"
+  }
+ ],
+ "scan": {
+  "symbols": [
+   {
+    "symbol": "SPY",
+    "index": true
+   },
+   {
+    "symbol": "QQQ",
+    "index": true
+   },
+   {
+    "symbol": "ARKK",
+    "etf": true
+   },
+   {
+    "symbol": "TSLA",
+    "group": "ARKK",
+    "lane": true
+   },
+   {
+    "symbol": "COIN",
+    "group": "ARKK",
+    "lane": true
+   },
+   {
+    "symbol": "HOOD",
+    "group": "ARKK",
+    "lane": true
+   },
+   {
+    "symbol": "PLTR",
+    "group": "ARKK",
+    "lane": true
+   },
+   {
+    "symbol": "SHOP",
+    "group": "ARKK",
+    "lane": true
+   },
+   {
+    "symbol": "RBLX",
+    "group": "ARKK"
+   },
+   {
+    "symbol": "CRSP",
+    "group": "ARKK"
+   },
+   {
+    "symbol": "TEM",
+    "group": "ARKK"
+   },
+   {
+    "symbol": "AMD",
+    "group": "ARKK",
+    "lane": true
+   },
+   {
+    "symbol": "BEAM",
+    "group": "ARKK"
+   },
+   {
+    "symbol": "PATH",
+    "group": "ARKK"
+   },
+   {
+    "symbol": "DKNG",
+    "group": "ARKK"
+   },
+   {
+    "symbol": "TWLO",
+    "group": "ARKK"
+   },
+   {
+    "symbol": "CIBR",
+    "etf": true
+   },
+   {
+    "symbol": "PANW",
+    "group": "CIBR",
+    "lane": true
+   },
+   {
+    "symbol": "CRWD",
+    "group": "CIBR",
+    "lane": true
+   },
+   {
+    "symbol": "FTNT",
+    "group": "CIBR"
+   },
+   {
+    "symbol": "ZS",
+    "group": "CIBR"
+   },
+   {
+    "symbol": "NET",
+    "group": "CIBR"
+   },
+   {
+    "symbol": "OKTA",
+    "group": "CIBR"
+   },
+   {
+    "symbol": "CYBR",
+    "group": "CIBR"
+   },
+   {
+    "symbol": "S",
+    "group": "CIBR"
+   },
+   {
+    "symbol": "CHKP",
+    "group": "CIBR"
+   },
+   {
+    "symbol": "QLYS",
+    "group": "CIBR"
+   },
+   {
+    "symbol": "TENB",
+    "group": "CIBR"
+   },
+   {
+    "symbol": "RPD",
+    "group": "CIBR"
+   },
+   {
+    "symbol": "AKAM",
+    "group": "CIBR"
+   },
+   {
+    "symbol": "GEN",
+    "group": "CIBR"
+   },
+   {
+    "symbol": "VRNS",
+    "group": "CIBR"
+   },
+   {
+    "symbol": "GDX",
+    "etf": true
+   },
+   {
+    "symbol": "NEM",
+    "group": "GDX"
+   },
+   {
+    "symbol": "AEM",
+    "group": "GDX"
+   },
+   {
+    "symbol": "B",
+    "group": "GDX"
+   },
+   {
+    "symbol": "WPM",
+    "group": "GDX"
+   },
+   {
+    "symbol": "FNV",
+    "group": "GDX"
+   },
+   {
+    "symbol": "KGC",
+    "group": "GDX"
+   },
+   {
+    "symbol": "AU",
+    "group": "GDX"
+   },
+   {
+    "symbol": "GFI",
+    "group": "GDX"
+   },
+   {
+    "symbol": "AGI",
+    "group": "GDX"
+   },
+   {
+    "symbol": "PAAS",
+    "group": "GDX"
+   },
+   {
+    "symbol": "RGLD",
+    "group": "GDX"
+   },
+   {
+    "symbol": "CDE",
+    "group": "GDX"
+   },
+   {
+    "symbol": "HL",
+    "group": "GDX"
+   },
+   {
+    "symbol": "EGO",
+    "group": "GDX"
+   },
+   {
+    "symbol": "IAG",
+    "group": "GDX"
+   },
+   {
+    "symbol": "IGV",
+    "etf": true
+   },
+   {
+    "symbol": "MSFT",
+    "group": "IGV",
+    "lane": true
+   },
+   {
+    "symbol": "ORCL",
+    "group": "IGV",
+    "lane": true
+   },
+   {
+    "symbol": "CRM",
+    "group": "IGV",
+    "lane": true
+   },
+   {
+    "symbol": "NOW",
+    "group": "IGV"
+   },
+   {
+    "symbol": "ADBE",
+    "group": "IGV"
+   },
+   {
+    "symbol": "INTU",
+    "group": "IGV"
+   },
+   {
+    "symbol": "SNOW",
+    "group": "IGV",
+    "lane": true
+   },
+   {
+    "symbol": "DDOG",
+    "group": "IGV"
+   },
+   {
+    "symbol": "WDAY",
+    "group": "IGV"
+   },
+   {
+    "symbol": "TEAM",
+    "group": "IGV"
+   },
+   {
+    "symbol": "HUBS",
+    "group": "IGV"
+   },
+   {
+    "symbol": "APP",
+    "group": "IGV",
+    "lane": true
+   },
+   {
+    "symbol": "ITA",
+    "etf": true
+   },
+   {
+    "symbol": "GE",
+    "group": "ITA"
+   },
+   {
+    "symbol": "RTX",
+    "group": "ITA"
+   },
+   {
+    "symbol": "BA",
+    "group": "ITA",
+    "lane": true
+   },
+   {
+    "symbol": "LMT",
+    "group": "ITA"
+   },
+   {
+    "symbol": "GD",
+    "group": "ITA"
+   },
+   {
+    "symbol": "NOC",
+    "group": "ITA"
+   },
+   {
+    "symbol": "HWM",
+    "group": "ITA"
+   },
+   {
+    "symbol": "TDG",
+    "group": "ITA"
+   },
+   {
+    "symbol": "LHX",
+    "group": "ITA"
+   },
+   {
+    "symbol": "AXON",
+    "group": "ITA"
+   },
+   {
+    "symbol": "HII",
+    "group": "ITA"
+   },
+   {
+    "symbol": "TXT",
+    "group": "ITA"
+   },
+   {
+    "symbol": "CW",
+    "group": "ITA"
+   },
+   {
+    "symbol": "HEI",
+    "group": "ITA"
+   },
+   {
+    "symbol": "LDOS",
+    "group": "ITA"
+   },
+   {
+    "symbol": "IYT",
+    "etf": true
+   },
+   {
+    "symbol": "UNP",
+    "group": "IYT"
+   },
+   {
+    "symbol": "CSX",
+    "group": "IYT"
+   },
+   {
+    "symbol": "NSC",
+    "group": "IYT"
+   },
+   {
+    "symbol": "UPS",
+    "group": "IYT"
+   },
+   {
+    "symbol": "FDX",
+    "group": "IYT"
+   },
+   {
+    "symbol": "ODFL",
+    "group": "IYT"
+   },
+   {
+    "symbol": "JBHT",
+    "group": "IYT"
+   },
+   {
+    "symbol": "DAL",
+    "group": "IYT"
+   },
+   {
+    "symbol": "UAL",
+    "group": "IYT"
+   },
+   {
+    "symbol": "LUV",
+    "group": "IYT"
+   },
+   {
+    "symbol": "CHRW",
+    "group": "IYT"
+   },
+   {
+    "symbol": "XPO",
+    "group": "IYT"
+   },
+   {
+    "symbol": "SAIA",
+    "group": "IYT"
+   },
+   {
+    "symbol": "KNX",
+    "group": "IYT"
+   },
+   {
+    "symbol": "EXPD",
+    "group": "IYT"
+   },
+   {
+    "symbol": "KRE",
+    "etf": true
+   },
+   {
+    "symbol": "ZION",
+    "group": "KRE"
+   },
+   {
+    "symbol": "CFG",
+    "group": "KRE"
+   },
+   {
+    "symbol": "HBAN",
+    "group": "KRE"
+   },
+   {
+    "symbol": "RF",
+    "group": "KRE"
+   },
+   {
+    "symbol": "KEY",
+    "group": "KRE"
+   },
+   {
+    "symbol": "TFC",
+    "group": "KRE"
+   },
+   {
+    "symbol": "FITB",
+    "group": "KRE"
+   },
+   {
+    "symbol": "MTB",
+    "group": "KRE"
+   },
+   {
+    "symbol": "EWBC",
+    "group": "KRE"
+   },
+   {
+    "symbol": "WAL",
+    "group": "KRE"
+   },
+   {
+    "symbol": "FHN",
+    "group": "KRE"
+   },
+   {
+    "symbol": "PNFP",
+    "group": "KRE"
+   },
+   {
+    "symbol": "COLB",
+    "group": "KRE"
+   },
+   {
+    "symbol": "PAVE",
+    "etf": true
+   },
+   {
+    "symbol": "PWR",
+    "group": "PAVE"
+   },
+   {
+    "symbol": "ETN",
+    "group": "PAVE"
+   },
+   {
+    "symbol": "VMC",
+    "group": "PAVE"
+   },
+   {
+    "symbol": "MLM",
+    "group": "PAVE"
+   },
+   {
+    "symbol": "URI",
+    "group": "PAVE"
+   },
+   {
+    "symbol": "PH",
+    "group": "PAVE"
+   },
+   {
+    "symbol": "TT",
+    "group": "PAVE"
+   },
+   {
+    "symbol": "NUE",
+    "group": "PAVE"
+   },
+   {
+    "symbol": "STLD",
+    "group": "PAVE"
+   },
+   {
+    "symbol": "EMR",
+    "group": "PAVE"
+   },
+   {
+    "symbol": "DE",
+    "group": "PAVE"
+   },
+   {
+    "symbol": "FAST",
+    "group": "PAVE"
+   },
+   {
+    "symbol": "SRE",
+    "group": "PAVE"
+   },
+   {
+    "symbol": "SMH",
+    "etf": true
+   },
+   {
+    "symbol": "NVDA",
+    "group": "SMH",
+    "lane": true
+   },
+   {
+    "symbol": "TSM",
+    "group": "SMH"
+   },
+   {
+    "symbol": "AVGO",
+    "group": "SMH",
+    "lane": true
+   },
+   {
+    "symbol": "ASML",
+    "group": "SMH"
+   },
+   {
+    "symbol": "MU",
+    "group": "SMH",
+    "lane": true
+   },
+   {
+    "symbol": "QCOM",
+    "group": "SMH"
+   },
+   {
+    "symbol": "AMAT",
+    "group": "SMH"
+   },
+   {
+    "symbol": "LRCX",
+    "group": "SMH"
+   },
+   {
+    "symbol": "KLAC",
+    "group": "SMH"
+   },
+   {
+    "symbol": "INTC",
+    "group": "SMH",
+    "lane": true
+   },
+   {
+    "symbol": "MRVL",
+    "group": "SMH"
+   },
+   {
+    "symbol": "ARM",
+    "group": "SMH",
+    "lane": true
+   },
+   {
+    "symbol": "ON",
+    "group": "SMH"
+   },
+   {
+    "symbol": "MCHP",
+    "group": "SMH"
+   },
+   {
+    "symbol": "TAN",
+    "etf": true
+   },
+   {
+    "symbol": "FSLR",
+    "group": "TAN"
+   },
+   {
+    "symbol": "ENPH",
+    "group": "TAN"
+   },
+   {
+    "symbol": "NXT",
+    "group": "TAN"
+   },
+   {
+    "symbol": "RUN",
+    "group": "TAN"
+   },
+   {
+    "symbol": "SEDG",
+    "group": "TAN"
+   },
+   {
+    "symbol": "ARRY",
+    "group": "TAN"
+   },
+   {
+    "symbol": "CSIQ",
+    "group": "TAN"
+   },
+   {
+    "symbol": "SHLS",
+    "group": "TAN"
+   },
+   {
+    "symbol": "JKS",
+    "group": "TAN"
+   },
+   {
+    "symbol": "XBI",
+    "etf": true
+   },
+   {
+    "symbol": "EXEL",
+    "group": "XBI"
+   },
+   {
+    "symbol": "INCY",
+    "group": "XBI"
+   },
+   {
+    "symbol": "NBIX",
+    "group": "XBI"
+   },
+   {
+    "symbol": "SRPT",
+    "group": "XBI"
+   },
+   {
+    "symbol": "IONS",
+    "group": "XBI"
+   },
+   {
+    "symbol": "BMRN",
+    "group": "XBI"
+   },
+   {
+    "symbol": "ALNY",
+    "group": "XBI"
+   },
+   {
+    "symbol": "UTHR",
+    "group": "XBI"
+   },
+   {
+    "symbol": "INSM",
+    "group": "XBI"
+   },
+   {
+    "symbol": "ROIV",
+    "group": "XBI"
+   },
+   {
+    "symbol": "VKTX",
+    "group": "XBI"
+   },
+   {
+    "symbol": "NTLA",
+    "group": "XBI"
+   },
+   {
+    "symbol": "ACAD",
+    "group": "XBI"
+   },
+   {
+    "symbol": "XHB",
+    "etf": true
+   },
+   {
+    "symbol": "DHI",
+    "group": "XHB"
+   },
+   {
+    "symbol": "LEN",
+    "group": "XHB"
+   },
+   {
+    "symbol": "PHM",
+    "group": "XHB"
+   },
+   {
+    "symbol": "NVR",
+    "group": "XHB"
+   },
+   {
+    "symbol": "TOL",
+    "group": "XHB"
+   },
+   {
+    "symbol": "KBH",
+    "group": "XHB"
+   },
+   {
+    "symbol": "MTH",
+    "group": "XHB"
+   },
+   {
+    "symbol": "BLDR",
+    "group": "XHB"
+   },
+   {
+    "symbol": "HD",
+    "group": "XHB"
+   },
+   {
+    "symbol": "LOW",
+    "group": "XHB"
+   },
+   {
+    "symbol": "MAS",
+    "group": "XHB"
+   },
+   {
+    "symbol": "OC",
+    "group": "XHB"
+   },
+   {
+    "symbol": "SHW",
+    "group": "XHB"
+   },
+   {
+    "symbol": "TREX",
+    "group": "XHB"
+   },
+   {
+    "symbol": "LII",
+    "group": "XHB"
+   },
+   {
+    "symbol": "XLC",
+    "etf": true
+   },
+   {
+    "symbol": "META",
+    "group": "XLC",
+    "lane": true
+   },
+   {
+    "symbol": "GOOGL",
+    "group": "XLC",
+    "lane": true
+   },
+   {
+    "symbol": "NFLX",
+    "group": "XLC",
+    "lane": true
+   },
+   {
+    "symbol": "TMUS",
+    "group": "XLC"
+   },
+   {
+    "symbol": "DIS",
+    "group": "XLC"
+   },
+   {
+    "symbol": "VZ",
+    "group": "XLC"
+   },
+   {
+    "symbol": "T",
+    "group": "XLC"
+   },
+   {
+    "symbol": "CMCSA",
+    "group": "XLC"
+   },
+   {
+    "symbol": "CHTR",
+    "group": "XLC"
+   },
+   {
+    "symbol": "EA",
+    "group": "XLC"
+   },
+   {
+    "symbol": "TTWO",
+    "group": "XLC"
+   },
+   {
+    "symbol": "WBD",
+    "group": "XLC"
+   },
+   {
+    "symbol": "LYV",
+    "group": "XLC"
+   },
+   {
+    "symbol": "OMC",
+    "group": "XLC"
+   },
+   {
+    "symbol": "RDDT",
+    "group": "XLC",
+    "lane": true
+   },
+   {
+    "symbol": "XLE",
+    "etf": true
+   },
+   {
+    "symbol": "XOM",
+    "group": "XLE"
+   },
+   {
+    "symbol": "CVX",
+    "group": "XLE"
+   },
+   {
+    "symbol": "COP",
+    "group": "XLE"
+   },
+   {
+    "symbol": "EOG",
+    "group": "XLE"
+   },
+   {
+    "symbol": "SLB",
+    "group": "XLE"
+   },
+   {
+    "symbol": "OXY",
+    "group": "XLE"
+   },
+   {
+    "symbol": "MPC",
+    "group": "XLE"
+   },
+   {
+    "symbol": "PSX",
+    "group": "XLE"
+   },
+   {
+    "symbol": "VLO",
+    "group": "XLE"
+   },
+   {
+    "symbol": "WMB",
+    "group": "XLE"
+   },
+   {
+    "symbol": "OKE",
+    "group": "XLE"
+   },
+   {
+    "symbol": "KMI",
+    "group": "XLE"
+   },
+   {
+    "symbol": "HAL",
+    "group": "XLE"
+   },
+   {
+    "symbol": "DVN",
+    "group": "XLE"
+   },
+   {
+    "symbol": "FANG",
+    "group": "XLE"
+   },
+   {
+    "symbol": "XLF",
+    "etf": true
+   },
+   {
+    "symbol": "JPM",
+    "group": "XLF"
+   },
+   {
+    "symbol": "V",
+    "group": "XLF"
+   },
+   {
+    "symbol": "MA",
+    "group": "XLF"
+   },
+   {
+    "symbol": "BAC",
+    "group": "XLF"
+   },
+   {
+    "symbol": "WFC",
+    "group": "XLF"
+   },
+   {
+    "symbol": "GS",
+    "group": "XLF"
+   },
+   {
+    "symbol": "MS",
+    "group": "XLF"
+   },
+   {
+    "symbol": "AXP",
+    "group": "XLF"
+   },
+   {
+    "symbol": "C",
+    "group": "XLF"
+   },
+   {
+    "symbol": "SCHW",
+    "group": "XLF"
+   },
+   {
+    "symbol": "BLK",
+    "group": "XLF"
+   },
+   {
+    "symbol": "PGR",
+    "group": "XLF"
+   },
+   {
+    "symbol": "COF",
+    "group": "XLF"
+   },
+   {
+    "symbol": "SPGI",
+    "group": "XLF"
+   },
+   {
+    "symbol": "XLK",
+    "etf": true
+   },
+   {
+    "symbol": "AAPL",
+    "group": "XLK",
+    "lane": true
+   },
+   {
+    "symbol": "CSCO",
+    "group": "XLK"
+   },
+   {
+    "symbol": "IBM",
+    "group": "XLK"
+   },
+   {
+    "symbol": "TXN",
+    "group": "XLK"
+   },
+   {
+    "symbol": "XLP",
+    "etf": true
+   },
+   {
+    "symbol": "PG",
+    "group": "XLP"
+   },
+   {
+    "symbol": "COST",
+    "group": "XLP"
+   },
+   {
+    "symbol": "WMT",
+    "group": "XLP"
+   },
+   {
+    "symbol": "KO",
+    "group": "XLP"
+   },
+   {
+    "symbol": "PEP",
+    "group": "XLP"
+   },
+   {
+    "symbol": "PM",
+    "group": "XLP"
+   },
+   {
+    "symbol": "MO",
+    "group": "XLP"
+   },
+   {
+    "symbol": "MDLZ",
+    "group": "XLP"
+   },
+   {
+    "symbol": "CL",
+    "group": "XLP"
+   },
+   {
+    "symbol": "KMB",
+    "group": "XLP"
+   },
+   {
+    "symbol": "KDP",
+    "group": "XLP"
+   },
+   {
+    "symbol": "GIS",
+    "group": "XLP"
+   },
+   {
+    "symbol": "KR",
+    "group": "XLP"
+   },
+   {
+    "symbol": "TGT",
+    "group": "XLP"
+   },
+   {
+    "symbol": "MNST",
+    "group": "XLP"
+   },
+   {
+    "symbol": "XLRE",
+    "etf": true
+   },
+   {
+    "symbol": "PLD",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "AMT",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "WELL",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "EQIX",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "SPG",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "O",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "PSA",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "DLR",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "CCI",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "VICI",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "EXR",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "AVB",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "EQR",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "CBRE",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "IRM",
+    "group": "XLRE"
+   },
+   {
+    "symbol": "XLU",
+    "etf": true
+   },
+   {
+    "symbol": "NEE",
+    "group": "XLU"
+   },
+   {
+    "symbol": "SO",
+    "group": "XLU"
+   },
+   {
+    "symbol": "DUK",
+    "group": "XLU"
+   },
+   {
+    "symbol": "CEG",
+    "group": "XLU"
+   },
+   {
+    "symbol": "VST",
+    "group": "XLU"
+   },
+   {
+    "symbol": "AEP",
+    "group": "XLU"
+   },
+   {
+    "symbol": "D",
+    "group": "XLU"
+   },
+   {
+    "symbol": "EXC",
+    "group": "XLU"
+   },
+   {
+    "symbol": "XEL",
+    "group": "XLU"
+   },
+   {
+    "symbol": "PCG",
+    "group": "XLU"
+   },
+   {
+    "symbol": "PEG",
+    "group": "XLU"
+   },
+   {
+    "symbol": "ED",
+    "group": "XLU"
+   },
+   {
+    "symbol": "ETR",
+    "group": "XLU"
+   },
+   {
+    "symbol": "WEC",
+    "group": "XLU"
+   },
+   {
+    "symbol": "XLV",
+    "etf": true
+   },
+   {
+    "symbol": "LLY",
+    "group": "XLV"
+   },
+   {
+    "symbol": "UNH",
+    "group": "XLV"
+   },
+   {
+    "symbol": "JNJ",
+    "group": "XLV"
+   },
+   {
+    "symbol": "ABBV",
+    "group": "XLV"
+   },
+   {
+    "symbol": "MRK",
+    "group": "XLV"
+   },
+   {
+    "symbol": "TMO",
+    "group": "XLV"
+   },
+   {
+    "symbol": "ABT",
+    "group": "XLV"
+   },
+   {
+    "symbol": "ISRG",
+    "group": "XLV"
+   },
+   {
+    "symbol": "AMGN",
+    "group": "XLV"
+   },
+   {
+    "symbol": "BSX",
+    "group": "XLV"
+   },
+   {
+    "symbol": "DHR",
+    "group": "XLV"
+   },
+   {
+    "symbol": "GILD",
+    "group": "XLV"
+   },
+   {
+    "symbol": "VRTX",
+    "group": "XLV"
+   },
+   {
+    "symbol": "SYK",
+    "group": "XLV"
+   },
+   {
+    "symbol": "HCA",
+    "group": "XLV"
+   },
+   {
+    "symbol": "XLY",
+    "etf": true
+   },
+   {
+    "symbol": "AMZN",
+    "group": "XLY",
+    "lane": true
+   },
+   {
+    "symbol": "MCD",
+    "group": "XLY"
+   },
+   {
+    "symbol": "BKNG",
+    "group": "XLY"
+   },
+   {
+    "symbol": "TJX",
+    "group": "XLY"
+   },
+   {
+    "symbol": "SBUX",
+    "group": "XLY"
+   },
+   {
+    "symbol": "NKE",
+    "group": "XLY"
+   },
+   {
+    "symbol": "ORLY",
+    "group": "XLY"
+   },
+   {
+    "symbol": "CMG",
+    "group": "XLY"
+   },
+   {
+    "symbol": "ABNB",
+    "group": "XLY"
+   },
+   {
+    "symbol": "RCL",
+    "group": "XLY"
+   },
+   {
+    "symbol": "GM",
+    "group": "XLY"
+   },
+   {
+    "symbol": "MAR",
+    "group": "XLY"
+   },
+   {
+    "symbol": "XME",
+    "etf": true
+   },
+   {
+    "symbol": "FCX",
+    "group": "XME"
+   },
+   {
+    "symbol": "CLF",
+    "group": "XME"
+   },
+   {
+    "symbol": "AA",
+    "group": "XME"
+   },
+   {
+    "symbol": "MP",
+    "group": "XME"
+   },
+   {
+    "symbol": "CENX",
+    "group": "XME"
+   },
+   {
+    "symbol": "CMC",
+    "group": "XME"
+   },
+   {
+    "symbol": "RS",
+    "group": "XME"
+   },
+   {
+    "symbol": "ATI",
+    "group": "XME"
+   },
+   {
+    "symbol": "HCC",
+    "group": "XME"
+   },
+   {
+    "symbol": "UEC",
+    "group": "XME"
+   },
+   {
+    "symbol": "XOP",
+    "etf": true
+   },
+   {
+    "symbol": "APA",
+    "group": "XOP"
+   },
+   {
+    "symbol": "OVV",
+    "group": "XOP"
+   },
+   {
+    "symbol": "AR",
+    "group": "XOP"
+   },
+   {
+    "symbol": "RRC",
+    "group": "XOP"
+   },
+   {
+    "symbol": "EQT",
+    "group": "XOP"
+   },
+   {
+    "symbol": "CTRA",
+    "group": "XOP"
+   },
+   {
+    "symbol": "MTDR",
+    "group": "XOP"
+   },
+   {
+    "symbol": "PR",
+    "group": "XOP"
+   },
+   {
+    "symbol": "CHRD",
+    "group": "XOP"
+   },
+   {
+    "symbol": "SM",
+    "group": "XOP"
+   },
+   {
+    "symbol": "CNX",
+    "group": "XOP"
+   },
+   {
+    "symbol": "MUR",
+    "group": "XOP"
+   },
+   {
+    "symbol": "NOG",
+    "group": "XOP"
+   },
+   {
+    "symbol": "XRT",
+    "etf": true
+   },
+   {
+    "symbol": "ROST",
+    "group": "XRT"
+   },
+   {
+    "symbol": "BURL",
+    "group": "XRT"
+   },
+   {
+    "symbol": "ULTA",
+    "group": "XRT"
+   },
+   {
+    "symbol": "DKS",
+    "group": "XRT"
+   },
+   {
+    "symbol": "BBY",
+    "group": "XRT"
+   },
+   {
+    "symbol": "CVNA",
+    "group": "XRT"
+   },
+   {
+    "symbol": "CHWY",
+    "group": "XRT"
+   },
+   {
+    "symbol": "ANF",
+    "group": "XRT"
+   },
+   {
+    "symbol": "GAP",
+    "group": "XRT"
+   },
+   {
+    "symbol": "EBAY",
+    "group": "XRT"
+   },
+   {
+    "symbol": "TSCO",
+    "group": "XRT"
+   },
+   {
+    "symbol": "DG",
+    "group": "XRT"
+   },
+   {
+    "symbol": "CELH"
+   },
+   {
+    "symbol": "NAVN"
+   },
+   {
+    "symbol": "MSTR",
+    "lane": true
+   },
+   {
+    "symbol": "SMCI",
+    "lane": true
+   },
+   {
+    "symbol": "UBER",
+    "lane": true
+   },
+   {
+    "symbol": "IONQ",
+    "lane": true
+   },
+   {
+    "symbol": "SOFI",
+    "lane": true
+   },
+   {
+    "symbol": "ANT"
+   },
+   {
+    "symbol": "CRWV"
+   },
+   {
+    "symbol": "RKLB"
+   },
+   {
+    "symbol": "SPCX"
+   }
+  ],
+  "exclude": [
+   "CYBR",
+   "VRNS",
+   "EA",
+   "WBD",
+   "AVB",
+   "CTRA",
+   "EQR"
+  ],
+  "params": {
+   "rvol_min": 0.8,
+   "base_minutes": 30,
+   "max_base_depth_pct": 1.5,
+   "min_move_pct": 1,
+   "max_new_per_scan": 2,
+   "max_new_per_day": 6,
+   "cutoff": "14:30",
+   "execute": false,
+   "telegram": false
+  }
+ }
 }
