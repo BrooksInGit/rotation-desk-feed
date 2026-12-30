@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T15:12:00Z",
-  "source": "hourly check 2026-12-30 10:05 ET",
+  "updated_at": "2026-12-30T16:12:00Z",
+  "source": "hourly check 2026-12-30 11:05 ET",
   "slippage_frac": 0.25,
   "exit_rules": {
     "scalp": {
@@ -151,46 +151,6 @@
         "dte": [
           30,
           45
-        ],
-        "max_spread_pct": 0.08
-      }
-    },
-    {
-      "id": "20261224-swing-LOW-P:entry",
-      "play_id": "20261224-swing-LOW-P",
-      "symbol": "LOW",
-      "kind": "entry",
-      "status": "active",
-      "expires": "2026-12-31",
-      "module": "swing",
-      "setup": "failed_rally",
-      "direction": "put",
-      "trigger": {
-        "type": "below",
-        "price": 217.85
-      },
-      "confirmation": {
-        "rvol_min": 1.0,
-        "vwap": "below",
-        "max_extension_pct": 0.025,
-        "spy_block_pct": 0.0075,
-        "skip_first_minutes": 5,
-        "rs_exempt": {
-          "min_move_pct": 0.01,
-          "hard_block_pct": 0.015
-        }
-      },
-      "plan": "LOW put (XHB laggard; failed_rally: +3.4% rally on lighter volume into the 50-day 219.45 / falling 21-EMA 222.65), trigger < 217.85, stk stop 223.77, target 206.01; option stop -45% / x1.8; dte 30-55 (earnings 02/24)",
-      "stock_stop": 223.77,
-      "target_stock": 206.01,
-      "contract_rule": {
-        "dte": [
-          30,
-          55
-        ],
-        "delta": [
-          0.4,
-          0.7
         ],
         "max_spread_pct": 0.08
       }
@@ -388,42 +348,6 @@
         ],
         "max_spread_pct": 0.08
       }
-    },
-    {
-      "symbol": "CRWD",
-      "status": "active",
-      "expires": "2026-12-30",
-      "module": "scalp",
-      "direction": "call",
-      "contract_rule": {
-        "dte": [
-          0,
-          7
-        ],
-        "delta": [
-          0.4,
-          0.6
-        ],
-        "max_spread_pct": 0.05
-      },
-      "id": "20261230-scalp-CRWD-C-orb:entry",
-      "play_id": "20261230-scalp-CRWD-C-orb",
-      "kind": "entry",
-      "setup": "orb",
-      "trigger": {
-        "type": "orb_high",
-        "minutes": 30
-      },
-      "confirmation": {
-        "rvol_min": 0.8,
-        "vwap": "above",
-        "max_extension_pct": 0.01,
-        "spy_block_pct": 0.0,
-        "skip_first_minutes": 5,
-        "max_vwap_dist_pct": 0.005
-      },
-      "pair": "CRWD-20261230",
-      "plan": "desk orb CRWD CALL (PM +3.4%), > 30-min opening-range high; likely 12/31 $275C; stk stop 1% / 2R; opt -28% / x1.8"
     },
     {
       "symbol": "CRWD",
