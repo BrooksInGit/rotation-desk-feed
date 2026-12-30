@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T21:45:00Z",
- "source": "evening scan 2026-12-29",
+ "updated_at": "2026-12-30T13:48:33Z",
+ "source": "pre-market brief 2026-12-30",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -532,6 +532,363 @@
     ],
     "max_spread_pct": 0.08
    }
+  },
+  {
+   "symbol": "CRWD",
+   "status": "active",
+   "expires": "2026-12-30",
+   "module": "scalp",
+   "direction": "call",
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "id": "20261230-scalp-CRWD-C:entry",
+   "play_id": "20261230-scalp-CRWD-C",
+   "kind": "entry",
+   "setup": "pm_break",
+   "trigger": {
+    "type": "above",
+    "price": 274.01
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "pair": "CRWD-20261230",
+   "track_only": true,
+   "stock_stop": 271.27,
+   "target_stock": 279.49,
+   "plan": "tracked pm_break CRWD CALL (PM +3.4%), > PM high 274.00; likely 12/31 $275C; stk stop 271.27 / tgt 279.49; opt -28% / x1.8"
+  },
+  {
+   "symbol": "CRWD",
+   "status": "active",
+   "expires": "2026-12-30",
+   "module": "scalp",
+   "direction": "call",
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "id": "20261230-scalp-CRWD-C-orb:entry",
+   "play_id": "20261230-scalp-CRWD-C-orb",
+   "kind": "entry",
+   "setup": "orb",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "pair": "CRWD-20261230",
+   "plan": "desk orb CRWD CALL (PM +3.4%), > 30-min opening-range high; likely 12/31 $275C; stk stop 1% / 2R; opt -28% / x1.8"
+  },
+  {
+   "symbol": "CRWD",
+   "status": "active",
+   "expires": "2026-12-30",
+   "module": "scalp",
+   "direction": "call",
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "id": "20261230-scalp-CRWD-C-reclaim:entry",
+   "play_id": "20261230-scalp-CRWD-C-reclaim",
+   "kind": "entry",
+   "setup": "level_reclaim",
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     265.83,
+     267.97
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0075,
+    "max_vwap_dist_pct": 0.005
+   },
+   "track_only": true,
+   "stock_stop": 265.03,
+   "target_stock": 274.0,
+   "plan": "tracked level_reclaim CRWD CALL at prior-day high 266.90, zone 265.83-267.97, stk stop 265.03 / tgt 274.0"
+  },
+  {
+   "symbol": "IONQ",
+   "status": "active",
+   "expires": "2026-12-30",
+   "module": "scalp",
+   "direction": "call",
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "id": "20261230-scalp-IONQ-C:entry",
+   "play_id": "20261230-scalp-IONQ-C",
+   "kind": "entry",
+   "setup": "pm_break",
+   "trigger": {
+    "type": "above",
+    "price": 33.65
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "pair": "IONQ-20261230",
+   "track_only": true,
+   "stock_stop": 33.31,
+   "target_stock": 34.33,
+   "plan": "tracked pm_break IONQ CALL (PM +3.1%), > PM high 33.64; likely 12/31 $33C; stk stop 33.31 / tgt 34.33; opt -28% / x1.8"
+  },
+  {
+   "symbol": "IONQ",
+   "status": "active",
+   "expires": "2026-12-30",
+   "module": "scalp",
+   "direction": "call",
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "id": "20261230-scalp-IONQ-C-orb:entry",
+   "play_id": "20261230-scalp-IONQ-C-orb",
+   "kind": "entry",
+   "setup": "orb",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "pair": "IONQ-20261230",
+   "plan": "desk orb IONQ CALL (PM +3.1%), > 30-min opening-range high; likely 12/31 $33C; stk stop 1% / 2R; opt -28% / x1.8"
+  },
+  {
+   "symbol": "IONQ",
+   "status": "active",
+   "expires": "2026-12-30",
+   "module": "scalp",
+   "direction": "call",
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "id": "20261230-scalp-IONQ-C-reclaim:entry",
+   "play_id": "20261230-scalp-IONQ-C-reclaim",
+   "kind": "entry",
+   "setup": "level_reclaim",
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     32.37,
+     32.63
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0075,
+    "max_vwap_dist_pct": 0.005
+   },
+   "track_only": true,
+   "stock_stop": 32.27,
+   "target_stock": 33.64,
+   "plan": "tracked level_reclaim IONQ CALL at shelf 32.44-32.55 (12/22 low, 12/23 high), zone 32.37-32.63, stk stop 32.27 / tgt 33.64"
+  },
+  {
+   "symbol": "MSTR",
+   "status": "active",
+   "expires": "2026-12-30",
+   "module": "scalp",
+   "direction": "call",
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "id": "20261230-scalp-MSTR-C:entry",
+   "play_id": "20261230-scalp-MSTR-C",
+   "kind": "entry",
+   "setup": "pm_break",
+   "trigger": {
+    "type": "above",
+    "price": 64.17
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "pair": "MSTR-20261230",
+   "track_only": true,
+   "stock_stop": 63.53,
+   "target_stock": 65.45,
+   "plan": "tracked pm_break MSTR CALL (PM +1.7%), > PM high 64.16; likely 12/31 $64C; stk stop 63.53 / tgt 65.45; opt -28% / x1.8"
+  },
+  {
+   "symbol": "MSTR",
+   "status": "active",
+   "expires": "2026-12-30",
+   "module": "scalp",
+   "direction": "call",
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "id": "20261230-scalp-MSTR-C-orb:entry",
+   "play_id": "20261230-scalp-MSTR-C-orb",
+   "kind": "entry",
+   "setup": "orb",
+   "trigger": {
+    "type": "orb_high",
+    "minutes": 30
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0,
+    "skip_first_minutes": 5,
+    "max_vwap_dist_pct": 0.005
+   },
+   "pair": "MSTR-20261230",
+   "plan": "desk orb MSTR CALL (PM +1.7%), > 30-min opening-range high; likely 12/31 $64C; stk stop 1% / 2R; opt -28% / x1.8"
+  },
+  {
+   "symbol": "MSTR",
+   "status": "active",
+   "expires": "2026-12-30",
+   "module": "scalp",
+   "direction": "call",
+   "contract_rule": {
+    "dte": [
+     0,
+     7
+    ],
+    "delta": [
+     0.4,
+     0.6
+    ],
+    "max_spread_pct": 0.05
+   },
+   "id": "20261230-scalp-MSTR-C-reclaim:entry",
+   "play_id": "20261230-scalp-MSTR-C-reclaim",
+   "kind": "entry",
+   "setup": "level_reclaim",
+   "trigger": {
+    "type": "reclaim_above",
+    "zone": [
+     62.91,
+     63.41
+    ],
+    "window": [
+     "09:45",
+     "11:30"
+    ]
+   },
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "above",
+    "max_extension_pct": 0.01,
+    "spy_block_pct": 0.0075,
+    "max_vwap_dist_pct": 0.005
+   },
+   "track_only": true,
+   "stock_stop": 62.72,
+   "target_stock": 64.79,
+   "plan": "tracked level_reclaim MSTR CALL at shelf 63.01-63.31 (12/28, 12/29 opens), zone 62.91-63.41, stk stop 62.72 / tgt 64.79"
   }
  ],
  "scan": {
@@ -1968,7 +2325,15 @@
     "symbol": "SPCX"
    }
   ],
-  "exclude": [],
+  "exclude": [
+   "CYBR",
+   "VRNS",
+   "EA",
+   "WBD",
+   "AVB",
+   "CTRA",
+   "EQR"
+  ],
   "params": {
    "rvol_min": 0.8,
    "base_minutes": 30,
