@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T20:10:00Z",
- "source": "hourly check 2026-12-30 15:05 ET",
+ "updated_at": "2026-12-30T21:55:00Z",
+ "source": "evening run 2026-12-30",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -116,46 +116,6 @@
    }
   },
   {
-   "id": "20261222-swing-BLDR-P:entry",
-   "play_id": "20261222-swing-BLDR-P",
-   "symbol": "BLDR",
-   "kind": "entry",
-   "status": "active",
-   "expires": "2026-12-30",
-   "module": "swing",
-   "setup": "breakdown",
-   "direction": "put",
-   "trigger": {
-    "type": "below",
-    "price": 45.44
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.025,
-    "spy_block_pct": 0.0075,
-    "skip_first_minutes": 5,
-    "rs_exempt": {
-     "min_move_pct": 0.01,
-     "hard_block_pct": 0.015
-    }
-   },
-   "plan": "BLDR put (XHB laggard; breakdown), trigger < 45.44, stk stop 48.15, target 40.02; option stop -45% / x1.8; dte 30-45 (Earnings 2027-02-16 am (RH tentative))",
-   "stock_stop": 48.15,
-   "target_stock": 40.02,
-   "contract_rule": {
-    "delta": [
-     0.4,
-     0.7
-    ],
-    "dte": [
-     30,
-     45
-    ],
-    "max_spread_pct": 0.08
-   }
-  },
-  {
    "status": "active",
    "module": "swing",
    "setup": "breakout",
@@ -166,9 +126,9 @@
    "kind": "stop",
    "trigger": {
     "type": "below",
-    "price": 194.38
+    "price": 193.24
    },
-   "plan": "LYV 22 sh @186.81 (Alpaca): manual 25A time stop at session 20 (12/29, +0.68R) - exit at the 12/29 close 194.38; stop/target straddle the close so the next trade exits (needs executor fix 25B; Alpaca bracket stop is still 175.60)"
+   "plan": "LYV 22 sh @186.81 (Alpaca): manual 25A time stop (20 sessions reached 12/29); 12/30 exit failed (Alpaca 403: shares held by bracket legs, fix 25B not deployed). Re-armed at the 12/30 close 193.24; stop/target straddle the close. James: close by hand or deploy 25B."
   },
   {
    "status": "active",
@@ -245,9 +205,9 @@
    "kind": "target",
    "trigger": {
     "type": "above",
-    "price": 194.39
+    "price": 193.25
    },
-   "plan": "LYV 22 sh @186.81 (Alpaca): manual 25A time-stop exit at the 12/29 close (other side of the straddle; replaces the 204.28 target)"
+   "plan": "LYV 22 sh @186.81 (Alpaca): manual 25A time-stop exit, other side of the straddle at the 12/30 close 193.24"
   },
   {
    "id": "20261228-swing-GEN-C-no_rvol:stop",
@@ -350,40 +310,182 @@
    }
   },
   {
-   "symbol": "MSTR",
+   "id": "20261215-swing-AMT-C:stop",
+   "play_id": "20261215-swing-AMT-C",
+   "symbol": "AMT",
+   "kind": "stop",
    "status": "active",
-   "expires": "2026-12-30",
-   "module": "scalp",
+   "module": "swing",
+   "setup": "breakout",
    "direction": "call",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261230-scalp-MSTR-C-orb:entry",
-   "play_id": "20261230-scalp-MSTR-C-orb",
-   "kind": "entry",
-   "setup": "orb",
    "trigger": {
-    "type": "orb_high",
-    "minutes": 30
+    "type": "below",
+    "price": 196.79
+   },
+   "plan": "AMT 19 sh @192.84 (Alpaca): manual 25A time stop at session 10 (12/30, +0.33R < +0.5R) - exit at the 12/30 close 196.79; stop/target straddle the close (needs executor fix 25B; Alpaca bracket stop 180.90 / tgt 215.94 still live)"
+  },
+  {
+   "id": "20261215-swing-AMT-C:target",
+   "play_id": "20261215-swing-AMT-C",
+   "symbol": "AMT",
+   "kind": "target",
+   "status": "active",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 196.8
+   },
+   "plan": "AMT 19 sh @192.84 (Alpaca): manual 25A time-stop exit, other side of the straddle at the 12/30 close"
+  },
+  {
+   "id": "20261224-swing-LOW-P-no_rvol:stop",
+   "play_id": "20261224-swing-LOW-P-no_rvol",
+   "symbol": "LOW",
+   "kind": "stop",
+   "status": "active",
+   "module": "swing",
+   "setup": "failed_rally",
+   "direction": "put",
+   "trigger": {
+    "type": "above",
+    "price": 223.77
+   },
+   "plan": "tracked LOW no_rvol short 40 @217.78, stk stop 223.77 / tgt 206.01",
+   "track_only": true
+  },
+  {
+   "id": "20261224-swing-LOW-P-no_rvol:target",
+   "play_id": "20261224-swing-LOW-P-no_rvol",
+   "symbol": "LOW",
+   "kind": "target",
+   "status": "active",
+   "module": "swing",
+   "setup": "failed_rally",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 206.01
+   },
+   "plan": "tracked LOW no_rvol short 40 @217.78, stk stop 223.77 / tgt 206.01",
+   "track_only": true
+  },
+  {
+   "id": "20261230-swing-APP-C:entry",
+   "play_id": "20261230-swing-APP-C",
+   "symbol": "APP",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2027-01-07",
+   "module": "swing",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 509.69
    },
    "confirmation": {
     "rvol_min": 0.8,
     "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
     "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
    },
-   "pair": "MSTR-20261230",
-   "plan": "desk orb MSTR CALL (PM +1.7%), > 30-min opening-range high; likely 12/31 $64C; stk stop 1% / 2R; opt -28% / x1.8"
+   "plan": "APP call (IGV leader; 7-session base 488.76-509.68, depth 4.1%, base vol 0.63x), trigger > 509.69, stk stop 488.75, target 551.57; option stop -45% / x1.8; dte 30-37 (earnings 2027-02-10 pm, RH tentative)",
+   "stock_stop": 488.75,
+   "target_stock": 551.57,
+   "contract_rule": {
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "dte": [
+     30,
+     37
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "id": "20261230-swing-TREX-P:entry",
+   "play_id": "20261230-swing-TREX-P",
+   "symbol": "TREX",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2027-01-07",
+   "module": "swing",
+   "setup": "failed_rally",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 50.19
+   },
+   "confirmation": {
+    "rvol_min": 1.0,
+    "vwap": "below",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "TREX put (XHB laggard; failed rally +6.4% into falling 21 EMA on light volume), trigger < 50.19, stk stop 52.49, target 45.59; option stop -45% / x1.8; dte 30-51 (earnings 2027-02-23 pm, RH tentative)",
+   "stock_stop": 52.49,
+   "target_stock": 45.59,
+   "contract_rule": {
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "dte": [
+     30,
+     51
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "id": "20261230-swing-CRM-P:entry",
+   "play_id": "20261230-swing-CRM-P",
+   "symbol": "CRM",
+   "kind": "entry",
+   "status": "active",
+   "expires": "2027-01-07",
+   "module": "swing",
+   "setup": "breakdown",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 152.71
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "below",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5
+   },
+   "plan": "CRM put (individual laggard, RS at 63d low; breakdown below 152.72 support), trigger < 152.71, stk stop 160.81, target 136.51; option stop -45% / x1.8; dte 30-51 (earnings 2027-02-24 pm, RH tentative)",
+   "stock_stop": 160.81,
+   "target_stock": 136.51,
+   "contract_rule": {
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "dte": [
+     30,
+     51
+    ],
+    "max_spread_pct": 0.08
+   }
   }
  ],
  "scan": {
