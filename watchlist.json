@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T20:10:00Z",
- "source": "hourly check 2026-12-31 15:05 ET",
+ "updated_at": "2026-12-31T21:55:00Z",
+ "source": "evening run 2026-12-31",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -126,9 +126,9 @@
    "kind": "stop",
    "trigger": {
     "type": "below",
-    "price": 193.24
+    "price": 186.77
    },
-   "plan": "LYV 22 sh @186.81 (Alpaca): manual 25A time stop (20 sessions reached 12/29); 12/30 exit failed (Alpaca 403: shares held by bracket legs, fix 25B not deployed). Re-armed at the 12/30 close 193.24; stop/target straddle the close. James: close by hand or deploy 25B."
+   "plan": "LYV 22 sh @186.81 (Alpaca): manual 25A exit (past 20 sessions; close 186.77 also under the 25A breakeven stop 186.81). 12/30 and 12/31 exits failed (Alpaca 403: shares held by bracket legs, fix 25B not deployed). Re-armed at the 12/31 close 186.77; stop/target straddle the close. James: close by hand or deploy 25B."
   },
   {
    "status": "active",
@@ -205,9 +205,9 @@
    "kind": "target",
    "trigger": {
     "type": "above",
-    "price": 193.25
+    "price": 186.78
    },
-   "plan": "LYV 22 sh @186.81 (Alpaca): manual 25A time-stop exit, other side of the straddle at the 12/30 close 193.24"
+   "plan": "LYV 22 sh @186.81 (Alpaca): manual 25A exit, other side of the straddle at the 12/31 close 186.77"
   },
   {
    "id": "20261228-swing-GEN-C-no_rvol:stop",
@@ -320,9 +320,9 @@
    "direction": "call",
    "trigger": {
     "type": "below",
-    "price": 196.79
+    "price": 195.9
    },
-   "plan": "AMT 19 sh @192.84 (Alpaca): manual 25A time stop at session 10 (12/30, +0.33R < +0.5R) - exit at the 12/30 close 196.79; stop/target straddle the close (needs executor fix 25B; Alpaca bracket stop 180.90 / tgt 215.94 still live)"
+   "plan": "AMT 19 sh @192.84 (Alpaca): manual 25A time stop (session 10 on 12/30, +0.33R < +0.5R); 12/31 exit failed (Alpaca 403, shares held by bracket legs; 25B not deployed). Re-armed at the 12/31 close 195.905; bracket stop 180.90 / tgt 215.94 still live."
   },
   {
    "id": "20261215-swing-AMT-C:target",
@@ -335,9 +335,9 @@
    "direction": "call",
    "trigger": {
     "type": "above",
-    "price": 196.8
+    "price": 195.91
    },
-   "plan": "AMT 19 sh @192.84 (Alpaca): manual 25A time-stop exit, other side of the straddle at the 12/30 close"
+   "plan": "AMT 19 sh @192.84 (Alpaca): manual 25A time-stop exit, other side of the straddle at the 12/31 close"
   },
   {
    "id": "20261224-swing-LOW-P-no_rvol:stop",
@@ -407,6 +407,216 @@
     "dte": [
      30,
      37
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "id": "20261216-swing-CCI-C:stop",
+   "play_id": "20261216-swing-CCI-C",
+   "symbol": "CCI",
+   "kind": "stop",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "below",
+    "price": 88.88
+   },
+   "plan": "CCI 52 sh @88.47 (Alpaca): manual 25A time stop at session 10 (12/31, +0.10R < +0.5R) - exit at the 12/31 close 88.88; stop/target straddle the close (needs executor fix 25B; Alpaca bracket stop 84.15 / tgt 96.87 still live)"
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "id": "20261216-swing-CCI-C:target",
+   "play_id": "20261216-swing-CCI-C",
+   "symbol": "CCI",
+   "kind": "target",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 88.89
+   },
+   "plan": "CCI 52 sh @88.47 (Alpaca): manual 25A time-stop exit, other side of the straddle at the 12/31 close"
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "id": "20261230-swing-CRM-P-no_rvol:stop",
+   "play_id": "20261230-swing-CRM-P-no_rvol",
+   "symbol": "CRM",
+   "kind": "stop",
+   "setup": "breakdown",
+   "direction": "put",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 160.81
+   },
+   "plan": "tracked CRM no_rvol short 29 @152.66 (12/31), stk stop 160.81 / tgt 136.51"
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "id": "20261230-swing-CRM-P-no_rvol:target",
+   "play_id": "20261230-swing-CRM-P-no_rvol",
+   "symbol": "CRM",
+   "kind": "target",
+   "setup": "breakdown",
+   "direction": "put",
+   "track_only": true,
+   "trigger": {
+    "type": "below",
+    "price": 136.51
+   },
+   "plan": "tracked CRM no_rvol short 29 @152.66 (12/31), stk stop 160.81 / tgt 136.51"
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "id": "20261230-swing-TREX-P-no_rvol:stop",
+   "play_id": "20261230-swing-TREX-P-no_rvol",
+   "symbol": "TREX",
+   "kind": "stop",
+   "setup": "failed_rally",
+   "direction": "put",
+   "track_only": true,
+   "trigger": {
+    "type": "above",
+    "price": 52.49
+   },
+   "plan": "tracked TREX no_rvol short 80 @49.55 (12/31), stk stop 52.49 / tgt 45.59"
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "id": "20261230-swing-TREX-P-no_rvol:target",
+   "play_id": "20261230-swing-TREX-P-no_rvol",
+   "symbol": "TREX",
+   "kind": "target",
+   "setup": "failed_rally",
+   "direction": "put",
+   "track_only": true,
+   "trigger": {
+    "type": "below",
+    "price": 45.59
+   },
+   "plan": "tracked TREX no_rvol short 80 @49.55 (12/31), stk stop 52.49 / tgt 45.59"
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "id": "20261231-swing-KBH-P:entry",
+   "play_id": "20261231-swing-KBH-P",
+   "symbol": "KBH",
+   "kind": "entry",
+   "expires": "2027-01-08",
+   "setup": "breakdown",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 38.82
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "below",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "KBH put (XHB laggard; below falling 50-day, RS 5.4% off 63d low), trigger < 38.82 (12/31 low), stk stop 41.01, target 34.44; option stop -45% / x1.8; dte 30-60 (reported 12/22; none listed to 02/28); 02/19 puts thin (OI<500, spread 16%) -> share fallback likely ~106 sh",
+   "stock_stop": 41.01,
+   "target_stock": 34.44,
+   "contract_rule": {
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "dte": [
+     30,
+     60
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "id": "20261231-swing-ADBE-P:entry",
+   "play_id": "20261231-swing-ADBE-P",
+   "symbol": "ADBE",
+   "kind": "entry",
+   "expires": "2027-01-08",
+   "setup": "breakdown",
+   "direction": "put",
+   "trigger": {
+    "type": "below",
+    "price": 199.6
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "below",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5
+   },
+   "plan": "ADBE put (individual laggard, RS 1.1% from 63d low; IGV leader = against group), trigger < 199.60 (12/31 low), stk stop 210.45, target 177.90; option stop -45% / x1.8; dte 30-60 (reported 12/09); likely 02/19 $200P or share fallback ~21 sh",
+   "stock_stop": 210.45,
+   "target_stock": 177.9,
+   "contract_rule": {
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "dte": [
+     30,
+     60
+    ],
+    "max_spread_pct": 0.08
+   }
+  },
+  {
+   "status": "active",
+   "module": "swing",
+   "id": "20261231-swing-IGV-C:entry",
+   "play_id": "20261231-swing-IGV-C",
+   "symbol": "IGV",
+   "kind": "entry",
+   "expires": "2027-01-08",
+   "setup": "breakout",
+   "direction": "call",
+   "trigger": {
+    "type": "above",
+    "price": 107.48
+   },
+   "confirmation": {
+    "rvol_min": 0.8,
+    "vwap": "above",
+    "max_extension_pct": 0.025,
+    "spy_block_pct": 0.0075,
+    "skip_first_minutes": 5,
+    "rs_exempt": {
+     "min_move_pct": 0.01,
+     "hard_block_pct": 0.015
+    }
+   },
+   "plan": "IGV call (sector ETF fallback: IGV leader, no stock setups; 9-session base 101.72-107.47, depth 5.7%, base vol 0.60x), trigger > 107.48, stk stop 101.71, target 119.02; option stop -45% / x1.8; dte 30-60; likely 02/19 $105C x1",
+   "stock_stop": 101.71,
+   "target_stock": 119.02,
+   "contract_rule": {
+    "delta": [
+     0.4,
+     0.7
+    ],
+    "dte": [
+     30,
+     60
     ],
     "max_spread_pct": 0.08
    }
