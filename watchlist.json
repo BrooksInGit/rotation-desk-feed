@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T15:10:00Z",
- "source": "hourly check 2026-12-31 10:05 ET",
+ "updated_at": "2026-12-31T16:10:00Z",
+ "source": "hourly check 2026-12-31 11:05 ET",
  "slippage_frac": 0.25,
  "exit_rules": {
   "scalp": {
@@ -588,42 +588,6 @@
     ],
     "max_spread_pct": 0.05
    },
-   "id": "20261231-scalp-AG-C-orb:entry",
-   "play_id": "20261231-scalp-AG-C-orb",
-   "kind": "entry",
-   "setup": "orb",
-   "trigger": {
-    "type": "orb_high",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "above",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "pair": "AG-20261231",
-   "plan": "desk orb AG CALL (PM +2.3%), > 30-min opening-range high; likely 12/31 or 01/08 $11C; stk stop 1% / 2R; opt -28% / x1.8"
-  },
-  {
-   "symbol": "AG",
-   "status": "active",
-   "expires": "2026-12-31",
-   "module": "scalp",
-   "direction": "call",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
    "id": "20261231-scalp-AG-C-reclaim:entry",
    "play_id": "20261231-scalp-AG-C-reclaim",
    "kind": "entry",
@@ -771,86 +735,6 @@
    "plan": "tracked pm_break MU PUT (PM -1.9%), < PM low 682.09; likely 12/31 or 01/08 $685P; stk stop 688.9 / tgt 668.44; opt -28% / x1.8"
   },
   {
-   "symbol": "MU",
-   "status": "active",
-   "expires": "2026-12-31",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261231-scalp-MU-P-orb:entry",
-   "play_id": "20261231-scalp-MU-P-orb",
-   "kind": "entry",
-   "setup": "orb",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "pair": "MU-20261231",
-   "plan": "desk orb MU PUT (PM -1.9%), < 30-min opening-range low; likely 12/31 or 01/08 $685P; stk stop 1% / 2R; opt -28% / x1.8"
-  },
-  {
-   "symbol": "MU",
-   "status": "active",
-   "expires": "2026-12-31",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261231-scalp-MU-P-reclaim:entry",
-   "play_id": "20261231-scalp-MU-P-reclaim",
-   "kind": "entry",
-   "setup": "level_reclaim",
-   "trigger": {
-    "type": "reclaim_below",
-    "zone": [
-     691.38,
-     696.94
-    ],
-    "window": [
-     "09:45",
-     "11:30"
-    ]
-   },
-   "confirmation": {
-    "rvol_min": 1.0,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0075,
-    "max_vwap_dist_pct": 0.005
-   },
-   "track_only": true,
-   "stock_stop": 699.03,
-   "target_stock": 676.08,
-   "plan": "tracked level_reclaim MU PUT at prior-day low 694.16, zone 691.38-696.94, stk stop 699.03 / tgt 676.08"
-  },
-  {
    "symbol": "MP",
    "status": "active",
    "expires": "2026-12-31",
@@ -965,42 +849,6 @@
    },
    "pair": "BE-20261231",
    "plan": "desk orb BE PUT (PM -1.8%), < 30-min opening-range low; likely 12/31 or 01/08 $207.5P; stk stop 1% / 2R; opt -28% / x1.8"
-  },
-  {
-   "symbol": "CRWV",
-   "status": "active",
-   "expires": "2026-12-31",
-   "module": "scalp",
-   "direction": "put",
-   "contract_rule": {
-    "dte": [
-     0,
-     7
-    ],
-    "delta": [
-     0.4,
-     0.6
-    ],
-    "max_spread_pct": 0.05
-   },
-   "id": "20261231-scalp-CRWV-P-orb:entry",
-   "play_id": "20261231-scalp-CRWV-P-orb",
-   "kind": "entry",
-   "setup": "orb",
-   "trigger": {
-    "type": "orb_low",
-    "minutes": 30
-   },
-   "confirmation": {
-    "rvol_min": 0.8,
-    "vwap": "below",
-    "max_extension_pct": 0.01,
-    "spy_block_pct": 0.0,
-    "skip_first_minutes": 5,
-    "max_vwap_dist_pct": 0.005
-   },
-   "pair": "CRWV-20261231",
-   "plan": "desk orb CRWV PUT (PM -1.9%), < 30-min opening-range low; likely 12/31 or 01/08 $53P; stk stop 1% / 2R; opt -28% / x1.8"
   },
   {
    "symbol": "CRWV",
