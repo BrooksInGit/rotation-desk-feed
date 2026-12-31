@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-31T08:53:31.711192-05:00",
+ "as_of": "2026-12-31T09:31:33.878527-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 23837.71,
+ "equity": 23666.33,
  "last_equity": 23774.14,
  "cash": -8315.74,
- "buying_power": 15049.97,
- "long_market_value": 32153.45,
+ "buying_power": 14918.59,
+ "long_market_value": 31982.07,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -30,117 +30,117 @@
    "qty": "19",
    "side": "long",
    "avg_entry_price": "192.84",
-   "current_price": "200.9395",
-   "market_value": "3817.8505",
+   "current_price": "196.09",
+   "market_value": "3725.71",
    "cost_basis": "3663.96",
-   "unrealized_pl": "153.8905",
-   "unrealized_plpc": "0.042",
-   "unrealized_intraday_pl": "79.4105",
-   "change_today": "0.02124"
+   "unrealized_pl": "61.75",
+   "unrealized_plpc": "0.01685",
+   "unrealized_intraday_pl": "-12.73",
+   "change_today": "-0.00341"
   },
   {
    "symbol": "AMZN",
    "qty": "4",
    "side": "long",
    "avg_entry_price": "269.32",
-   "current_price": "270.84",
-   "market_value": "1083.36",
+   "current_price": "270.895",
+   "market_value": "1083.58",
    "cost_basis": "1077.28",
-   "unrealized_pl": "6.08",
-   "unrealized_plpc": "0.00564",
-   "unrealized_intraday_pl": "-4",
-   "change_today": "-0.00368"
+   "unrealized_pl": "6.3",
+   "unrealized_plpc": "0.00585",
+   "unrealized_intraday_pl": "-3.78",
+   "change_today": "-0.00348"
   },
   {
    "symbol": "CCI",
    "qty": "52",
    "side": "long",
    "avg_entry_price": "88.468269",
-   "current_price": "89.09",
-   "market_value": "4632.68",
+   "current_price": "88.8",
+   "market_value": "4617.6",
    "cost_basis": "4600.349988",
-   "unrealized_pl": "32.330012",
-   "unrealized_plpc": "0.00703",
-   "unrealized_intraday_pl": "-3.12",
-   "change_today": "-0.00067"
+   "unrealized_pl": "17.250012",
+   "unrealized_plpc": "0.00375",
+   "unrealized_intraday_pl": "-18.2",
+   "change_today": "-0.00393"
   },
   {
    "symbol": "GEN",
    "qty": "178",
    "side": "long",
    "avg_entry_price": "33.09",
-   "current_price": "35.14",
-   "market_value": "6254.92",
+   "current_price": "34.76",
+   "market_value": "6187.28",
    "cost_basis": "5890.02",
-   "unrealized_pl": "364.9",
-   "unrealized_plpc": "0.06195",
-   "unrealized_intraday_pl": "49.84",
-   "change_today": "0.00803"
+   "unrealized_pl": "297.26",
+   "unrealized_plpc": "0.05047",
+   "unrealized_intraday_pl": "-17.8",
+   "change_today": "-0.00287"
   },
   {
    "symbol": "LYV",
    "qty": "22",
    "side": "long",
    "avg_entry_price": "186.81",
-   "current_price": "193.19",
-   "market_value": "4250.18",
+   "current_price": "193.455",
+   "market_value": "4256.01",
    "cost_basis": "4109.82",
-   "unrealized_pl": "140.36",
-   "unrealized_plpc": "0.03415",
-   "unrealized_intraday_pl": "0",
-   "change_today": "0"
+   "unrealized_pl": "146.19",
+   "unrealized_plpc": "0.03557",
+   "unrealized_intraday_pl": "5.83",
+   "change_today": "0.00137"
   },
   {
    "symbol": "OKTA",
    "qty": "10",
    "side": "long",
    "avg_entry_price": "238.6",
-   "current_price": "253.23",
-   "market_value": "2532.3",
+   "current_price": "254.2754",
+   "market_value": "2542.754",
    "cost_basis": "2386",
-   "unrealized_pl": "146.3",
-   "unrealized_plpc": "0.06132",
-   "unrealized_intraday_pl": "-8.2",
-   "change_today": "-0.00323"
+   "unrealized_pl": "156.754",
+   "unrealized_plpc": "0.0657",
+   "unrealized_intraday_pl": "2.254",
+   "change_today": "0.00089"
   },
   {
    "symbol": "PANW",
    "qty": "8",
    "side": "long",
    "avg_entry_price": "507.92",
-   "current_price": "525.36",
-   "market_value": "4202.88",
+   "current_price": "526.015",
+   "market_value": "4208.12",
    "cost_basis": "4063.36",
-   "unrealized_pl": "139.52",
-   "unrealized_plpc": "0.03434",
-   "unrealized_intraday_pl": "19.52",
-   "change_today": "0.00467"
+   "unrealized_pl": "144.76",
+   "unrealized_plpc": "0.03563",
+   "unrealized_intraday_pl": "24.76",
+   "change_today": "0.00592"
   },
   {
    "symbol": "PLTR",
    "qty": "23",
    "side": "long",
    "avg_entry_price": "212.07",
-   "current_price": "213.36",
-   "market_value": "4907.28",
+   "current_price": "214.305",
+   "market_value": "4929.015",
    "cost_basis": "4877.61",
-   "unrealized_pl": "29.67",
-   "unrealized_plpc": "0.00608",
-   "unrealized_intraday_pl": "10.12",
-   "change_today": "0.00207"
+   "unrealized_pl": "51.405",
+   "unrealized_plpc": "0.01054",
+   "unrealized_intraday_pl": "31.855",
+   "change_today": "0.0065"
   },
   {
    "symbol": "VZ270129C00049000",
    "qty": "2",
    "side": "long",
    "avg_entry_price": "1.76",
-   "current_price": "2.36",
-   "market_value": "472",
+   "current_price": "2.16",
+   "market_value": "432",
    "cost_basis": "352",
-   "unrealized_pl": "120",
-   "unrealized_plpc": "0.34091",
-   "unrealized_intraday_pl": "-80",
-   "change_today": "-0.14493"
+   "unrealized_pl": "80",
+   "unrealized_plpc": "0.22727",
+   "unrealized_intraday_pl": "-120",
+   "change_today": "-0.21739"
   }
  ],
  "orders": [
@@ -717,12 +717,12 @@
      "limit_price": "215.94",
      "stop_price": null,
      "type": "limit",
-     "status": "new",
+     "status": "canceled",
      "order_class": "bracket",
      "client_order_id": "6807119e-2f1b-49cd-b913-ec79c146b87e",
      "submitted_at": "2026-12-16T15:07:17.816567Z",
      "filled_at": null,
-     "canceled_at": null
+     "canceled_at": "2026-12-31T14:30:12.182046Z"
     },
     {
      "symbol": "AMT",
@@ -733,12 +733,12 @@
      "limit_price": null,
      "stop_price": "180.9",
      "type": "stop",
-     "status": "held",
+     "status": "canceled",
      "order_class": "bracket",
      "client_order_id": "107f2f2e-6754-4d55-b41b-573e83b18a1c",
      "submitted_at": "2026-12-16T15:07:15.320448Z",
      "filled_at": null,
-     "canceled_at": null
+     "canceled_at": "2026-12-31T14:30:03.056729Z"
     }
    ]
   },
@@ -1592,10 +1592,6 @@
   }
  ],
  "equity_curve": [
-  {
-   "t": "2026-09-30",
-   "equity": 0.0
-  },
   {
    "t": "2026-10-01",
    "equity": 0.0
