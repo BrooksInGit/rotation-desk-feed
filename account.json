@@ -1,12 +1,12 @@
 {
- "as_of": "2026-12-31T02:53:17.293669-05:00",
+ "as_of": "2026-12-31T03:53:19.723087-05:00",
  "account": "alpaca-paper",
  "account_last4": "T9E4",
- "equity": 24026.61,
- "last_equity": 23435.49,
- "cash": -8315.73,
- "buying_power": 15238.88,
- "long_market_value": 32342.34,
+ "equity": 24093.87,
+ "last_equity": 23774.14,
+ "cash": -8315.74,
+ "buying_power": 15306.13,
+ "long_market_value": 32409.61,
  "short_market_value": 0.0,
  "halted": false,
  "instrument": "options",
@@ -43,13 +43,13 @@
    "qty": "4",
    "side": "long",
    "avg_entry_price": "269.32",
-   "current_price": "270.42",
-   "market_value": "1081.68",
+   "current_price": "269.53",
+   "market_value": "1078.12",
    "cost_basis": "1077.28",
-   "unrealized_pl": "4.4",
-   "unrealized_plpc": "0.00408",
-   "unrealized_intraday_pl": "-5.68",
-   "change_today": "-0.00522"
+   "unrealized_pl": "0.84",
+   "unrealized_plpc": "0.00078",
+   "unrealized_intraday_pl": "-9.24",
+   "change_today": "-0.0085"
   },
   {
    "symbol": "CCI",
@@ -69,13 +69,13 @@
    "qty": "178",
    "side": "long",
    "avg_entry_price": "33.09",
-   "current_price": "35.3",
-   "market_value": "6283.4",
+   "current_price": "35.43",
+   "market_value": "6306.54",
    "cost_basis": "5890.02",
-   "unrealized_pl": "393.38",
-   "unrealized_plpc": "0.06679",
-   "unrealized_intraday_pl": "78.32",
-   "change_today": "0.01262"
+   "unrealized_pl": "416.52",
+   "unrealized_plpc": "0.07072",
+   "unrealized_intraday_pl": "101.46",
+   "change_today": "0.01635"
   },
   {
    "symbol": "LYV",
@@ -95,39 +95,39 @@
    "qty": "10",
    "side": "long",
    "avg_entry_price": "238.6",
-   "current_price": "259",
-   "market_value": "2590",
+   "current_price": "263",
+   "market_value": "2630",
    "cost_basis": "2386",
-   "unrealized_pl": "204",
-   "unrealized_plpc": "0.0855",
-   "unrealized_intraday_pl": "49.5",
-   "change_today": "0.01948"
+   "unrealized_pl": "244",
+   "unrealized_plpc": "0.10226",
+   "unrealized_intraday_pl": "89.5",
+   "change_today": "0.03523"
   },
   {
    "symbol": "PANW",
    "qty": "8",
    "side": "long",
    "avg_entry_price": "507.92",
-   "current_price": "533.9522",
-   "market_value": "4271.6176",
+   "current_price": "535",
+   "market_value": "4280",
    "cost_basis": "4063.36",
-   "unrealized_pl": "208.2576",
-   "unrealized_plpc": "0.05125",
-   "unrealized_intraday_pl": "88.2576",
-   "change_today": "0.0211"
+   "unrealized_pl": "216.64",
+   "unrealized_plpc": "0.05332",
+   "unrealized_intraday_pl": "96.64",
+   "change_today": "0.0231"
   },
   {
    "symbol": "PLTR",
    "qty": "23",
    "side": "long",
    "avg_entry_price": "212.07",
-   "current_price": "214.91",
-   "market_value": "4942.93",
+   "current_price": "214.88",
+   "market_value": "4942.24",
    "cost_basis": "4877.61",
-   "unrealized_pl": "65.32",
-   "unrealized_plpc": "0.01339",
-   "unrealized_intraday_pl": "45.77",
-   "change_today": "0.00935"
+   "unrealized_pl": "64.63",
+   "unrealized_plpc": "0.01325",
+   "unrealized_intraday_pl": "45.08",
+   "change_today": "0.00921"
   },
   {
    "symbol": "VZ270129C00049000",
@@ -1843,6 +1843,10 @@
   {
    "t": "2026-12-29",
    "equity": 23435.49
+  },
+  {
+   "t": "2026-12-30",
+   "equity": 23774.14
   }
  ]
 }
